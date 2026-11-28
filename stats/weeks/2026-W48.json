@@ -2,7 +2,7 @@
  "cves": [
   {
    "cve": "CVE-2017-0144",
-   "sources": 382
+   "sources": 401
   },
   {
    "cve": "CVE-2021-35394",
@@ -70,12 +70,12 @@
   }
  ],
  "funnel": {
-  "connected": 2762,
-  "delivered_sample": 104,
-  "fetched_payload": 132,
-  "ran_commands": 1184,
-  "returned": 1665,
-  "tried_creds": 595
+  "connected": 2869,
+  "delivered_sample": 108,
+  "fetched_payload": 135,
+  "ran_commands": 1231,
+  "returned": 1733,
+  "tried_creds": 605
  },
  "samples": [
   "047a8afc6f0bd6d81fa0c1c86076b0c3d68c35371e38d2eec8d5dde3dc7f6f24",
@@ -141,6 +141,7 @@
   "f3d7185122d325ceb750c3460905bdf759d8ac3de67d1780fbd6ac545b19bd42",
   "f4b1a233c3172a9e929fe799323686f1d522c72d5df16fa79cd84bcf644a4799",
   "f74a8b06db4f8f48f4a19ea5c01bade2a0dfb9290c4ed04a3f1a3eaa298a843d",
+  "f86119462a3977e91e7fde0618e47ff4b17a7c434fa9be131a69ac883c24f998",
   "f9a1842956e668183187e72f5ec4869704d091543f6b70965273173f019b037d",
   "f9f54491936b9a93230709823a658e92bca869879c0cf77e8b42bad4c96979b1",
   "fe83aadea6146620f3c37a87ce89fcef377109c47a1b823454b72607c901de62",
@@ -150,15 +151,15 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   121
+   124
   ],
   [
    "GPON/ONT fibre terminal",
-   114
+   116
   ],
   [
    "ZTE CPE",
-   89
+   92
   ],
   [
    "Huawei HG gateway",
@@ -166,7 +167,7 @@
   ],
   [
    "DrayTek router",
-   66
+   67
   ],
   [
    "ISP-branded DSL gateway",
@@ -174,7 +175,7 @@
   ],
   [
    "IoT OEM default account",
-   35
+   37
   ],
   [
    "firmware backdoor account",
@@ -235,6 +236,10 @@
    10
   ],
   [
+   "174.105.154.212",
+   9
+  ],
+  [
    "100.10.0.255",
    8
   ],
@@ -260,10 +265,6 @@
   ],
   [
    "123.11.72.58",
-   8
-  ],
-  [
-   "174.105.154.212",
    8
   ],
   [
@@ -330,15 +331,15 @@
   ],
   [
    "localadmin/localadmin",
-   56398
+   56757
   ],
   [
    "root/Zte521",
-   34145
+   34470
   ],
   [
    "guest/123456",
-   24930
+   25106
   ],
   [
    "super/sp-admin",
@@ -346,93 +347,93 @@
   ],
   [
    "admin/admin",
-   20627
+   21025
   ],
   [
    "CUAdmin/CUAdmin",
-   19849
+   19872
   ],
   [
    "root/xmhdipc",
-   18680
+   18797
   ],
   [
    "root/root",
-   17008
+   17145
   ],
   [
    "nmgcuadmin/nmgcuadmin",
-   16300
+   16302
   ],
   [
    "administrator/administrator",
-   15720
+   15724
   ],
   [
    "admin/ho4uku6at",
-   15234
+   15249
   ],
   [
    "root/vertex25ektks123",
-   11953
+   11998
   ],
   [
    "root/vizxv",
-   11749
+   11763
   ],
   [
    "gdcuadmin/gdcuadmin",
-   8996
+   8997
   ],
   [
    "root/xc3511",
-   8903
-  ],
-  [
-   "admin/vnpt",
-   8627
+   8962
   ],
   [
    "support/support123",
-   8570
+   8650
+  ],
+  [
+   "admin/vnpt",
+   8629
   ],
   [
    "cuadmin/cu@Hnunicom",
-   8244
+   8246
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   8159
+   8161
   ],
   [
    "supervisor/supervisor",
-   7526
+   7643
   ],
   [
    "support/support",
-   7440
+   7459
   ],
   [
    "admin/v2mprt",
-   6334
+   6379
   ],
   [
    "ftp/ftp",
-   6302
+   6268
   ],
   [
    "root/2010vesta",
-   6071
+   6140
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 277,
-  "distinct_credentials": 2344,
-  "distinct_payload_urls": 420,
-  "events": 6866927,
-  "new_sources": 2141,
+  "distinct_c2_hosts": 285,
+  "distinct_credentials": 2381,
+  "distinct_payload_urls": 431,
+  "events": 7030522,
+  "new_sources": 2234,
   "shared_c2_hosts": 85,
-  "sources": 2762
+  "sources": 2869
  },
  "window": {
   "days": 6,

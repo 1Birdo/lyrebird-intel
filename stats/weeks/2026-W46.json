@@ -35,10 +35,10 @@
  ],
  "funnel": {
   "connected": 1525,
-  "delivered_sample": 28,
+  "delivered_sample": 29,
   "fetched_payload": 79,
   "ran_commands": 474,
-  "returned": 856,
+  "returned": 857,
   "tried_creds": 741
  },
  "samples": [
@@ -61,7 +61,7 @@
  "targets": [
   [
    "GPON/ONT fibre terminal",
-   74
+   75
   ],
   [
    "DVR / IP camera (OEM default)",
@@ -81,15 +81,15 @@
   ],
   [
    "ISP-branded DSL gateway",
-   36
+   33
   ],
   [
    "IoT OEM default account",
-   28
+   30
   ],
   [
    "firmware backdoor account",
-   21
+   24
   ],
   [
    "SMC Networks CPE",
@@ -225,19 +225,19 @@
   ],
   [
    "admin/admin",
-   21641
+   21774
   ],
   [
    "root/xc3511",
-   19118
+   19114
   ],
   [
    "root/Zte521",
-   14916
+   14984
   ],
   [
    "guest/12345",
-   7592
+   7595
   ],
   [
    "root/1234horses",
@@ -245,35 +245,35 @@
   ],
   [
    "root/vertex25ektks123",
-   4753
+   4760
   ],
   [
    "admin/123456789",
-   4736
+   4739
   ],
   [
    "root/root",
-   3870
+   3878
   ],
   [
    "admin/bayandsl",
-   3400
+   3399
   ],
   [
    "root/xmhdipc",
-   3098
+   3103
   ],
   [
    "root/",
-   2906
+   2911
   ],
   [
    "root/admin",
-   2888
+   2890
   ],
   [
    "admin/54321",
-   2809
+   2840
   ],
   [
    "gdcuadmin/gdcuadmin",
@@ -281,35 +281,35 @@
   ],
   [
    "root/888888",
-   2411
+   2420
   ],
   [
    "root/anko",
-   2394
+   2404
   ],
   [
    "service/service",
-   2005
+   2007
   ],
   [
    "root/bluehorse",
-   1892
+   1896
   ],
   [
    "root/12345678",
-   1797
+   1814
   ],
   [
    "root/12345",
-   1729
+   1739
   ],
   [
    "888888/888888",
-   1625
+   1636
   ],
   [
    "root/2010vesta",
-   1441
+   1444
   ],
   [
    "root/12341234",
@@ -317,12 +317,12 @@
   ],
   [
    "root/666666",
-   1319
+   1318
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 209,
-  "distinct_credentials": 1789,
+  "distinct_credentials": 1792,
   "distinct_payload_urls": 311,
   "events": 1821760,
   "new_sources": 1525,

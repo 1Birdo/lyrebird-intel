@@ -73,8 +73,8 @@
   "connected": 3771,
   "delivered_sample": 128,
   "fetched_payload": 165,
-  "ran_commands": 1321,
-  "returned": 2168,
+  "ran_commands": 1323,
+  "returned": 2173,
   "tried_creds": 1258
  },
  "samples": [
@@ -154,7 +154,7 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   146
+   148
   ],
   [
    "ZTE CPE",
@@ -166,15 +166,15 @@
   ],
   [
    "Huawei HG gateway",
-   93
+   94
   ],
   [
    "ISP-branded DSL gateway",
-   68
+   66
   ],
   [
    "IoT OEM default account",
-   50
+   49
   ],
   [
    "firmware backdoor account",
@@ -186,7 +186,7 @@
   ],
   [
    "SMC Networks CPE",
-   24
+   23
   ],
   [
    "WordPress",
@@ -334,11 +334,11 @@
   ],
   [
    "admin/admin",
-   46146
+   46311
   ],
   [
    "root/Zte521",
-   44926
+   45019
   ],
   [
    "root/xc3511",
@@ -346,31 +346,31 @@
   ],
   [
    "guest/123456",
-   28416
+   28591
   ],
   [
    "root/",
-   26578
+   26586
   ],
   [
    "support/support",
-   24960
+   24974
   ],
   [
    "super/sp-admin",
-   23967
+   23963
   ],
   [
    "root/xmhdipc",
-   23776
+   23782
   ],
   [
    "CUAdmin/CUAdmin",
-   20412
+   20413
   ],
   [
    "gdcuadmin/gdcuadmin",
-   18165
+   18164
   ],
   [
    "admin/12345678",
@@ -378,31 +378,31 @@
   ],
   [
    "nmgcuadmin/nmgcuadmin",
-   16531
+   16550
   ],
   [
    "admin/54321",
-   15730
+   15769
   ],
   [
    "root/root",
-   14229
+   14329
   ],
   [
    "admin/meinsm",
-   13414
+   13392
   ],
   [
    "root/Pon521",
-   11848
+   11843
   ],
   [
    "root/vertex25ektks123",
-   9629
+   9668
   ],
   [
    "admin/qwerty",
-   9137
+   9139
   ],
   [
    "CMCCAdmin/CMCCAdmin",
@@ -410,24 +410,24 @@
   ],
   [
    "support/support123",
-   8441
+   8519
   ],
   [
    "admin/1234",
-   7041
+   7053
   ],
   [
    "admin/88888888",
-   6806
+   6770
   ],
   [
    "root/1234horses",
-   6189
+   6188
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 376,
-  "distinct_credentials": 2919,
+  "distinct_credentials": 2921,
   "distinct_payload_urls": 574,
   "events": 9163846,
   "new_sources": 3387,
