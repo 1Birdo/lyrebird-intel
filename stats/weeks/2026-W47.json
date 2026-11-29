@@ -2,7 +2,7 @@
  "cves": [
   {
    "cve": "CVE-2017-0144",
-   "sources": 424
+   "sources": 425
   },
   {
    "cve": "CVE-2021-35394",
@@ -73,8 +73,8 @@
   "connected": 3771,
   "delivered_sample": 128,
   "fetched_payload": 165,
-  "ran_commands": 1323,
-  "returned": 2116,
+  "ran_commands": 1328,
+  "returned": 2121,
   "tried_creds": 1258
  },
  "samples": [
@@ -173,7 +173,7 @@
   ],
   [
    "ISP-branded DSL gateway",
-   66
+   67
   ],
   [
    "IoT OEM default account",
@@ -181,7 +181,7 @@
   ],
   [
    "firmware backdoor account",
-   44
+   43
   ],
   [
    "embedded web server (boa/goform)",
@@ -337,35 +337,35 @@
   ],
   [
    "admin/admin",
-   45093
+   45250
   ],
   [
    "root/Zte521",
-   43884
+   43950
   ],
   [
    "root/xc3511",
-   34483
+   34489
   ],
   [
    "guest/123456",
-   29430
+   29432
   ],
   [
    "root/",
-   26424
+   26429
   ],
   [
    "support/support",
-   24878
+   24887
   ],
   [
    "super/sp-admin",
-   23902
+   23920
   ],
   [
    "root/xmhdipc",
-   23720
+   23725
   ],
   [
    "CUAdmin/CUAdmin",
@@ -377,64 +377,64 @@
   ],
   [
    "admin/12345678",
-   16624
+   16623
   ],
   [
    "nmgcuadmin/nmgcuadmin",
-   16547
+   16530
   ],
   [
    "admin/54321",
-   15758
+   15735
   ],
   [
    "root/root",
-   14600
+   14609
   ],
   [
    "admin/meinsm",
-   13352
+   13364
   ],
   [
    "root/Pon521",
-   11732
+   11735
   ],
   [
    "root/vertex25ektks123",
-   9709
+   9740
   ],
   [
    "admin/qwerty",
-   9047
+   9063
   ],
   [
    "support/support123",
-   8902
+   8910
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   8710
+   8708
   ],
   [
    "admin/1234",
-   6964
+   6967
   ],
   [
    "admin/88888888",
-   6744
+   6725
   ],
   [
    "root/2010vesta",
-   6264
+   6336
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 360,
-  "distinct_credentials": 2881,
-  "distinct_payload_urls": 542,
+  "distinct_credentials": 2876,
+  "distinct_payload_urls": 543,
   "events": 9163846,
   "new_sources": 3524,
-  "shared_c2_hosts": 98,
+  "shared_c2_hosts": 99,
   "sources": 3771
  },
  "window": {

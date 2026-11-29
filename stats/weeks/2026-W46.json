@@ -29,8 +29,8 @@
   "connected": 839,
   "delivered_sample": 13,
   "fetched_payload": 54,
-  "ran_commands": 273,
-  "returned": 476,
+  "ran_commands": 274,
+  "returned": 478,
   "tried_creds": 427
  },
  "samples": [
@@ -49,7 +49,7 @@
  "targets": [
   [
    "GPON/ONT fibre terminal",
-   50
+   48
   ],
   [
    "DVR / IP camera (OEM default)",
@@ -201,11 +201,11 @@
  "top_credentials": [
   [
    "admin/admin",
-   18760
+   18902
   ],
   [
    "root/xc3511",
-   18731
+   18736
   ],
   [
    "administrator/",
@@ -213,23 +213,23 @@
   ],
   [
    "root/Zte521",
-   11229
+   11271
   ],
   [
    "root/1234horses",
-   5003
+   5036
   ],
   [
    "admin/123456789",
-   4685
+   4689
   ],
   [
    "root/vertex25ektks123",
-   4673
+   4674
   ],
   [
    "root/root",
-   3290
+   3297
   ],
   [
    "admin/bayandsl",
@@ -237,11 +237,11 @@
   ],
   [
    "root/xmhdipc",
-   2788
+   2790
   ],
   [
    "admin/54321",
-   2750
+   2723
   ],
   [
    "gdcuadmin/gdcuadmin",
@@ -253,7 +253,7 @@
   ],
   [
    "root/admin",
-   2339
+   2347
   ],
   [
    "root/888888",
@@ -265,7 +265,7 @@
   ],
   [
    "root/12345678",
-   1757
+   1761
   ],
   [
    "root/bluehorse",
@@ -273,15 +273,15 @@
   ],
   [
    "guest/12345",
-   1690
+   1693
   ],
   [
    "root/",
-   1443
+   1445
   ],
   [
    "root/12345",
-   1418
+   1421
   ],
   [
    "root/2010vesta",
@@ -289,20 +289,20 @@
   ],
   [
    "888888/888888",
-   1183
+   1176
   ],
   [
    "support/support",
-   1089
+   1096
   ],
   [
    "root/666666",
-   1070
+   1071
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 154,
-  "distinct_credentials": 1273,
+  "distinct_credentials": 1278,
   "distinct_payload_urls": 218,
   "events": 1150718,
   "new_sources": 839,
