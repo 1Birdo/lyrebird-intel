@@ -73,7 +73,7 @@
   ],
   [
    "DrayTek router",
-   44
+   43
   ],
   [
    "Huawei HG gateway",
@@ -81,19 +81,19 @@
   ],
   [
    "ISP-branded DSL gateway",
-   33
+   36
   ],
   [
    "IoT OEM default account",
-   30
+   27
   ],
   [
    "firmware backdoor account",
-   24
+   22
   ],
   [
    "SMC Networks CPE",
-   8
+   7
   ],
   [
    "WordPress",
@@ -225,23 +225,23 @@
   ],
   [
    "admin/admin",
-   21774
+   21912
   ],
   [
    "root/xc3511",
-   19114
+   19112
   ],
   [
    "root/Zte521",
-   14984
+   15019
   ],
   [
    "guest/12345",
-   7595
+   7596
   ],
   [
    "root/1234horses",
-   5074
+   5079
   ],
   [
    "root/vertex25ektks123",
@@ -249,11 +249,11 @@
   ],
   [
    "admin/123456789",
-   4739
+   4742
   ],
   [
    "root/root",
-   3878
+   3888
   ],
   [
    "admin/bayandsl",
@@ -261,68 +261,68 @@
   ],
   [
    "root/xmhdipc",
-   3103
+   3108
   ],
   [
    "root/",
-   2911
+   2915
   ],
   [
    "root/admin",
-   2890
+   2902
   ],
   [
    "admin/54321",
-   2840
+   2804
   ],
   [
    "gdcuadmin/gdcuadmin",
-   2425
+   2427
   ],
   [
    "root/888888",
-   2420
+   2416
   ],
   [
    "root/anko",
-   2404
+   2385
   ],
   [
    "service/service",
-   2007
+   2015
   ],
   [
    "root/bluehorse",
-   1896
+   1903
   ],
   [
    "root/12345678",
-   1814
+   1829
   ],
   [
    "root/12345",
-   1739
+   1765
   ],
   [
    "888888/888888",
-   1636
+   1626
   ],
   [
    "root/2010vesta",
-   1444
+   1441
   ],
   [
    "root/12341234",
-   1350
+   1367
   ],
   [
    "root/666666",
-   1318
+   1322
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 209,
-  "distinct_credentials": 1792,
+  "distinct_credentials": 1798,
   "distinct_payload_urls": 311,
   "events": 1821760,
   "new_sources": 1525,
