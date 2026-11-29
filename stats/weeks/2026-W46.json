@@ -49,7 +49,7 @@
  "targets": [
   [
    "GPON/ONT fibre terminal",
-   48
+   50
   ],
   [
    "DVR / IP camera (OEM default)",
@@ -57,7 +57,7 @@
   ],
   [
    "Huawei HG gateway",
-   35
+   36
   ],
   [
    "DrayTek router",
@@ -200,12 +200,12 @@
  ],
  "top_credentials": [
   [
-   "root/xc3511",
-   18727
+   "admin/admin",
+   18760
   ],
   [
-   "admin/admin",
-   18632
+   "root/xc3511",
+   18731
   ],
   [
    "administrator/",
@@ -213,31 +213,31 @@
   ],
   [
    "root/Zte521",
-   11184
+   11229
   ],
   [
    "root/1234horses",
-   5001
+   5003
   ],
   [
    "admin/123456789",
-   4682
+   4685
   ],
   [
    "root/vertex25ektks123",
-   4665
+   4673
   ],
   [
    "root/root",
-   3281
+   3290
   ],
   [
    "admin/bayandsl",
-   2877
+   2885
   ],
   [
    "root/xmhdipc",
-   2786
+   2788
   ],
   [
    "admin/54321",
@@ -245,15 +245,15 @@
   ],
   [
    "gdcuadmin/gdcuadmin",
-   2377
+   2378
   ],
   [
    "root/anko",
-   2352
+   2351
   ],
   [
    "root/admin",
-   2335
+   2339
   ],
   [
    "root/888888",
@@ -261,31 +261,31 @@
   ],
   [
    "service/service",
-   1829
+   1832
   ],
   [
    "root/12345678",
-   1758
+   1757
   ],
   [
    "root/bluehorse",
-   1737
+   1738
   ],
   [
    "guest/12345",
-   1689
+   1690
   ],
   [
    "root/",
-   1466
+   1443
   ],
   [
    "root/12345",
-   1415
+   1418
   ],
   [
    "root/2010vesta",
-   1326
+   1321
   ],
   [
    "888888/888888",
@@ -293,16 +293,16 @@
   ],
   [
    "support/support",
-   1078
+   1089
   ],
   [
    "root/666666",
-   1069
+   1070
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 154,
-  "distinct_credentials": 1274,
+  "distinct_credentials": 1273,
   "distinct_payload_urls": 218,
   "events": 1150718,
   "new_sources": 839,
