@@ -73,8 +73,8 @@
   "connected": 3771,
   "delivered_sample": 128,
   "fetched_payload": 165,
-  "ran_commands": 1322,
-  "returned": 2112,
+  "ran_commands": 1323,
+  "returned": 2116,
   "tried_creds": 1258
  },
  "samples": [
@@ -157,7 +157,7 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   144
+   146
   ],
   [
    "ZTE CPE",
@@ -165,7 +165,7 @@
   ],
   [
    "Huawei HG gateway",
-   95
+   97
   ],
   [
    "DrayTek router",
@@ -173,7 +173,7 @@
   ],
   [
    "ISP-branded DSL gateway",
-   67
+   66
   ],
   [
    "IoT OEM default account",
@@ -337,47 +337,47 @@
   ],
   [
    "admin/admin",
-   44938
+   45093
   ],
   [
    "root/Zte521",
-   43821
+   43884
   ],
   [
    "root/xc3511",
-   34477
+   34483
   ],
   [
    "guest/123456",
-   29428
+   29430
   ],
   [
    "root/",
-   26448
+   26424
   ],
   [
    "support/support",
-   24865
+   24878
   ],
   [
    "super/sp-admin",
-   23926
+   23902
   ],
   [
    "root/xmhdipc",
-   23721
+   23720
   ],
   [
    "CUAdmin/CUAdmin",
-   20382
+   20383
   ],
   [
    "gdcuadmin/gdcuadmin",
-   18157
+   18158
   ],
   [
    "admin/12345678",
-   16598
+   16624
   ],
   [
    "nmgcuadmin/nmgcuadmin",
@@ -385,53 +385,53 @@
   ],
   [
    "admin/54321",
-   15755
+   15758
   ],
   [
    "root/root",
-   14584
+   14600
   ],
   [
    "admin/meinsm",
-   13387
+   13352
   ],
   [
    "root/Pon521",
-   11768
+   11732
   ],
   [
    "root/vertex25ektks123",
-   9692
+   9709
   ],
   [
    "admin/qwerty",
-   9037
+   9047
   ],
   [
    "support/support123",
-   8892
+   8902
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   8705
+   8710
   ],
   [
    "admin/1234",
-   6957
+   6964
   ],
   [
    "admin/88888888",
-   6743
+   6744
   ],
   [
    "root/2010vesta",
-   6229
+   6264
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 359,
-  "distinct_credentials": 2879,
-  "distinct_payload_urls": 541,
+  "distinct_c2_hosts": 360,
+  "distinct_credentials": 2881,
+  "distinct_payload_urls": 542,
   "events": 9163846,
   "new_sources": 3524,
   "shared_c2_hosts": 98,
