@@ -73,8 +73,8 @@
   "connected": 3409,
   "delivered_sample": 122,
   "fetched_payload": 158,
-  "ran_commands": 1464,
-  "returned": 2008,
+  "ran_commands": 1465,
+  "returned": 2012,
   "tried_creds": 707
  },
  "samples": [
@@ -158,7 +158,7 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   145
+   146
   ],
   [
    "GPON/ONT fibre terminal",
@@ -178,23 +178,23 @@
   ],
   [
    "ISP-branded DSL gateway",
-   67
+   66
   ],
   [
    "IoT OEM default account",
-   40
+   41
   ],
   [
    "firmware backdoor account",
    37
   ],
   [
-   "WordPress",
+   "SMC Networks CPE",
    15
   ],
   [
-   "SMC Networks CPE",
-   14
+   "WordPress",
+   15
   ],
   [
    "embedded web server (boa/goform)",
@@ -338,35 +338,35 @@
   ],
   [
    "localadmin/localadmin",
-   57669
+   57944
   ],
   [
    "root/Zte521",
-   38796
+   38990
   ],
   [
    "guest/123456",
-   26827
+   27224
   ],
   [
    "super/sp-admin",
-   23841
+   23842
   ],
   [
    "admin/admin",
-   21754
+   21912
   ],
   [
    "CUAdmin/CUAdmin",
-   19962
+   19988
   ],
   [
    "root/root",
-   19333
+   19765
   ],
   [
    "root/xmhdipc",
-   19070
+   19165
   ],
   [
    "nmgcuadmin/nmgcuadmin",
@@ -374,69 +374,69 @@
   ],
   [
    "administrator/administrator",
-   15620
+   15622
   ],
   [
    "admin/ho4uku6at",
-   15309
+   15311
   ],
   [
    "root/xc3511",
-   12439
+   12554
   ],
   [
    "root/vertex25ektks123",
-   12200
+   12228
   ],
   [
    "root/vizxv",
-   12030
+   12045
   ],
   [
    "support/support123",
-   9523
+   9735
   ],
   [
    "supervisor/supervisor",
-   9157
+   9153
   ],
   [
    "gdcuadmin/gdcuadmin",
-   9003
+   8991
   ],
   [
    "admin/vnpt",
-   8641
+   8642
   ],
   [
    "cuadmin/cu@Hnunicom",
-   8551
+   8553
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   8135
+   8136
   ],
   [
    "support/support",
-   8007
+   8019
   ],
   [
    "admin/v2mprt",
-   6579
+   6601
   ],
   [
    "root/2010vesta",
-   6473
+   6528
   ],
   [
    "ftp/ftp",
-   6373
+   6392
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 313,
-  "distinct_credentials": 2508,
-  "distinct_payload_urls": 468,
+  "distinct_c2_hosts": 316,
+  "distinct_credentials": 2502,
+  "distinct_payload_urls": 473,
   "events": 7731890,
   "new_sources": 2772,
   "shared_c2_hosts": 97,
