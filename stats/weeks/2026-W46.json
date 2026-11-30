@@ -29,7 +29,7 @@
   "connected": 839,
   "delivered_sample": 13,
   "fetched_payload": 54,
-  "ran_commands": 274,
+  "ran_commands": 275,
   "returned": 478,
   "tried_creds": 427
  },
@@ -49,15 +49,15 @@
  "targets": [
   [
    "GPON/ONT fibre terminal",
-   48
+   47
   ],
   [
    "DVR / IP camera (OEM default)",
-   46
+   45
   ],
   [
    "Huawei HG gateway",
-   36
+   35
   ],
   [
    "DrayTek router",
@@ -69,15 +69,15 @@
   ],
   [
    "ISP-branded DSL gateway",
-   22
+   23
   ],
   [
    "IoT OEM default account",
-   20
+   21
   ],
   [
    "firmware backdoor account",
-   18
+   19
   ],
   [
    "SMC Networks CPE",
@@ -201,11 +201,11 @@
  "top_credentials": [
   [
    "admin/admin",
-   18902
+   19025
   ],
   [
    "root/xc3511",
-   18736
+   18707
   ],
   [
    "administrator/",
@@ -213,23 +213,23 @@
   ],
   [
    "root/Zte521",
-   11271
+   11296
   ],
   [
    "root/1234horses",
-   5036
+   5006
   ],
   [
    "admin/123456789",
-   4689
+   4691
   ],
   [
    "root/vertex25ektks123",
-   4674
+   4668
   ],
   [
    "root/root",
-   3297
+   3311
   ],
   [
    "admin/bayandsl",
@@ -237,35 +237,35 @@
   ],
   [
    "root/xmhdipc",
-   2790
+   2792
   ],
   [
    "admin/54321",
-   2723
+   2722
   ],
   [
    "gdcuadmin/gdcuadmin",
    2378
   ],
   [
-   "root/anko",
-   2351
+   "root/admin",
+   2357
   ],
   [
-   "root/admin",
-   2347
+   "root/anko",
+   2352
   ],
   [
    "root/888888",
-   2266
+   2267
   ],
   [
    "service/service",
-   1832
+   1833
   ],
   [
    "root/12345678",
-   1761
+   1769
   ],
   [
    "root/bluehorse",
@@ -273,36 +273,36 @@
   ],
   [
    "guest/12345",
-   1693
+   1692
   ],
   [
    "root/",
-   1445
+   1451
   ],
   [
    "root/12345",
-   1421
+   1425
   ],
   [
    "root/2010vesta",
-   1321
+   1327
   ],
   [
    "888888/888888",
-   1176
+   1177
   ],
   [
    "support/support",
-   1096
+   1095
   ],
   [
    "root/666666",
-   1071
+   1077
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 154,
-  "distinct_credentials": 1278,
+  "distinct_credentials": 1279,
   "distinct_payload_urls": 218,
   "events": 1150718,
   "new_sources": 839,
