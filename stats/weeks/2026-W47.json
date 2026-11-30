@@ -71,10 +71,10 @@
  ],
  "funnel": {
   "connected": 3771,
-  "delivered_sample": 127,
+  "delivered_sample": 128,
   "fetched_payload": 164,
-  "ran_commands": 1327,
-  "returned": 2061,
+  "ran_commands": 1328,
+  "returned": 2065,
   "tried_creds": 1258
  },
  "samples": [
@@ -174,15 +174,15 @@
   ],
   [
    "ISP-branded DSL gateway",
-   67
+   68
   ],
   [
    "IoT OEM default account",
-   47
+   48
   ],
   [
    "firmware backdoor account",
-   43
+   40
   ],
   [
    "embedded web server (boa/goform)",
@@ -190,7 +190,7 @@
   ],
   [
    "SMC Networks CPE",
-   26
+   23
   ],
   [
    "WordPress",
@@ -307,14 +307,6 @@
    7
   ],
   [
-   "123.11.242.70",
-   7
-  ],
-  [
-   "42.180.10.10",
-   7
-  ],
-  [
    "42.224.83.253",
    7
   ],
@@ -325,6 +317,14 @@
   [
    "61.52.193.193",
    7
+  ],
+  [
+   "112.248.80.87",
+   6
+  ],
+  [
+   "123.11.242.70",
+   6
   ]
  ],
  "top_credentials": [
@@ -338,23 +338,23 @@
   ],
   [
    "root/Zte521",
-   42220
+   42264
   ],
   [
    "admin/admin",
-   39295
+   39429
   ],
   [
    "guest/123456",
-   29735
+   30256
   ],
   [
    "root/",
-   26127
+   26131
   ],
   [
    "support/support",
-   24717
+   24722
   ],
   [
    "super/sp-admin",
@@ -362,11 +362,11 @@
   ],
   [
    "root/xmhdipc",
-   22535
+   22571
   ],
   [
    "root/xc3511",
-   22027
+   22030
   ],
   [
    "CUAdmin/CUAdmin",
@@ -374,23 +374,23 @@
   ],
   [
    "gdcuadmin/gdcuadmin",
-   17582
+   17583
   ],
   [
    "admin/12345678",
-   16568
+   16572
   ],
   [
    "nmgcuadmin/nmgcuadmin",
    16519
   ],
   [
-   "admin/54321",
-   15131
+   "root/root",
+   15202
   ],
   [
-   "root/root",
-   14652
+   "admin/54321",
+   15140
   ],
   [
    "admin/meinsm",
@@ -398,41 +398,41 @@
   ],
   [
    "root/Pon521",
-   11641
+   11644
   ],
   [
    "support/support123",
-   9024
+   9313
   ],
   [
    "admin/qwerty",
-   8926
+   8933
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   8592
+   8594
   ],
   [
    "root/vertex25ektks123",
-   8127
+   8154
   ],
   [
    "admin/1234",
-   6752
+   6767
   ],
   [
    "admin/88888888",
-   6708
+   6682
   ],
   [
    "root/2010vesta",
-   6384
+   6431
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 349,
-  "distinct_credentials": 2804,
-  "distinct_payload_urls": 523,
+  "distinct_c2_hosts": 351,
+  "distinct_credentials": 2816,
+  "distinct_payload_urls": 527,
   "events": 9163846,
   "new_sources": 3771,
   "shared_c2_hosts": 96,

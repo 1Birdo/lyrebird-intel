@@ -2,7 +2,7 @@
  "cves": [
   {
    "cve": "CVE-2017-0144",
-   "sources": 20
+   "sources": 43
   },
   {
    "cve": "CVE-2014-8361",
@@ -14,34 +14,37 @@
   }
  ],
  "funnel": {
-  "connected": 239,
-  "delivered_sample": 7,
-  "fetched_payload": 47,
-  "ran_commands": 114,
-  "returned": 174,
-  "tried_creds": 102
+  "connected": 365,
+  "delivered_sample": 12,
+  "fetched_payload": 48,
+  "ran_commands": 175,
+  "returned": 266,
+  "tried_creds": 114
  },
  "samples": [
   "260a7a475dc505f698c7b7c1427c6ff1ab831e6d4eb0192dbb1026c2240cd6cc",
   "38272f0c0c34572684ca78211d2e4cd4e0dabbe75be88c57b460fa628fa41153",
+  "45de1717e09eada83c5f25da57c7667b782ae3b788e7b7bd1de46eb2b10c96a7",
   "5cbf4143204a5290ccf0abbd65ac8b36f8bba1204f364aff7a7ff0fd99c313a2",
   "7407b0f0072c89eff4e2d86ee4e4f16c312c5066463ed8a7b09c880579753a73",
+  "79f7e841e185100040c7e17468326ae6d1045518cb52e4b78b292ce34af88a1c",
   "a9fac398a8bc220f1ae88cbf80c130cbb279e51ee9378b7c5326dcc7008b5f5a",
   "dd8b4df006e565173ca73101658a90795e300128ee6b2beb40484f8e6e0359f2",
-  "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+  "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+  "e34396228024a94990d5a41ed7ab0f8e60972b7186fecf594eede40b7b4ff1f5"
  ],
  "targets": [
+  [
+   "GPON/ONT fibre terminal",
+   47
+  ],
   [
    "DVR / IP camera (OEM default)",
    46
   ],
   [
-   "GPON/ONT fibre terminal",
-   46
-  ],
-  [
    "ZTE CPE",
-   33
+   32
   ],
   [
    "DrayTek router",
@@ -49,7 +52,7 @@
   ],
   [
    "Huawei HG gateway",
-   23
+   24
   ],
   [
    "ISP-branded DSL gateway",
@@ -57,11 +60,11 @@
   ],
   [
    "IoT OEM default account",
-   12
+   13
   ],
   [
    "firmware backdoor account",
-   11
+   12
   ],
   [
    "SMC Networks CPE",
@@ -69,7 +72,7 @@
   ],
   [
    "WordPress",
-   1
+   2
   ]
  ],
  "top_c2_hosts": [
@@ -126,10 +129,6 @@
    3
   ],
   [
-   "123.11.242.70",
-   3
-  ],
-  [
    "123.11.72.58",
    3
   ],
@@ -158,10 +157,6 @@
    3
   ],
   [
-   "42.180.10.10",
-   3
-  ],
-  [
    "42.224.83.253",
    3
   ],
@@ -172,118 +167,126 @@
   [
    "61.137.132.140",
    3
+  ],
+  [
+   "61.52.133.55",
+   3
+  ],
+  [
+   "61.52.193.193",
+   3
   ]
  ],
  "top_credentials": [
   [
+   "666666/666666",
+   26989
+  ],
+  [
    "guest/123456",
-   25544
+   26065
   ],
   [
    "super/sp-admin",
-   23361
+   23648
   ],
   [
    "admin/ho4uku6at",
-   14971
+   14978
   ],
   [
    "admin/admin",
-   11465
-  ],
-  [
-   "root/xmhdipc",
-   9578
+   11642
   ],
   [
    "root/root",
-   9340
+   9934
+  ],
+  [
+   "root/xmhdipc",
+   9687
   ],
   [
    "supervisor/supervisor",
-   8714
+   8717
   ],
   [
    "cuadmin/cu@Hnunicom",
-   8497
+   8514
   ],
   [
    "support/support123",
-   8215
-  ],
-  [
-   "666666/666666",
-   7501
-  ],
-  [
-   "ftp/ftp",
-   6132
+   8505
   ],
   [
    "root/Zte521",
-   6123
+   6291
+  ],
+  [
+   "ftp/ftp",
+   6145
   ],
   [
    "e8telnet/e8telnet",
-   3996
+   4013
   ],
   [
    "localadmin/localadmin",
-   2423
+   2693
   ],
   [
    "root/xc3511",
-   1678
-  ],
-  [
-   "support/1234",
-   1456
+   2044
   ],
   [
    "guest/guest",
-   1455
+   1748
   ],
   [
-   "root/admin",
-   1333
+   "support/1234",
+   1463
   ],
   [
    "root/vizxv",
-   1331
+   1363
+  ],
+  [
+   "root/admin",
+   1360
+  ],
+  [
+   "ubnt/ubnt",
+   1323
   ],
   [
    "support/support",
-   1254
+   1260
   ],
   [
    "root/dreambox",
-   1227
+   1234
+  ],
+  [
+   "root/12341234",
+   1162
   ],
   [
    "root/pass",
-   1069
+   1042
   ],
   [
    "root/svgodie",
-   990
-  ],
-  [
-   "cht/chtsgpon",
-   923
-  ],
-  [
-   "root/12345",
-   910
+   1004
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 182,
-  "distinct_credentials": 532,
-  "distinct_payload_urls": 244,
-  "events": 201011,
-  "new_sources": 118,
-  "shared_c2_hosts": 54,
-  "sources": 239
+  "distinct_c2_hosts": 188,
+  "distinct_credentials": 689,
+  "distinct_payload_urls": 254,
+  "events": 673594,
+  "new_sources": 207,
+  "shared_c2_hosts": 53,
+  "sources": 365
  },
  "window": {
   "days": 1,
