@@ -73,8 +73,8 @@
   "connected": 3409,
   "delivered_sample": 122,
   "fetched_payload": 158,
-  "ran_commands": 1461,
-  "returned": 2003,
+  "ran_commands": 1464,
+  "returned": 2008,
   "tried_creds": 707
  },
  "samples": [
@@ -162,11 +162,11 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   133
+   134
   ],
   [
    "ZTE CPE",
-   103
+   102
   ],
   [
    "Huawei HG gateway",
@@ -178,7 +178,7 @@
   ],
   [
    "ISP-branded DSL gateway",
-   66
+   67
   ],
   [
    "IoT OEM default account",
@@ -194,7 +194,7 @@
   ],
   [
    "SMC Networks CPE",
-   13
+   14
   ],
   [
    "embedded web server (boa/goform)",
@@ -311,14 +311,6 @@
    7
   ],
   [
-   "123.11.242.70",
-   7
-  ],
-  [
-   "42.180.10.10",
-   7
-  ],
-  [
    "42.224.83.253",
    7
   ],
@@ -329,6 +321,14 @@
   [
    "61.52.193.193",
    7
+  ],
+  [
+   "91.240.165.44",
+   7
+  ],
+  [
+   "109.236.46.199",
+   6
   ]
  ],
  "top_credentials": [
@@ -338,15 +338,15 @@
   ],
   [
    "localadmin/localadmin",
-   57413
+   57669
   ],
   [
    "root/Zte521",
-   38714
+   38796
   ],
   [
    "guest/123456",
-   26303
+   26827
   ],
   [
    "super/sp-admin",
@@ -354,23 +354,23 @@
   ],
   [
    "admin/admin",
-   21595
+   21754
   ],
   [
    "CUAdmin/CUAdmin",
-   19941
-  ],
-  [
-   "root/xmhdipc",
-   18966
+   19962
   ],
   [
    "root/root",
-   18766
+   19333
+  ],
+  [
+   "root/xmhdipc",
+   19070
   ],
   [
    "nmgcuadmin/nmgcuadmin",
-   16299
+   16303
   ],
   [
    "administrator/administrator",
@@ -378,27 +378,27 @@
   ],
   [
    "admin/ho4uku6at",
-   15303
+   15309
   ],
   [
    "root/xc3511",
-   12363
+   12439
   ],
   [
    "root/vertex25ektks123",
-   12168
+   12200
   ],
   [
    "root/vizxv",
-   11999
+   12030
   ],
   [
    "support/support123",
-   9233
+   9523
   ],
   [
    "supervisor/supervisor",
-   9154
+   9157
   ],
   [
    "gdcuadmin/gdcuadmin",
@@ -406,11 +406,11 @@
   ],
   [
    "admin/vnpt",
-   8640
+   8641
   ],
   [
    "cuadmin/cu@Hnunicom",
-   8549
+   8551
   ],
   [
    "CMCCAdmin/CMCCAdmin",
@@ -418,25 +418,25 @@
   ],
   [
    "support/support",
-   8001
+   8007
   ],
   [
    "admin/v2mprt",
-   6546
+   6579
   ],
   [
    "root/2010vesta",
-   6423
+   6473
   ],
   [
    "ftp/ftp",
-   6387
+   6373
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 309,
-  "distinct_credentials": 2519,
-  "distinct_payload_urls": 461,
+  "distinct_c2_hosts": 313,
+  "distinct_credentials": 2508,
+  "distinct_payload_urls": 468,
   "events": 7731890,
   "new_sources": 2772,
   "shared_c2_hosts": 97,
