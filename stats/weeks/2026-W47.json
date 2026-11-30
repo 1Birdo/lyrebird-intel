@@ -73,8 +73,8 @@
   "connected": 3771,
   "delivered_sample": 128,
   "fetched_payload": 165,
-  "ran_commands": 1328,
-  "returned": 2121,
+  "ran_commands": 1329,
+  "returned": 2127,
   "tried_creds": 1258
  },
  "samples": [
@@ -153,7 +153,7 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   147
+   146
   ],
   [
    "GPON/ONT fibre terminal",
@@ -165,7 +165,7 @@
   ],
   [
    "Huawei HG gateway",
-   97
+   96
   ],
   [
    "DrayTek router",
@@ -173,7 +173,7 @@
   ],
   [
    "ISP-branded DSL gateway",
-   67
+   68
   ],
   [
    "IoT OEM default account",
@@ -181,7 +181,7 @@
   ],
   [
    "firmware backdoor account",
-   43
+   44
   ],
   [
    "embedded web server (boa/goform)",
@@ -337,23 +337,23 @@
   ],
   [
    "admin/admin",
-   45250
+   45393
   ],
   [
    "root/Zte521",
-   43950
+   43989
   ],
   [
    "root/xc3511",
-   34489
+   34465
   ],
   [
    "guest/123456",
-   29432
+   29434
   ],
   [
    "root/",
-   26429
+   26437
   ],
   [
    "support/support",
@@ -365,73 +365,73 @@
   ],
   [
    "root/xmhdipc",
-   23725
+   23695
   ],
   [
    "CUAdmin/CUAdmin",
-   20383
+   20384
   ],
   [
    "gdcuadmin/gdcuadmin",
-   18158
+   18159
   ],
   [
    "admin/12345678",
-   16623
+   16605
   ],
   [
    "nmgcuadmin/nmgcuadmin",
-   16530
+   16532
   ],
   [
    "admin/54321",
-   15735
+   15740
   ],
   [
    "root/root",
-   14609
+   14621
   ],
   [
    "admin/meinsm",
-   13364
+   13386
   ],
   [
    "root/Pon521",
-   11735
+   11739
   ],
   [
    "root/vertex25ektks123",
-   9740
+   9775
   ],
   [
    "admin/qwerty",
-   9063
+   9068
   ],
   [
    "support/support123",
-   8910
+   8918
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   8708
+   8711
   ],
   [
    "admin/1234",
-   6967
+   6966
   ],
   [
    "admin/88888888",
-   6725
+   6726
   ],
   [
    "root/2010vesta",
-   6336
+   6392
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 360,
-  "distinct_credentials": 2876,
-  "distinct_payload_urls": 543,
+  "distinct_c2_hosts": 361,
+  "distinct_credentials": 2898,
+  "distinct_payload_urls": 544,
   "events": 9163846,
   "new_sources": 3524,
   "shared_c2_hosts": 99,
