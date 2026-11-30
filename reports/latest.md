@@ -6,24 +6,24 @@
 
 ## Summary
 
-365 addresses reached the sensor this week, 207 of them for the first time. 42% got as far as running a command. Event volume collapsed against last week (673,594 against 7,731,890). 6 separate addresses fetched payloads from the same host, `123[.]8[.]81[.]51`. Shared delivery infrastructure across unrelated addresses is the difference between a campaign and a coincidence, though one sensor cannot tell whether that is one operator or several using the same loader.
+513 addresses reached the sensor this week, 309 of them for the first time. 46% got as far as running a command. Event volume collapsed against last week (985,230 against 7,731,890). 17 separate addresses fetched payloads from the same host, `115[.]55[.]229[.]123`. Shared delivery infrastructure across unrelated addresses is the difference between a campaign and a coincidence, though one sensor cannot tell whether that is one operator or several using the same loader.
 
 ## Key figures
 
 | | this week | last week | | |
 |---|---|---|---|---|
-| source addresses | 365 | 3,409 | -3,044 | ▼ -89% |
-| first seen this week | 207 | 2,772 | -2,565 | ▼ -93% |
-| events | 673,594 | 7,731,890 | -7,058,296 | ▼ -91% |
-| distinct credential pairs | 689 | 2,508 | -1,819 | ▼ -73% |
-| payload hosts | 188 | 313 | -125 | ▼ -40% |
+| source addresses | 513 | 3,409 | -2,896 | ▼ -85% |
+| first seen this week | 309 | 2,772 | -2,463 | ▼ -89% |
+| events | 985,230 | 7,731,890 | -6,746,660 | ▼ -87% |
+| distinct credential pairs | 822 | 2,502 | -1,680 | ▼ -67% |
+| payload hosts | 199 | 316 | -117 | ▼ -37% |
 
 > Credential attempts, sessions and payload fetches are **lifetime totals for addresses active this week**, not totals for the week — a per-address rollup covers the whole retention window. They are reported below without a delta, because subtracting two of them would produce a number that is not about this week.
 
-- 251,390 credential attempts
-- 255,660 sessions
-- 241,193 payload fetch attempts
-- 10 distinct samples captured
+- 321,029 credential attempts
+- 326,221 sessions
+- 299,383 payload fetch attempts
+- 23 distinct samples captured
 
 ## How far they got
 
@@ -31,11 +31,11 @@ Counting only the addresses that found this sensor for the first time this week,
 
 | stage | addresses | share |
 |---|---|---|
-| connected | 207 | 100% |
-| tried credentials | 42 | 20% |
-| ran commands | 86 | 42% |
-| fetched a payload | 6 | 3% |
-| delivered a sample | 4 | 2% |
+| connected | 309 | 100% |
+| tried credentials | 71 | 23% |
+| ran commands | 143 | 46% |
+| fetched a payload | 27 | 9% |
+| delivered a sample | 10 | 3% |
 
 A previously unseen address found this machine every 2 minutes on average. It has never been linked, announced or indexed.
 
@@ -43,15 +43,15 @@ A previously unseen address found this machine every 2 minutes on average. It ha
 
 Comparing this week's top 25 of each against last week's. An entry can appear here by being genuinely new, or by rising into the top 25 from below it.
 
-**Payload hosts** — `123[.]8[.]81[.]51`, `196[.]189[.]35[.]172`, `112[.]248[.]80[.]87`
+**Payload hosts** — `115[.]55[.]229[.]123`, `112[.]248[.]80[.]87`, `123[.]8[.]81[.]51`, `42[.]180[.]10[.]10`
 
-**Credential pairs** — `666666/666666`, `e8telnet/e8telnet`, `guest/guest`, `support/1234`, `root/admin`, `ubnt/ubnt`, `root/dreambox`, `root/12341234`
+**Credential pairs** — `666666/666666`, `root/Fireitup`, `e8telnet/e8telnet`, `Administrator/`, `\\/`, `default/default`, `的用户帐户/`, `guest/guest`
 
 **Apparent targets** — none.
 
 ## Gone quiet
 
-In last week's top 25 payload hosts, and not in this week's: `109[.]236[.]46[.]199`, `210[.]208[.]106[.]68`, `91[.]240[.]165[.]44`.
+In last week's top 25 payload hosts, and not in this week's: `109[.]236[.]46[.]199`, `113[.]231[.]211[.]218`, `210[.]208[.]106[.]68`, `91[.]240[.]165[.]44`.
 
 Two reasons an entry lands here, and this sensor cannot always tell them apart: the host stopped, or it fell below the top 25. Absence is weak evidence either way — this is one sensor, and a host that stopped delivering here may simply have stopped delivering *here*.
 
@@ -59,7 +59,8 @@ Two reasons an entry lands here, and this sensor cannot always tell them apart: 
 
 | cve | | addresses | age | description |
 |---|---|---|---|---|
-| `CVE-2017-0144` |  | 43 | 9y |  |
+| `CVE-2017-0144` |  | 60 | 9y |  |
+| `CVE-2022-0543` |  | 3 | 4y |  |
 | `CVE-2014-8361` |  | 1 | 12y |  |
 | `CVE-2016-6277` |  | 1 | 10y |  |
 
@@ -67,35 +68,35 @@ The median attempted vulnerability, weighted by how many addresses tried it, is 
 
 ## Credentials
 
-689 distinct pairs across 230,367 recorded attempts. The ten most common account for 65% of those — a small dictionary applied relentlessly.
+822 distinct pairs across 292,774 recorded attempts. The ten most common account for 56% of those — a small dictionary applied relentlessly.
 
 | username | password | attempts |
 |---|---|---|
-| `666666` | `666666` | 26,989 |
-| `guest` | `123456` | 26,065 |
-| `super` | `sp-admin` | 23,648 |
-| `admin` | `ho4uku6at` | 14,978 |
-| `admin` | `admin` | 11,642 |
-| `root` | `root` | 9,934 |
-| `root` | `xmhdipc` | 9,687 |
-| `supervisor` | `supervisor` | 8,717 |
-| `cuadmin` | `cu@Hnunicom` | 8,514 |
-| `support` | `support123` | 8,505 |
-| `root` | `Zte521` | 6,291 |
-| `ftp` | `ftp` | 6,145 |
+| `666666` | `666666` | 36,022 |
+| `guest` | `123456` | 26,466 |
+| `super` | `sp-admin` | 23,921 |
+| `admin` | `ho4uku6at` | 15,014 |
+| `root` | `xmhdipc` | 14,917 |
+| `admin` | `admin` | 11,932 |
+| `root` | `root` | 11,031 |
+| `support` | `support123` | 8,765 |
+| `supervisor` | `supervisor` | 8,713 |
+| `cuadmin` | `cu@Hnunicom` | 8,528 |
+| `CMCCAdmin` | `CMCCAdmin` | 7,337 |
+| `root` | `Zte521` | 7,225 |
 
 Only pairs tried at least three times by two or more independent addresses are listed. A pair guessed by several unrelated bots is a botnet dictionary entry; a single sighting might be a real person's password typed at the wrong host.
 
 ## What they thought this was
 
-- GPON/ONT fibre terminal — 47 addresses
-- DVR / IP camera (OEM default) — 46 addresses
-- ZTE CPE — 32 addresses
-- DrayTek router — 25 addresses
-- Huawei HG gateway — 24 addresses
-- ISP-branded DSL gateway — 15 addresses
-- IoT OEM default account — 13 addresses
-- firmware backdoor account — 12 addresses
+- DVR / IP camera (OEM default) — 71 addresses
+- GPON/ONT fibre terminal — 55 addresses
+- ZTE CPE — 38 addresses
+- DrayTek router — 27 addresses
+- Huawei HG gateway — 27 addresses
+- ISP-branded DSL gateway — 17 addresses
+- IoT OEM default account — 16 addresses
+- firmware backdoor account — 15 addresses
 
 Inferred from the credentials and request paths chosen, which only make sense against those device families. It describes what the attacker was hunting, not anything about this machine.
 
@@ -110,4 +111,4 @@ Inferred from the credentials and request paths chosen, which only make sense ag
 
 Indicators, samples and per-address write-ups: https://github.com/1Birdo/lyrebird-intel
 
-*Generated 2026-11-30 12:06 UTC.*
+*Generated 2026-11-30 18:12 UTC.*
