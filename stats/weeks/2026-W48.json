@@ -73,9 +73,9 @@
   "connected": 3409,
   "delivered_sample": 122,
   "fetched_payload": 159,
-  "ran_commands": 1467,
-  "returned": 2014,
-  "tried_creds": 707
+  "ran_commands": 1465,
+  "returned": 1998,
+  "tried_creds": 706
  },
  "samples": [
   "047a8afc6f0bd6d81fa0c1c86076b0c3d68c35371e38d2eec8d5dde3dc7f6f24",
@@ -111,9 +111,11 @@
   "72e2c5ac082fe501730437824ee4374c4e5e34492a26df0331064e5c27764773",
   "7407b0f0072c89eff4e2d86ee4e4f16c312c5066463ed8a7b09c880579753a73",
   "75c4a0d683726bcd4a2f77f43301686e911dbe4bcdc1526389df65b2cbd3e8d1",
+  "7625470866eb9952013b1fd67686535af6f5227ac9a1d7bcca02845b5787ad08",
   "76ac14ec459aa4237f67fe23f8e970ee37569412fa624ab9094aee3a006cb83a",
   "79c8493c62ed5eecb6ce0bcf439eb89c7da1527bd864ab84900fecfb4b13906d",
   "79f7e841e185100040c7e17468326ae6d1045518cb52e4b78b292ce34af88a1c",
+  "7c61c47658a1b09e4551718686997cae53a930013d27e6d73aa6270000f7354c",
   "7c7579c2d47ee5e7f35e7cf61f11b8eadd35b045b72bec3a49b23bb211852581",
   "8cb3e7ca7d29207906f3868ad099a1a2d74b67be4072e666d1e566cb126f92cf",
   "949acf01d8c2cc136a8bf153bfadf7d1a333a6865c73079337d5b05c85e7b909",
@@ -123,6 +125,7 @@
   "a9fac398a8bc220f1ae88cbf80c130cbb279e51ee9378b7c5326dcc7008b5f5a",
   "ab7f307cd22f11f24c64be2231c443a81d03ff060b244790ed43912430bf5b8d",
   "ac0c286763ddb8b78d6f96a3facd4937250d5bac16ed1519acb48a24a6a7a8a8",
+  "b3eab572c3cf2117f570b9a8883807e90b3cac54561b7130939be3228f580534",
   "bbfd459976e29b179e11f6698a082410b1bc74e4d188f841c9e767cab4680f5a",
   "bc23ee7926d48e32b366c2168a339c7748fc893db2fd355c93afa6fce12d4e32",
   "bc36e729c6463e7120677c0d59b9d793401b320520201043048577d4d94cee28",
@@ -166,19 +169,19 @@
   ],
   [
    "ZTE CPE",
-   103
+   102
   ],
   [
    "Huawei HG gateway",
-   81
+   84
   ],
   [
    "DrayTek router",
-   74
+   76
   ],
   [
    "ISP-branded DSL gateway",
-   67
+   66
   ],
   [
    "IoT OEM default account",
@@ -186,19 +189,19 @@
   ],
   [
    "firmware backdoor account",
-   37
+   40
   ],
   [
    "WordPress",
    15
   ],
   [
-   "embedded web server (boa/goform)",
+   "SMC Networks CPE",
    13
   ],
   [
-   "SMC Networks CPE",
-   12
+   "embedded web server (boa/goform)",
+   13
   ],
   [
    "Hikvision / ONVIF camera",
@@ -338,108 +341,108 @@
   ],
   [
    "localadmin/localadmin",
-   58067
+   58068
   ],
   [
    "root/Zte521",
-   39081
+   38729
   ],
   [
    "guest/123456",
-   27770
+   27756
   ],
   [
    "super/sp-admin",
-   23848
+   23813
   ],
   [
    "admin/admin",
-   22077
+   21399
   ],
   [
    "root/root",
-   20315
+   20299
   ],
   [
    "CUAdmin/CUAdmin",
-   19992
+   19971
   ],
   [
    "root/xmhdipc",
-   19213
+   19173
   ],
   [
    "nmgcuadmin/nmgcuadmin",
-   16303
+   16295
   ],
   [
    "administrator/administrator",
-   15622
+   15574
   ],
   [
    "admin/ho4uku6at",
-   15315
+   15293
   ],
   [
    "root/xc3511",
-   12618
+   12590
   ],
   [
    "root/vertex25ektks123",
-   12229
+   12203
   ],
   [
    "root/vizxv",
-   12055
+   12032
   ],
   [
    "support/support123",
-   10007
+   9976
   ],
   [
    "supervisor/supervisor",
-   9168
+   9935
   ],
   [
    "gdcuadmin/gdcuadmin",
    9002
   ],
   [
-   "admin/vnpt",
-   8643
+   "cuadmin/cu@Hnunicom",
+   8706
   ],
   [
-   "cuadmin/cu@Hnunicom",
-   8557
+   "admin/vnpt",
+   8629
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   8134
+   8113
   ],
   [
    "support/support",
-   8037
+   8088
   ],
   [
    "admin/v2mprt",
-   6629
+   6610
   ],
   [
    "root/2010vesta",
-   6530
+   6513
   ],
   [
    "ftp/ftp",
-   6421
+   6444
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 323,
-  "distinct_credentials": 2508,
-  "distinct_payload_urls": 484,
+  "distinct_c2_hosts": 321,
+  "distinct_credentials": 2481,
+  "distinct_payload_urls": 483,
   "events": 7731890,
-  "new_sources": 2772,
-  "shared_c2_hosts": 100,
+  "new_sources": 2825,
+  "shared_c2_hosts": 103,
   "sources": 3409
  },
  "window": {
