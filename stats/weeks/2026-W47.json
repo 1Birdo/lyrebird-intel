@@ -13,6 +13,10 @@
    "sources": 5
   },
   {
+   "cve": "CVE-2017-17215",
+   "sources": 3
+  },
+  {
    "cve": "CVE-2021-36260",
    "sources": 3
   },
@@ -22,10 +26,6 @@
   },
   {
    "cve": "CVE-2016-6277",
-   "sources": 2
-  },
-  {
-   "cve": "CVE-2017-17215",
    "sources": 2
   },
   {
@@ -65,8 +65,8 @@
   "connected": 3173,
   "delivered_sample": 116,
   "fetched_payload": 143,
-  "ran_commands": 1156,
-  "returned": 1797,
+  "ran_commands": 1159,
+  "returned": 1801,
   "tried_creds": 950
  },
  "samples": [
@@ -141,35 +141,35 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   130
+   132
   ],
   [
    "GPON/ONT fibre terminal",
-   127
+   126
   ],
   [
    "ZTE CPE",
-   96
+   94
   ],
   [
    "Huawei HG gateway",
-   83
+   84
   ],
   [
    "DrayTek router",
-   78
+   79
   ],
   [
    "ISP-branded DSL gateway",
-   60
+   59
   ],
   [
    "IoT OEM default account",
-   40
+   41
   ],
   [
    "firmware backdoor account",
-   37
+   38
   ],
   [
    "embedded web server (boa/goform)",
@@ -286,6 +286,10 @@
    7
   ],
   [
+   "123.11.242.70",
+   7
+  ],
+  [
    "174.105.154.212",
    7
   ],
@@ -306,10 +310,6 @@
    6
   ],
   [
-   "123.11.242.70",
-   6
-  ],
-  [
    "138.204.196.254",
    6
   ]
@@ -325,39 +325,39 @@
   ],
   [
    "root/Zte521",
-   40985
+   41032
   ],
   [
    "admin/admin",
-   33446
+   33616
   ],
   [
    "guest/123456",
-   31096
+   31097
   ],
   [
    "root/",
-   25860
+   25867
   ],
   [
    "support/support",
-   24596
+   24613
   ],
   [
    "super/sp-admin",
-   23816
+   23812
   ],
   [
    "root/xmhdipc",
-   20574
+   20576
   ],
   [
    "CUAdmin/CUAdmin",
-   19716
+   19713
   ],
   [
    "admin/12345678",
-   16523
+   16526
   ],
   [
    "nmgcuadmin/nmgcuadmin",
@@ -365,11 +365,11 @@
   ],
   [
    "root/xc3511",
-   16468
+   16506
   ],
   [
    "gdcuadmin/gdcuadmin",
-   15652
+   15645
   ],
   [
    "root/root",
@@ -377,39 +377,39 @@
   ],
   [
    "admin/54321",
-   13410
+   13390
   ],
   [
    "admin/meinsm",
-   13239
+   13231
   ],
   [
    "root/Pon521",
-   11554
+   11566
   ],
   [
    "support/support123",
-   9707
+   9714
   ],
   [
    "admin/qwerty",
-   8811
+   8823
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   8449
+   8436
   ],
   [
    "admin/1234",
-   6593
+   6597
   ],
   [
    "admin/88888888",
-   6584
+   6586
   ],
   [
    "root/2010vesta",
-   6416
+   6426
   ],
   [
    "ftp/ftp",
@@ -417,12 +417,12 @@
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 332,
-  "distinct_credentials": 2350,
-  "distinct_payload_urls": 504,
+  "distinct_c2_hosts": 334,
+  "distinct_credentials": 2373,
+  "distinct_payload_urls": 508,
   "events": 8252167,
   "new_sources": 3173,
-  "shared_c2_hosts": 94,
+  "shared_c2_hosts": 95,
   "sources": 3173
  },
  "window": {
