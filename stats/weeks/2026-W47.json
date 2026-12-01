@@ -65,8 +65,8 @@
   "connected": 3173,
   "delivered_sample": 116,
   "fetched_payload": 143,
-  "ran_commands": 1155,
-  "returned": 1796,
+  "ran_commands": 1156,
+  "returned": 1797,
   "tried_creds": 950
  },
  "samples": [
@@ -145,11 +145,11 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   128
+   127
   ],
   [
    "ZTE CPE",
-   95
+   96
   ],
   [
    "Huawei HG gateway",
@@ -157,19 +157,19 @@
   ],
   [
    "DrayTek router",
-   80
+   78
   ],
   [
    "ISP-branded DSL gateway",
-   58
+   60
   ],
   [
    "IoT OEM default account",
-   41
+   40
   ],
   [
    "firmware backdoor account",
-   35
+   37
   ],
   [
    "embedded web server (boa/goform)",
@@ -177,7 +177,7 @@
   ],
   [
    "SMC Networks CPE",
-   21
+   22
   ],
   [
    "WordPress",
@@ -317,7 +317,7 @@
  "top_credentials": [
   [
    "localadmin/localadmin",
-   47461
+   47460
   ],
   [
    "administrator/",
@@ -325,31 +325,31 @@
   ],
   [
    "root/Zte521",
-   40943
+   40985
   ],
   [
    "admin/admin",
-   33301
+   33446
   ],
   [
    "guest/123456",
-   31095
+   31096
   ],
   [
    "root/",
-   25851
+   25860
   ],
   [
    "support/support",
-   24588
+   24596
   ],
   [
    "super/sp-admin",
-   23825
+   23816
   ],
   [
    "root/xmhdipc",
-   20605
+   20574
   ],
   [
    "CUAdmin/CUAdmin",
@@ -357,55 +357,55 @@
   ],
   [
    "admin/12345678",
-   16524
+   16523
   ],
   [
    "nmgcuadmin/nmgcuadmin",
-   16488
+   16514
   ],
   [
    "root/xc3511",
-   16465
+   16468
   ],
   [
    "gdcuadmin/gdcuadmin",
-   15650
+   15652
   ],
   [
    "root/root",
-   14903
+   14907
   ],
   [
    "admin/54321",
-   13403
+   13410
   ],
   [
    "admin/meinsm",
-   13231
+   13239
   ],
   [
    "root/Pon521",
-   11558
+   11554
   ],
   [
    "support/support123",
-   9706
+   9707
   ],
   [
    "admin/qwerty",
-   8829
+   8811
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   8438
+   8449
   ],
   [
    "admin/1234",
-   6587
+   6593
   ],
   [
    "admin/88888888",
-   6568
+   6584
   ],
   [
    "root/2010vesta",
@@ -413,16 +413,16 @@
   ],
   [
    "ftp/ftp",
-   6133
+   6132
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 329,
-  "distinct_credentials": 2349,
-  "distinct_payload_urls": 499,
+  "distinct_c2_hosts": 332,
+  "distinct_credentials": 2350,
+  "distinct_payload_urls": 504,
   "events": 8252167,
   "new_sources": 3173,
-  "shared_c2_hosts": 93,
+  "shared_c2_hosts": 94,
   "sources": 3173
  },
  "window": {

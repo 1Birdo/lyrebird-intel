@@ -71,11 +71,11 @@
  ],
  "funnel": {
   "connected": 3409,
-  "delivered_sample": 122,
+  "delivered_sample": 123,
   "fetched_payload": 159,
-  "ran_commands": 1465,
-  "returned": 1998,
-  "tried_creds": 706
+  "ran_commands": 1466,
+  "returned": 2002,
+  "tried_creds": 708
  },
  "samples": [
   "047a8afc6f0bd6d81fa0c1c86076b0c3d68c35371e38d2eec8d5dde3dc7f6f24",
@@ -169,7 +169,7 @@
   ],
   [
    "ZTE CPE",
-   102
+   103
   ],
   [
    "Huawei HG gateway",
@@ -177,15 +177,15 @@
   ],
   [
    "DrayTek router",
-   76
+   75
   ],
   [
    "ISP-branded DSL gateway",
-   66
+   65
   ],
   [
    "IoT OEM default account",
-   43
+   42
   ],
   [
    "firmware backdoor account",
@@ -197,7 +197,7 @@
   ],
   [
    "SMC Networks CPE",
-   13
+   14
   ],
   [
    "embedded web server (boa/goform)",
@@ -341,105 +341,105 @@
   ],
   [
    "localadmin/localadmin",
-   58068
+   58073
   ],
   [
    "root/Zte521",
-   38729
+   38958
   ],
   [
    "guest/123456",
-   27756
+   27759
   ],
   [
    "super/sp-admin",
-   23813
+   23816
   ],
   [
    "admin/admin",
-   21399
+   21617
   ],
   [
    "root/root",
-   20299
+   20445
   ],
   [
    "CUAdmin/CUAdmin",
-   19971
+   19976
   ],
   [
    "root/xmhdipc",
-   19173
+   19202
   ],
   [
    "nmgcuadmin/nmgcuadmin",
-   16295
+   16296
   ],
   [
    "administrator/administrator",
-   15574
+   15577
   ],
   [
    "admin/ho4uku6at",
-   15293
+   15295
   ],
   [
    "root/xc3511",
-   12590
+   12663
   ],
   [
    "root/vertex25ektks123",
-   12203
+   12205
   ],
   [
    "root/vizxv",
-   12032
-  ],
-  [
-   "support/support123",
-   9976
+   12048
   ],
   [
    "supervisor/supervisor",
-   9935
+   10904
+  ],
+  [
+   "support/support123",
+   9984
   ],
   [
    "gdcuadmin/gdcuadmin",
-   9002
+   9001
   ],
   [
    "cuadmin/cu@Hnunicom",
-   8706
+   8869
   ],
   [
    "admin/vnpt",
-   8629
-  ],
-  [
-   "CMCCAdmin/CMCCAdmin",
-   8113
+   8630
   ],
   [
    "support/support",
-   8088
+   8244
+  ],
+  [
+   "CMCCAdmin/CMCCAdmin",
+   8111
   ],
   [
    "admin/v2mprt",
-   6610
+   6631
   ],
   [
    "root/2010vesta",
-   6513
+   6510
   ],
   [
    "ftp/ftp",
-   6444
+   6467
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 321,
-  "distinct_credentials": 2481,
-  "distinct_payload_urls": 483,
+  "distinct_c2_hosts": 326,
+  "distinct_credentials": 2502,
+  "distinct_payload_urls": 491,
   "events": 7731890,
   "new_sources": 2825,
   "shared_c2_hosts": 103,
