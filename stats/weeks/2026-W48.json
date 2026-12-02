@@ -13,10 +13,6 @@
    "sources": 8
   },
   {
-   "cve": "CVE-2017-9841",
-   "sources": 6
-  },
-  {
    "cve": "CVE-2021-36260",
    "sources": 6
   },
@@ -30,6 +26,10 @@
   },
   {
    "cve": "CVE-2017-17215",
+   "sources": 5
+  },
+  {
+   "cve": "CVE-2017-9841",
    "sources": 5
   },
   {
@@ -72,9 +72,9 @@
  "funnel": {
   "connected": 3409,
   "delivered_sample": 123,
-  "fetched_payload": 159,
-  "ran_commands": 1471,
-  "returned": 2015,
+  "fetched_payload": 160,
+  "ran_commands": 1467,
+  "returned": 2001,
   "tried_creds": 708
  },
  "samples": [
@@ -145,11 +145,11 @@
   "e7671eb9cd38d91377a3666497cb252a6d4f797d8768b7d61895f7838f41fadb",
   "e8260137e47131e38f1a164ded9690d0341596ca8849368994392b2526bac245",
   "e8705b8cef34e528ac3cf80a4479393f5fe066f56d85a447708c89fea072dbda",
-  "edfb4d25c64327c8aa76434c8cee65a3fd6ef2da8b455402d4ae4aa2c3099a59",
   "ee637c722293880ee8fe966f8470af4c6df61bc3b026a8cc78b58b3c75e7add3",
   "efd986c7182a1515045018062d1096815ca9d012a8dc5c175d5ecc1a378debd9",
   "f3d7185122d325ceb750c3460905bdf759d8ac3de67d1780fbd6ac545b19bd42",
   "f4b1a233c3172a9e929fe799323686f1d522c72d5df16fa79cd84bcf644a4799",
+  "f576e979d669eb651a41d62c64d350a88dfab128411a83c1d25e8b206ba43496",
   "f74a8b06db4f8f48f4a19ea5c01bade2a0dfb9290c4ed04a3f1a3eaa298a843d",
   "f86119462a3977e91e7fde0618e47ff4b17a7c434fa9be131a69ac883c24f998",
   "f9a1842956e668183187e72f5ec4869704d091543f6b70965273173f019b037d",
@@ -169,11 +169,11 @@
   ],
   [
    "ZTE CPE",
-   104
+   105
   ],
   [
    "Huawei HG gateway",
-   84
+   83
   ],
   [
    "DrayTek router",
@@ -181,7 +181,7 @@
   ],
   [
    "ISP-branded DSL gateway",
-   66
+   67
   ],
   [
    "IoT OEM default account",
@@ -193,14 +193,14 @@
   ],
   [
    "WordPress",
-   15
-  ],
-  [
-   "SMC Networks CPE",
-   13
+   14
   ],
   [
    "embedded web server (boa/goform)",
+   14
+  ],
+  [
+   "SMC Networks CPE",
    13
   ],
   [
@@ -221,10 +221,6 @@
   ],
   [
    "Apache HTTP Server (CGI)",
-   1
-  ],
-  [
-   "MikroTik RouterOS",
    1
   ],
   [
@@ -250,7 +246,11 @@
    10
   ],
   [
-   "100.10.0.255",
+   "210.208.116.107",
+   9
+  ],
+  [
+   "100.10.4.108",
    8
   ],
   [
@@ -270,19 +270,15 @@
    8
   ],
   [
+   "123.11.242.70",
+   8
+  ],
+  [
    "123.11.72.58",
    8
   ],
   [
-   "182.126.127.178",
-   8
-  ],
-  [
    "182.127.177.115",
-   8
-  ],
-  [
-   "210.208.116.107",
    8
   ],
   [
@@ -306,8 +302,8 @@
    8
   ],
   [
-   "100.10.4.108",
-   7
+   "61.52.193.193",
+   8
   ],
   [
    "113.231.211.218",
@@ -322,7 +318,7 @@
    7
   ],
   [
-   "61.52.193.193",
+   "61.53.121.121",
    7
   ],
   [
@@ -341,108 +337,108 @@
   ],
   [
    "localadmin/localadmin",
-   58083
+   58088
   ],
   [
    "root/Zte521",
-   39377
+   38925
   ],
   [
    "guest/123456",
-   27765
+   28194
   ],
   [
    "super/sp-admin",
-   23826
+   23805
   ],
   [
    "admin/admin",
-   21999
+   21332
   ],
   [
    "root/root",
-   20839
+   21310
   ],
   [
    "CUAdmin/CUAdmin",
    19985
   ],
   [
-   "root/xmhdipc",
-   19234
+   "nmgcuadmin/nmgcuadmin",
+   16303
   ],
   [
-   "nmgcuadmin/nmgcuadmin",
-   16297
+   "root/xmhdipc",
+   15905
   ],
   [
    "administrator/administrator",
-   15579
+   15560
   ],
   [
    "admin/ho4uku6at",
-   15302
+   15293
+  ],
+  [
+   "root/",
+   14704
   ],
   [
    "root/xc3511",
-   12770
+   12830
   ],
   [
    "supervisor/supervisor",
-   12671
+   12623
   ],
   [
    "root/vertex25ektks123",
-   12213
+   12180
   ],
   [
    "root/vizxv",
-   12109
+   12065
   ],
   [
    "support/support123",
-   9992
+   10186
   ],
   [
    "cuadmin/cu@Hnunicom",
-   9212
+   9205
   ],
   [
    "gdcuadmin/gdcuadmin",
-   9004
+   8986
   ],
   [
    "admin/vnpt",
-   8639
+   8631
   ],
   [
    "support/support",
-   8462
+   8512
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   8117
-  ],
-  [
-   "admin/v2mprt",
-   6661
-  ],
-  [
-   "root/2010vesta",
-   6547
+   8090
   ],
   [
    "ftp/ftp",
-   6520
+   6562
+  ],
+  [
+   "root/2010vesta",
+   6501
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 334,
-  "distinct_credentials": 2507,
-  "distinct_payload_urls": 506,
+  "distinct_credentials": 2499,
+  "distinct_payload_urls": 510,
   "events": 7731890,
-  "new_sources": 2825,
-  "shared_c2_hosts": 107,
+  "new_sources": 2885,
+  "shared_c2_hosts": 106,
   "sources": 3409
  },
  "window": {
