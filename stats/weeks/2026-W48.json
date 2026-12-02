@@ -2,11 +2,11 @@
  "cves": [
   {
    "cve": "CVE-2017-0144",
-   "sources": 484
+   "sources": 485
   },
   {
    "cve": "CVE-2022-0543",
-   "sources": 9
+   "sources": 10
   },
   {
    "cve": "CVE-2021-35394",
@@ -73,9 +73,9 @@
   "connected": 3409,
   "delivered_sample": 123,
   "fetched_payload": 160,
-  "ran_commands": 1467,
-  "returned": 2001,
-  "tried_creds": 708
+  "ran_commands": 1469,
+  "returned": 2009,
+  "tried_creds": 709
  },
  "samples": [
   "047a8afc6f0bd6d81fa0c1c86076b0c3d68c35371e38d2eec8d5dde3dc7f6f24",
@@ -161,7 +161,7 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   146
+   147
   ],
   [
    "GPON/ONT fibre terminal",
@@ -169,11 +169,11 @@
   ],
   [
    "ZTE CPE",
-   105
+   104
   ],
   [
    "Huawei HG gateway",
-   83
+   82
   ],
   [
    "DrayTek router",
@@ -181,15 +181,19 @@
   ],
   [
    "ISP-branded DSL gateway",
-   67
+   68
   ],
   [
    "IoT OEM default account",
-   43
+   42
   ],
   [
    "firmware backdoor account",
    38
+  ],
+  [
+   "SMC Networks CPE",
+   14
   ],
   [
    "WordPress",
@@ -198,10 +202,6 @@
   [
    "embedded web server (boa/goform)",
    14
-  ],
-  [
-   "SMC Networks CPE",
-   13
   ],
   [
    "Hikvision / ONVIF camera",
@@ -337,105 +337,105 @@
   ],
   [
    "localadmin/localadmin",
-   58088
+   58097
   ],
   [
    "root/Zte521",
-   38925
+   39006
   ],
   [
    "guest/123456",
-   28194
+   28727
+  ],
+  [
+   "root/",
+   23877
   ],
   [
    "super/sp-admin",
    23805
   ],
   [
-   "admin/admin",
-   21332
+   "root/root",
+   22004
   ],
   [
-   "root/root",
-   21310
+   "admin/admin",
+   21542
   ],
   [
    "CUAdmin/CUAdmin",
-   19985
+   19991
   ],
   [
    "nmgcuadmin/nmgcuadmin",
-   16303
+   16296
   ],
   [
    "root/xmhdipc",
-   15905
+   15921
   ],
   [
    "administrator/administrator",
-   15560
+   15572
   ],
   [
    "admin/ho4uku6at",
-   15293
-  ],
-  [
-   "root/",
-   14704
+   15303
   ],
   [
    "root/xc3511",
-   12830
+   12923
   ],
   [
    "supervisor/supervisor",
-   12623
+   12631
   ],
   [
    "root/vertex25ektks123",
-   12180
+   12181
   ],
   [
    "root/vizxv",
-   12065
+   12066
   ],
   [
    "support/support123",
-   10186
+   10443
   ],
   [
    "cuadmin/cu@Hnunicom",
-   9205
+   9204
   ],
   [
    "gdcuadmin/gdcuadmin",
    8986
   ],
   [
-   "admin/vnpt",
-   8631
+   "support/support",
+   8657
   ],
   [
-   "support/support",
-   8512
+   "admin/vnpt",
+   8645
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   8090
+   8103
   ],
   [
    "ftp/ftp",
-   6562
+   6589
   ],
   [
    "root/2010vesta",
-   6501
+   6509
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 334,
-  "distinct_credentials": 2499,
-  "distinct_payload_urls": 510,
+  "distinct_c2_hosts": 336,
+  "distinct_credentials": 2492,
+  "distinct_payload_urls": 513,
   "events": 7731890,
   "new_sources": 2885,
   "shared_c2_hosts": 106,
