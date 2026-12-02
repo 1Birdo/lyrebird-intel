@@ -63,10 +63,10 @@
  ],
  "funnel": {
   "connected": 3173,
-  "delivered_sample": 116,
+  "delivered_sample": 117,
   "fetched_payload": 143,
   "ran_commands": 1159,
-  "returned": 1801,
+  "returned": 1806,
   "tried_creds": 950
  },
  "samples": [
@@ -141,19 +141,19 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   132
+   131
   ],
   [
    "GPON/ONT fibre terminal",
-   126
+   127
   ],
   [
    "ZTE CPE",
-   94
+   95
   ],
   [
    "Huawei HG gateway",
-   84
+   83
   ],
   [
    "DrayTek router",
@@ -165,11 +165,11 @@
   ],
   [
    "IoT OEM default account",
-   41
+   43
   ],
   [
    "firmware backdoor account",
-   38
+   37
   ],
   [
    "embedded web server (boa/goform)",
@@ -177,7 +177,7 @@
   ],
   [
    "SMC Networks CPE",
-   22
+   21
   ],
   [
    "WordPress",
@@ -286,10 +286,6 @@
    7
   ],
   [
-   "123.11.242.70",
-   7
-  ],
-  [
    "174.105.154.212",
    7
   ],
@@ -310,6 +306,10 @@
    6
   ],
   [
+   "123.11.242.70",
+   6
+  ],
+  [
    "138.204.196.254",
    6
   ]
@@ -317,7 +317,7 @@
  "top_credentials": [
   [
    "localadmin/localadmin",
-   47460
+   47461
   ],
   [
    "administrator/",
@@ -325,100 +325,100 @@
   ],
   [
    "root/Zte521",
-   41032
+   41063
   ],
   [
    "admin/admin",
-   33616
+   33750
   ],
   [
    "guest/123456",
-   31097
+   31102
   ],
   [
    "root/",
-   25867
+   25870
   ],
   [
    "support/support",
-   24613
+   24609
   ],
   [
    "super/sp-admin",
-   23812
+   23817
   ],
   [
    "root/xmhdipc",
-   20576
+   20573
   ],
   [
    "CUAdmin/CUAdmin",
-   19713
+   19718
   ],
   [
    "admin/12345678",
-   16526
+   16516
   ],
   [
    "nmgcuadmin/nmgcuadmin",
-   16514
+   16515
   ],
   [
    "root/xc3511",
-   16506
+   16508
   ],
   [
    "gdcuadmin/gdcuadmin",
-   15645
+   15646
   ],
   [
    "root/root",
-   14907
+   14917
   ],
   [
    "admin/54321",
-   13390
+   13425
   ],
   [
    "admin/meinsm",
-   13231
+   13236
   ],
   [
    "root/Pon521",
-   11566
+   11573
   ],
   [
    "support/support123",
-   9714
+   9717
   ],
   [
    "admin/qwerty",
-   8823
+   8825
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   8436
+   8438
   ],
   [
    "admin/1234",
-   6597
+   6599
   ],
   [
    "admin/88888888",
-   6586
+   6588
   ],
   [
    "root/2010vesta",
-   6426
+   6416
   ],
   [
    "ftp/ftp",
-   6132
+   6128
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 334,
-  "distinct_credentials": 2373,
+  "distinct_credentials": 2375,
   "distinct_payload_urls": 508,
   "events": 8252167,
   "new_sources": 3173,
