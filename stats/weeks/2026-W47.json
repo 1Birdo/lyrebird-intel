@@ -63,10 +63,10 @@
  ],
  "funnel": {
   "connected": 2569,
-  "delivered_sample": 100,
+  "delivered_sample": 101,
   "fetched_payload": 126,
-  "ran_commands": 993,
-  "returned": 1534,
+  "ran_commands": 994,
+  "returned": 1537,
   "tried_creds": 673
  },
  "samples": [
@@ -147,15 +147,15 @@
   ],
   [
    "ISP-branded DSL gateway",
-   49
+   48
   ],
   [
    "IoT OEM default account",
-   38
+   39
   ],
   [
    "firmware backdoor account",
-   35
+   38
   ],
   [
    "embedded web server (boa/goform)",
@@ -167,7 +167,7 @@
   ],
   [
    "WordPress",
-   6
+   7
   ],
   [
    "Apache Tomcat / Struts",
@@ -307,27 +307,27 @@
   ],
   [
    "root/Zte521",
-   40149
+   40193
   ],
   [
    "guest/123456",
-   31293
+   31848
   ],
   [
    "admin/admin",
-   31089
+   31247
   ],
   [
    "root/",
-   25536
+   25545
   ],
   [
    "support/support",
-   24502
+   24500
   ],
   [
    "super/sp-admin",
-   23741
+   23755
   ],
   [
    "CUAdmin/CUAdmin",
@@ -339,7 +339,7 @@
   ],
   [
    "admin/12345678",
-   16457
+   16450
   ],
   [
    "nmgcuadmin/nmgcuadmin",
@@ -347,31 +347,31 @@
   ],
   [
    "root/root",
-   15229
+   15806
   ],
   [
    "root/xc3511",
-   15077
+   15078
   ],
   [
    "gdcuadmin/gdcuadmin",
-   14200
+   14212
   ],
   [
    "support/support123",
-   10042
+   10307
   ],
   [
    "root/Pon521",
-   8708
+   8710
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   8310
+   8311
   ],
   [
    "admin/qwerty",
-   6640
+   6647
   ],
   [
    "admin/88888888",
@@ -383,11 +383,11 @@
   ],
   [
    "admin/1234",
-   6221
+   6226
   ],
   [
    "ftp/ftp",
-   6143
+   6152
   ],
   [
    "support/1234",
@@ -395,12 +395,12 @@
   ],
   [
    "root/vertex25ektks123",
-   5308
+   5321
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 309,
-  "distinct_credentials": 2164,
+  "distinct_credentials": 2125,
   "distinct_payload_urls": 473,
   "events": 7128896,
   "new_sources": 2569,
