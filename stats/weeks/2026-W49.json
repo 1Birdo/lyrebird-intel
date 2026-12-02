@@ -2,11 +2,11 @@
  "cves": [
   {
    "cve": "CVE-2017-0144",
-   "sources": 155
+   "sources": 178
   },
   {
    "cve": "CVE-2022-0543",
-   "sources": 6
+   "sources": 7
   },
   {
    "cve": "CVE-2017-17215",
@@ -30,12 +30,12 @@
   }
  ],
  "funnel": {
-  "connected": 1309,
-  "delivered_sample": 48,
-  "fetched_payload": 97,
-  "ran_commands": 566,
-  "returned": 814,
-  "tried_creds": 316
+  "connected": 1407,
+  "delivered_sample": 53,
+  "fetched_payload": 99,
+  "ran_commands": 611,
+  "returned": 884,
+  "tried_creds": 336
  },
  "samples": [
   "031443f0c0d7c9aaf10b55ca2efdeb5b6d3790d6985bc0a3e23cb95c564df6a9",
@@ -62,6 +62,7 @@
   "7c61c47658a1b09e4551718686997cae53a930013d27e6d73aa6270000f7354c",
   "809c1109d4d1a5f80b4d4e72ccd5db06184710d866ea0d31b0661796f6d00569",
   "83db3c9fccd35780dda8f30ea780aefb24af2f3ebdeecb0692549c5e89268ff7",
+  "8950f02d238f02144d8691509eefe140b88a35d6eb0948f82579ab52dc26ffe9",
   "a9fac398a8bc220f1ae88cbf80c130cbb279e51ee9378b7c5326dcc7008b5f5a",
   "b3eab572c3cf2117f570b9a8883807e90b3cac54561b7130939be3228f580534",
   "bab3066759101b8b799fbf34dff23a37e97c20a6c46ab390ec5cd27c353f0d48",
@@ -83,33 +84,34 @@
   "efd986c7182a1515045018062d1096815ca9d012a8dc5c175d5ecc1a378debd9",
   "f576e979d669eb651a41d62c64d350a88dfab128411a83c1d25e8b206ba43496",
   "f74a8b06db4f8f48f4a19ea5c01bade2a0dfb9290c4ed04a3f1a3eaa298a843d",
+  "f86119462a3977e91e7fde0618e47ff4b17a7c434fa9be131a69ac883c24f998",
   "fe83aadea6146620f3c37a87ce89fcef377109c47a1b823454b72607c901de62",
   "ff852014d11be825135af964a1c5374335299453e35c76cefd19b394a66a8ee3"
  ],
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   87
+   88
   ],
   [
    "GPON/ONT fibre terminal",
-   84
+   85
   ],
   [
    "ZTE CPE",
-   61
+   60
   ],
   [
    "Huawei HG gateway",
-   43
+   44
   ],
   [
    "DrayTek router",
-   40
+   41
   ],
   [
    "ISP-branded DSL gateway",
-   34
+   35
   ],
   [
    "IoT OEM default account",
@@ -117,19 +119,23 @@
   ],
   [
    "firmware backdoor account",
-   25
+   23
   ],
   [
    "SMC Networks CPE",
-   10
+   12
   ],
   [
    "WordPress",
-   8
+   9
   ],
   [
    "embedded web server (boa/goform)",
    2
+  ],
+  [
+   "Apache Tomcat / Struts",
+   1
   ]
  ],
  "top_c2_hosts": [
@@ -237,113 +243,113 @@
  "top_credentials": [
   [
    "666666/666666",
-   55213
-  ],
-  [
-   "guest/123456",
-   27494
-  ],
-  [
-   "super/sp-admin",
-   23893
+   55219
   ],
   [
    "administrator/",
-   22135
+   28347
   ],
   [
-   "admin/ho4uku6at",
-   15935
+   "guest/123456",
+   28045
   ],
   [
-   "admin/gw1admin",
-   14129
+   "super/sp-admin",
+   23894
   ],
   [
    "root/",
-   13486
+   22714
   ],
   [
-   "root/root",
-   13068
-  ],
-  [
-   "supervisor/supervisor",
-   12228
-  ],
-  [
-   "root/xmhdipc",
-   12035
-  ],
-  [
-   "admin/admin",
-   11664
-  ],
-  [
-   "support/support123",
-   9256
-  ],
-  [
-   "cuadmin/cu@Hnunicom",
-   9197
-  ],
-  [
-   "root/Zte521",
-   8332
-  ],
-  [
-   "root/xc3511",
-   8027
-  ],
-  [
-   "CMCCAdmin/CMCCAdmin",
-   7364
-  ],
-  [
-   "gdcuadmin/gdcuadmin",
-   7048
-  ],
-  [
-   "root/1111",
-   6890
-  ],
-  [
-   "ftp/ftp",
-   6412
-  ],
-  [
-   "root/system",
-   5981
-  ],
-  [
-   "cunmgadmin/cunmgadmin",
-   4743
-  ],
-  [
-   "localadmin/localadmin",
-   4298
-  ],
-  [
-   "e8telnet/e8telnet",
-   4087
+   "admin/ho4uku6at",
+   15946
   ],
   [
    "tech/tech",
-   3995
+   15170
+  ],
+  [
+   "admin/gw1admin",
+   14151
+  ],
+  [
+   "root/root",
+   13796
+  ],
+  [
+   "supervisor/supervisor",
+   12244
+  ],
+  [
+   "root/xmhdipc",
+   12052
+  ],
+  [
+   "admin/admin",
+   11914
+  ],
+  [
+   "support/support123",
+   9514
+  ],
+  [
+   "cuadmin/cu@Hnunicom",
+   9195
+  ],
+  [
+   "root/Zte521",
+   8415
+  ],
+  [
+   "root/xc3511",
+   8386
+  ],
+  [
+   "cunmgadmin/cunmgadmin",
+   8089
+  ],
+  [
+   "CMCCAdmin/CMCCAdmin",
+   7354
+  ],
+  [
+   "gdcuadmin/gdcuadmin",
+   7054
+  ],
+  [
+   "root/1111",
+   6933
+  ],
+  [
+   "ftp/ftp",
+   6427
+  ],
+  [
+   "root/system",
+   5991
+  ],
+  [
+   "localadmin/localadmin",
+   4317
+  ],
+  [
+   "e8telnet/e8telnet",
+   4079
   ],
   [
    "Administrator/",
-   3986
+   4035
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 243,
-  "distinct_credentials": 1133,
-  "distinct_payload_urls": 359,
-  "events": 3036493,
-  "new_sources": 928,
-  "shared_c2_hosts": 91,
-  "sources": 1309
+  "distinct_c2_hosts": 245,
+  "distinct_credentials": 1154,
+  "distinct_payload_urls": 362,
+  "events": 3591096,
+  "new_sources": 1004,
+  "shared_c2_hosts": 92,
+  "sources": 1407
  },
  "window": {
   "days": 3,
