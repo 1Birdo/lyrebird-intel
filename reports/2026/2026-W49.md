@@ -6,23 +6,23 @@
 
 ## Summary
 
-1,407 addresses reached the sensor this week, 1,004 of them for the first time. 41% got as far as running a command. Event volume fell sharply against last week (3,591,096 against 7,731,890). 17 separate addresses fetched payloads from the same host, `112[.]242[.]56[.]24`. Shared delivery infrastructure across unrelated addresses is the difference between a campaign and a coincidence, though one sensor cannot tell whether that is one operator or several using the same loader.
+1,498 addresses reached the sensor this week, 1,080 of them for the first time. 41% got as far as running a command. Event volume fell sharply against last week (3,769,524 against 7,731,890). 17 separate addresses fetched payloads from the same host, `112[.]242[.]56[.]24`. Shared delivery infrastructure across unrelated addresses is the difference between a campaign and a coincidence, though one sensor cannot tell whether that is one operator or several using the same loader.
 
 ## Key figures
 
 | | this week | last week | | |
 |---|---|---|---|---|
-| source addresses | 1,407 | 3,409 | -2,002 | ▼ -59% |
-| first seen this week | 1,004 | 2,885 | -1,881 | ▼ -65% |
-| events | 3,591,096 | 7,731,890 | -4,140,794 | ▼ -54% |
-| distinct credential pairs | 1,154 | 2,492 | -1,338 | ▼ -54% |
-| payload hosts | 245 | 336 | -91 | ▼ -27% |
+| source addresses | 1,498 | 3,409 | -1,911 | ▼ -56% |
+| first seen this week | 1,080 | 2,885 | -1,805 | ▼ -63% |
+| events | 3,769,524 | 7,731,890 | -3,962,366 | ▼ -51% |
+| distinct credential pairs | 1,179 | 2,486 | -1,307 | ▼ -53% |
+| payload hosts | 250 | 337 | -87 | ▼ -26% |
 
 > Credential attempts, sessions and payload fetches are **lifetime totals for addresses active this week**, not totals for the week — a per-address rollup covers the whole retention window. They are reported below without a delta, because subtracting two of them would produce a number that is not about this week.
 
-- 492,516 credential attempts
-- 502,590 sessions
-- 433,225 payload fetch attempts
+- 504,993 credential attempts
+- 515,512 sessions
+- 443,516 payload fetch attempts
 - 49 distinct samples captured
 
 ## How far they got
@@ -31,11 +31,11 @@ Counting only the addresses that found this sensor for the first time this week,
 
 | stage | addresses | share |
 |---|---|---|
-| connected | 1,004 | 100% |
-| tried credentials | 205 | 20% |
-| ran commands | 411 | 41% |
-| fetched a payload | 46 | 5% |
-| delivered a sample | 27 | 3% |
+| connected | 1,080 | 100% |
+| tried credentials | 223 | 21% |
+| ran commands | 443 | 41% |
+| fetched a payload | 54 | 5% |
+| delivered a sample | 27 | 2% |
 
 A previously unseen address found this machine every 2 minutes on average. It has never been linked, announced or indexed.
 
@@ -45,7 +45,7 @@ Comparing this week's top 25 of each against last week's. An entry can appear he
 
 **Payload hosts** — `112[.]242[.]56[.]24`, `115[.]49[.]27[.]206`, `115[.]55[.]229[.]123`, `196[.]191[.]231[.]12`, `123[.]4[.]198[.]159`, `139[.]135[.]60[.]180`, `203[.]101[.]186[.]52`, `112[.]248[.]80[.]87`
 
-**Credential pairs** — `666666/666666`, `tech/tech`, `admin/gw1admin`, `cunmgadmin/cunmgadmin`, `root/1111`, `root/system`, `e8telnet/e8telnet`, `Administrator/`
+**Credential pairs** — `666666/666666`, `tech/tech`, `admin/gw1admin`, `cunmgadmin/cunmgadmin`, `root/1111`, `root/system`, `Administrator/`, `e8telnet/e8telnet`
 
 **Apparent targets** — none.
 
@@ -59,44 +59,45 @@ Two reasons an entry lands here, and this sensor cannot always tell them apart: 
 
 | cve | | addresses | age | description |
 |---|---|---|---|---|
-| `CVE-2017-0144` |  | 178 | 9y |  |
+| `CVE-2017-0144` |  | 192 | 9y |  |
 | `CVE-2022-0543` |  | 7 | 4y |  |
 | `CVE-2017-17215` |  | 3 | 9y |  |
 | `CVE-2014-8361` |  | 1 | 12y |  |
 | `CVE-2015-2051` |  | 1 | 11y |  |
 | `CVE-2016-6277` |  | 1 | 10y |  |
 | `CVE-2017-9841` |  | 1 | 9y |  |
+| `CVE-2021-35394` |  | 1 | 5y |  |
 
 The median attempted vulnerability, weighted by how many addresses tried it, is 9 years old.
 
 ## Credentials
 
-1,154 distinct pairs across 452,553 recorded attempts. The ten most common account for 51% of those — a small dictionary applied relentlessly.
+1,179 distinct pairs across 462,709 recorded attempts. The ten most common account for 51% of those — a small dictionary applied relentlessly.
 
 | username | password | attempts |
 |---|---|---|
-| `666666` | `666666` | 55,219 |
+| `666666` | `666666` | 55,235 |
+| `guest` | `123456` | 28,605 |
 | `administrator` | `` | 28,347 |
-| `guest` | `123456` | 28,045 |
-| `super` | `sp-admin` | 23,894 |
-| `root` | `` | 22,714 |
-| `admin` | `ho4uku6at` | 15,946 |
-| `tech` | `tech` | 15,170 |
-| `admin` | `gw1admin` | 14,151 |
-| `root` | `root` | 13,796 |
-| `supervisor` | `supervisor` | 12,244 |
-| `root` | `xmhdipc` | 12,052 |
-| `admin` | `admin` | 11,914 |
+| `root` | `` | 25,634 |
+| `super` | `sp-admin` | 23,895 |
+| `admin` | `ho4uku6at` | 15,958 |
+| `tech` | `tech` | 15,155 |
+| `root` | `root` | 14,579 |
+| `admin` | `gw1admin` | 14,233 |
+| `supervisor` | `supervisor` | 12,276 |
+| `admin` | `admin` | 12,154 |
+| `root` | `xmhdipc` | 12,071 |
 
 Only pairs tried at least three times by two or more independent addresses are listed. A pair guessed by several unrelated bots is a botnet dictionary entry; a single sighting might be a real person's password typed at the wrong host.
 
 ## What they thought this was
 
-- DVR / IP camera (OEM default) — 88 addresses
-- GPON/ONT fibre terminal — 85 addresses
-- ZTE CPE — 60 addresses
-- Huawei HG gateway — 44 addresses
-- DrayTek router — 41 addresses
+- DVR / IP camera (OEM default) — 89 addresses
+- GPON/ONT fibre terminal — 89 addresses
+- ZTE CPE — 63 addresses
+- Huawei HG gateway — 46 addresses
+- DrayTek router — 42 addresses
 - ISP-branded DSL gateway — 35 addresses
 - IoT OEM default account — 30 addresses
 - firmware backdoor account — 23 addresses
@@ -114,4 +115,4 @@ Inferred from the credentials and request paths chosen, which only make sense ag
 
 Indicators, samples and per-address write-ups: https://github.com/1Birdo/lyrebird-intel
 
-*Generated 2026-12-02 12:13 UTC.*
+*Generated 2026-12-02 18:05 UTC.*

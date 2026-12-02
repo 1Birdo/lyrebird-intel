@@ -73,8 +73,8 @@
   "connected": 3409,
   "delivered_sample": 123,
   "fetched_payload": 160,
-  "ran_commands": 1469,
-  "returned": 2009,
+  "ran_commands": 1472,
+  "returned": 2010,
   "tried_creds": 709
  },
  "samples": [
@@ -161,42 +161,42 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   147
+   146
   ],
   [
    "GPON/ONT fibre terminal",
-   135
+   136
   ],
   [
    "ZTE CPE",
-   104
+   105
   ],
   [
    "Huawei HG gateway",
-   82
+   84
   ],
   [
    "DrayTek router",
-   77
+   76
   ],
   [
    "ISP-branded DSL gateway",
-   68
+   66
   ],
   [
    "IoT OEM default account",
-   42
+   41
   ],
   [
    "firmware backdoor account",
-   38
-  ],
-  [
-   "SMC Networks CPE",
-   14
+   37
   ],
   [
    "WordPress",
+   15
+  ],
+  [
+   "SMC Networks CPE",
    14
   ],
   [
@@ -337,35 +337,35 @@
   ],
   [
    "localadmin/localadmin",
-   58097
+   58103
   ],
   [
    "root/Zte521",
-   39006
+   39184
   ],
   [
    "guest/123456",
-   28727
+   29281
   ],
   [
    "root/",
-   23877
+   26785
   ],
   [
    "super/sp-admin",
-   23805
+   23806
   ],
   [
    "root/root",
-   22004
+   22766
   ],
   [
    "admin/admin",
-   21542
+   21745
   ],
   [
    "CUAdmin/CUAdmin",
-   19991
+   19992
   ],
   [
    "nmgcuadmin/nmgcuadmin",
@@ -373,35 +373,35 @@
   ],
   [
    "root/xmhdipc",
-   15921
+   15932
   ],
   [
    "administrator/administrator",
-   15572
+   15575
   ],
   [
    "admin/ho4uku6at",
-   15303
+   15311
   ],
   [
    "root/xc3511",
-   12923
+   12993
   ],
   [
    "supervisor/supervisor",
-   12631
+   12628
   ],
   [
    "root/vertex25ektks123",
-   12181
+   12187
   ],
   [
    "root/vizxv",
-   12066
+   12077
   ],
   [
    "support/support123",
-   10443
+   10719
   ],
   [
    "cuadmin/cu@Hnunicom",
@@ -409,11 +409,11 @@
   ],
   [
    "gdcuadmin/gdcuadmin",
-   8986
+   9010
   ],
   [
    "support/support",
-   8657
+   8764
   ],
   [
    "admin/vnpt",
@@ -421,24 +421,24 @@
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   8103
+   8092
   ],
   [
    "ftp/ftp",
-   6589
+   6633
   ],
   [
    "root/2010vesta",
-   6509
+   6510
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 336,
-  "distinct_credentials": 2492,
-  "distinct_payload_urls": 513,
+  "distinct_c2_hosts": 337,
+  "distinct_credentials": 2486,
+  "distinct_payload_urls": 515,
   "events": 7731890,
   "new_sources": 2885,
-  "shared_c2_hosts": 106,
+  "shared_c2_hosts": 107,
   "sources": 3409
  },
  "window": {
