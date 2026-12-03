@@ -72,10 +72,10 @@
  "funnel": {
   "connected": 3409,
   "delivered_sample": 123,
-  "fetched_payload": 160,
-  "ran_commands": 1472,
-  "returned": 2010,
-  "tried_creds": 709
+  "fetched_payload": 161,
+  "ran_commands": 1475,
+  "returned": 2015,
+  "tried_creds": 710
  },
  "samples": [
   "047a8afc6f0bd6d81fa0c1c86076b0c3d68c35371e38d2eec8d5dde3dc7f6f24",
@@ -161,23 +161,23 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   146
+   147
   ],
   [
    "GPON/ONT fibre terminal",
-   136
+   135
   ],
   [
    "ZTE CPE",
-   105
+   103
   ],
   [
    "Huawei HG gateway",
-   84
+   83
   ],
   [
    "DrayTek router",
-   76
+   77
   ],
   [
    "ISP-branded DSL gateway",
@@ -189,7 +189,7 @@
   ],
   [
    "firmware backdoor account",
-   37
+   38
   ],
   [
    "WordPress",
@@ -212,12 +212,12 @@
    6
   ],
   [
-   "Java middleware",
+   "Apache Tomcat / Struts",
    4
   ],
   [
-   "Apache Tomcat / Struts",
-   3
+   "Java middleware",
+   4
   ],
   [
    "Apache HTTP Server (CGI)",
@@ -337,35 +337,35 @@
   ],
   [
    "localadmin/localadmin",
-   58103
+   58116
   ],
   [
    "root/Zte521",
-   39184
-  ],
-  [
-   "guest/123456",
-   29281
+   39259
   ],
   [
    "root/",
-   26785
+   30331
+  ],
+  [
+   "guest/123456",
+   29798
   ],
   [
    "super/sp-admin",
-   23806
+   23812
   ],
   [
    "root/root",
-   22766
+   23469
   ],
   [
    "admin/admin",
-   21745
+   21983
   ],
   [
    "CUAdmin/CUAdmin",
-   19992
+   19996
   ],
   [
    "nmgcuadmin/nmgcuadmin",
@@ -373,72 +373,72 @@
   ],
   [
    "root/xmhdipc",
-   15932
+   15939
   ],
   [
    "administrator/administrator",
-   15575
+   15582
   ],
   [
    "admin/ho4uku6at",
-   15311
+   15327
   ],
   [
    "root/xc3511",
-   12993
+   13097
   ],
   [
    "supervisor/supervisor",
-   12628
+   12656
   ],
   [
    "root/vertex25ektks123",
-   12187
+   12189
   ],
   [
    "root/vizxv",
-   12077
+   12072
   ],
   [
    "support/support123",
-   10719
+   10965
   ],
   [
    "cuadmin/cu@Hnunicom",
-   9204
+   9206
   ],
   [
    "gdcuadmin/gdcuadmin",
-   9010
+   9014
   ],
   [
    "support/support",
-   8764
+   8863
   ],
   [
    "admin/vnpt",
-   8645
+   8669
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   8092
+   8094
   ],
   [
    "ftp/ftp",
-   6633
+   6646
   ],
   [
    "root/2010vesta",
-   6510
+   6509
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 337,
-  "distinct_credentials": 2486,
-  "distinct_payload_urls": 515,
+  "distinct_c2_hosts": 338,
+  "distinct_credentials": 2477,
+  "distinct_payload_urls": 516,
   "events": 7731890,
   "new_sources": 2885,
-  "shared_c2_hosts": 107,
+  "shared_c2_hosts": 108,
   "sources": 3409
  },
  "window": {
