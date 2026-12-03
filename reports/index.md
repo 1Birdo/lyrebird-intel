@@ -6,4 +6,4 @@ Generated from the captured corpus, one per ISO week.
 - [2026-W48](2026/2026-W48.md) — 2026-11-23 to 2026-11-29
 - [2026-W47](2026/2026-W47.md) — 2026-11-16 to 2026-11-22
 
-*Generated 2026-12-03 00:11 UTC.*
+*Generated 2026-12-03 06:25 UTC.*
