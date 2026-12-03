@@ -63,11 +63,11 @@
  ],
  "funnel": {
   "connected": 2569,
-  "delivered_sample": 101,
-  "fetched_payload": 126,
-  "ran_commands": 994,
-  "returned": 1537,
-  "tried_creds": 673
+  "delivered_sample": 102,
+  "fetched_payload": 127,
+  "ran_commands": 995,
+  "returned": 1539,
+  "tried_creds": 674
  },
  "samples": [
   "033b39708470da85ca3530dda80fff151113772086f909c31d90a39f939ba557",
@@ -118,6 +118,7 @@
   "e8705b8cef34e528ac3cf80a4479393f5fe066f56d85a447708c89fea072dbda",
   "e9e42488b7fccd89ff1599a33c1c4eff3b0889a900dd4cbd9384330418b7faf8",
   "f3d7185122d325ceb750c3460905bdf759d8ac3de67d1780fbd6ac545b19bd42",
+  "f4a5d38e25957759e6ab23e72bc0f3b8d4873a12bebbdd08c52347ab9cd8026f",
   "f74a8b06db4f8f48f4a19ea5c01bade2a0dfb9290c4ed04a3f1a3eaa298a843d",
   "f86119462a3977e91e7fde0618e47ff4b17a7c434fa9be131a69ac883c24f998",
   "f9a1842956e668183187e72f5ec4869704d091543f6b70965273173f019b037d",
@@ -135,11 +136,11 @@
   ],
   [
    "ZTE CPE",
-   81
+   82
   ],
   [
    "Huawei HG gateway",
-   74
+   73
   ],
   [
    "DrayTek router",
@@ -147,15 +148,15 @@
   ],
   [
    "ISP-branded DSL gateway",
-   48
+   51
   ],
   [
    "IoT OEM default account",
-   39
+   40
   ],
   [
    "firmware backdoor account",
-   38
+   35
   ],
   [
    "embedded web server (boa/goform)",
@@ -307,39 +308,39 @@
   ],
   [
    "root/Zte521",
-   40193
+   40217
   ],
   [
    "guest/123456",
-   31848
+   32364
   ],
   [
    "admin/admin",
-   31247
+   31383
   ],
   [
    "root/",
-   25545
+   25558
   ],
   [
    "support/support",
-   24500
+   24493
   ],
   [
    "super/sp-admin",
-   23755
+   23743
   ],
   [
    "CUAdmin/CUAdmin",
-   19537
+   19538
   ],
   [
    "root/xmhdipc",
-   16639
+   16641
   ],
   [
    "admin/12345678",
-   16450
+   16449
   ],
   [
    "nmgcuadmin/nmgcuadmin",
@@ -347,23 +348,23 @@
   ],
   [
    "root/root",
-   15806
+   16340
   ],
   [
    "root/xc3511",
-   15078
+   15086
   ],
   [
    "gdcuadmin/gdcuadmin",
-   14212
+   14214
   ],
   [
    "support/support123",
-   10307
+   10557
   ],
   [
    "root/Pon521",
-   8710
+   8715
   ],
   [
    "CMCCAdmin/CMCCAdmin",
@@ -371,7 +372,7 @@
   ],
   [
    "admin/qwerty",
-   6647
+   6650
   ],
   [
    "admin/88888888",
@@ -379,29 +380,29 @@
   ],
   [
    "root/2010vesta",
-   6379
+   6373
   ],
   [
    "admin/1234",
-   6226
+   6227
   ],
   [
    "ftp/ftp",
-   6152
+   6136
   ],
   [
    "support/1234",
-   5465
+   5473
   ],
   [
    "root/vertex25ektks123",
-   5321
+   5307
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 309,
-  "distinct_credentials": 2125,
-  "distinct_payload_urls": 473,
+  "distinct_c2_hosts": 310,
+  "distinct_credentials": 2123,
+  "distinct_payload_urls": 474,
   "events": 7128896,
   "new_sources": 2569,
   "shared_c2_hosts": 87,
