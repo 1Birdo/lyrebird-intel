@@ -2,7 +2,7 @@
  "cves": [
   {
    "cve": "CVE-2017-0144",
-   "sources": 212
+   "sources": 231
   },
   {
    "cve": "CVE-2022-0543",
@@ -13,19 +13,19 @@
    "sources": 3
   },
   {
+   "cve": "CVE-2016-6277",
+   "sources": 3
+  },
+  {
    "cve": "CVE-2017-17215",
    "sources": 3
   },
   {
-   "cve": "CVE-2016-6277",
-   "sources": 2
+   "cve": "CVE-2021-35394",
+   "sources": 3
   },
   {
    "cve": "CVE-2017-9841",
-   "sources": 2
-  },
-  {
-   "cve": "CVE-2021-35394",
    "sources": 2
   },
   {
@@ -58,12 +58,12 @@
   }
  ],
  "funnel": {
-  "connected": 1721,
-  "delivered_sample": 59,
-  "fetched_payload": 119,
-  "ran_commands": 725,
-  "returned": 1066,
-  "tried_creds": 418
+  "connected": 1815,
+  "delivered_sample": 65,
+  "fetched_payload": 123,
+  "ran_commands": 774,
+  "returned": 1134,
+  "tried_creds": 432
  },
  "samples": [
   "031443f0c0d7c9aaf10b55ca2efdeb5b6d3790d6985bc0a3e23cb95c564df6a9",
@@ -81,8 +81,10 @@
   "49b892fa9ff0c6466d1934396c68801b48fb9d9eefeb553b47ab216bd49b5837",
   "53dbdaebe0ae6b5009a32ab854fc82c8bbe53f742c2d3a318315d1cddd4f6f9c",
   "54e82510d59a5187d53b8e4e9b508377e7ebab0477b4503f717365c81a4214a5",
+  "5afb99208f59928fbe28423ad461d92d2daeee8a624c0db84c2f69a4bb144a71",
   "5cbf4143204a5290ccf0abbd65ac8b36f8bba1204f364aff7a7ff0fd99c313a2",
   "64b15ef05ec799cdc5e77eab3d5946119af5cdcc7660d52432fa81143eaba50f",
+  "6586d8f06a628474496487dc337b3babe54b6209275cc390a9d3b46921a53210",
   "65a154b5c494bc7ea01447edb6da517aa79767b32443af79f8f12b1d796049a8",
   "72e2c5ac082fe501730437824ee4374c4e5e34492a26df0331064e5c27764773",
   "7407b0f0072c89eff4e2d86ee4e4f16c312c5066463ed8a7b09c880579753a73",
@@ -93,9 +95,11 @@
   "801a8ab3d2c442316d8b41402deba2784877e87919cc39616a5491347cc2c4b6",
   "809c1109d4d1a5f80b4d4e72ccd5db06184710d866ea0d31b0661796f6d00569",
   "83db3c9fccd35780dda8f30ea780aefb24af2f3ebdeecb0692549c5e89268ff7",
+  "867d2a032befc38edd8f38a67635011c586d4a21eacf29fe0ce9bc17edbee028",
   "8950f02d238f02144d8691509eefe140b88a35d6eb0948f82579ab52dc26ffe9",
   "9280c8611257e73f6f18a71c29c591c5bdbfbf450a4cb6756d405c3eea8095ac",
   "a25299a753b164d0b62c446d132a157fb0d9f7d361e64c3fb391f928ae6a8404",
+  "a491bde0b5aff9ae04e18eee968bca3aa21fba1a438d1b1635f27d33f7340b6d",
   "a9fac398a8bc220f1ae88cbf80c130cbb279e51ee9378b7c5326dcc7008b5f5a",
   "b3eab572c3cf2117f570b9a8883807e90b3cac54561b7130939be3228f580534",
   "bab3066759101b8b799fbf34dff23a37e97c20a6c46ab390ec5cd27c353f0d48",
@@ -103,7 +107,9 @@
   "bc36e729c6463e7120677c0d59b9d793401b320520201043048577d4d94cee28",
   "beaed1fe5a4c3a6089cc4a4a02e87ebcfd7b0ffe4338cbf1302e9184ba82f1c5",
   "bf7f0fc43736414c0ee1b131bfb0efe3588238ecbd45a2174895575bd672c740",
+  "c4283306a7b20aa6a32ba39c8246653aac5f4ff0fb536ec9471c35f277ee8b00",
   "c925cea985edcd2586e3c21da243dc26401a1fcd70290dcd886d370b11e0e3ca",
+  "cced8465af40a07d04bc91ab8368e3764bfa8413db4ea698b6ee654c228f1ef5",
   "cd6350f58a9e8f244ee54dfb59778b07e46d715390ceaf3402131807238f89b0",
   "d3f9166d5d512b047eb66b2e8d2483284c75747d3c86d2cd12c63f8b3d865ae7",
   "d515b78dcc76a0345a7d56b68e147baa62cd25c8a08413c3d3d9d9f33f643e25",
@@ -127,55 +133,55 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   101
+   104
   ],
   [
    "GPON/ONT fibre terminal",
-   97
+   100
   ],
   [
    "ZTE CPE",
-   65
+   67
   ],
   [
    "Huawei HG gateway",
-   52
+   54
   ],
   [
    "DrayTek router",
-   51
+   52
   ],
   [
    "ISP-branded DSL gateway",
-   39
+   36
   ],
   [
    "IoT OEM default account",
-   31
+   35
   ],
   [
    "firmware backdoor account",
-   31
+   33
   ],
   [
    "SMC Networks CPE",
-   15
+   17
   ],
   [
    "WordPress",
-   12
+   13
   ],
   [
    "embedded web server (boa/goform)",
-   5
+   6
   ],
   [
    "Apache Tomcat / Struts",
-   3
+   4
   ],
   [
    "consumer router admin",
-   2
+   3
   ]
  ],
  "top_c2_hosts": [
@@ -283,113 +289,113 @@
  "top_credentials": [
   [
    "666666/666666",
-   55360
+   55423
   ],
   [
    "administrator/",
-   40836
+   41605
   ],
   [
    "root/",
-   29301
+   29407
   ],
   [
    "guest/123456",
-   29134
-  ],
-  [
-   "super/sp-admin",
-   23903
+   29136
   ],
   [
    "root/7ujMko0admin",
-   18141
+   24760
+  ],
+  [
+   "super/sp-admin",
+   23934
   ],
   [
    "admin/ho4uku6at",
-   15986
+   16002
   ],
   [
    "root/root",
-   15487
+   15739
   ],
   [
    "tech/tech",
-   15165
-  ],
-  [
-   "admin/gw1admin",
-   14357
-  ],
-  [
-   "root/vizxv",
-   14327
-  ],
-  [
-   "supervisor/supervisor",
-   12959
+   15171
   ],
   [
    "admin/admin",
-   12827
+   14686
   ],
   [
-   "root/Zte521",
-   10983
+   "admin/gw1admin",
+   14367
   ],
   [
-   "root/xmhdipc",
-   10327
+   "root/vizxv",
+   14357
+  ],
+  [
+   "supervisor/supervisor",
+   13492
   ],
   [
    "support/support123",
-   10014
+   11777
+  ],
+  [
+   "root/Zte521",
+   11692
+  ],
+  [
+   "root/xmhdipc",
+   10399
   ],
   [
    "cuadmin/cu@Hnunicom",
-   9289
+   9370
   ],
   [
    "root/xc3511",
-   8937
+   9026
   ],
   [
    "cunmgadmin/cunmgadmin",
-   8305
+   8314
   ],
   [
    "root/1111",
-   7877
+   7917
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   7363
-  ],
-  [
-   "gdcuadmin/gdcuadmin",
-   7119
-  ],
-  [
-   "ftp/ftp",
-   6546
-  ],
-  [
-   "root/system",
-   6176
+   7380
   ],
   [
    "admin/12345678",
-   5933
+   7162
+  ],
+  [
+   "gdcuadmin/gdcuadmin",
+   7143
+  ],
+  [
+   "ftp/ftp",
+   6592
+  ],
+  [
+   "root/system",
+   6166
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 251,
-  "distinct_credentials": 1304,
-  "distinct_payload_urls": 377,
-  "events": 4977568,
-  "new_sources": 1250,
-  "shared_c2_hosts": 97,
-  "sources": 1721
+  "distinct_c2_hosts": 258,
+  "distinct_credentials": 1349,
+  "distinct_payload_urls": 387,
+  "events": 5456251,
+  "new_sources": 1324,
+  "shared_c2_hosts": 100,
+  "sources": 1815
  },
  "window": {
   "days": 4,
