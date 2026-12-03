@@ -73,7 +73,7 @@
   "connected": 3409,
   "delivered_sample": 124,
   "fetched_payload": 161,
-  "ran_commands": 1472,
+  "ran_commands": 1475,
   "returned": 2013,
   "tried_creds": 705
  },
@@ -170,11 +170,11 @@
   ],
   [
    "ZTE CPE",
-   100
+   101
   ],
   [
    "Huawei HG gateway",
-   83
+   84
   ],
   [
    "DrayTek router",
@@ -182,7 +182,7 @@
   ],
   [
    "ISP-branded DSL gateway",
-   63
+   65
   ],
   [
    "IoT OEM default account",
@@ -338,15 +338,15 @@
   ],
   [
    "localadmin/localadmin",
-   58116
+   58119
   ],
   [
    "root/Zte521",
-   38588
+   38739
   ],
   [
    "root/",
-   30283
+   30304
   ],
   [
    "guest/123456",
@@ -354,27 +354,27 @@
   ],
   [
    "root/7ujMko0admin",
-   29026
+   29035
   ],
   [
    "super/sp-admin",
-   23799
+   23802
   ],
   [
    "root/root",
-   23634
+   23799
   ],
   [
    "admin/admin",
-   21556
+   21747
   ],
   [
    "CUAdmin/CUAdmin",
-   19976
+   19989
   ],
   [
    "nmgcuadmin/nmgcuadmin",
-   16292
+   16293
   ],
   [
    "administrator/administrator",
@@ -382,64 +382,64 @@
   ],
   [
    "admin/ho4uku6at",
-   15313
-  ],
-  [
-   "root/xmhdipc",
-   14078
+   15319
   ],
   [
    "supervisor/supervisor",
-   13819
+   14265
+  ],
+  [
+   "root/xmhdipc",
+   14084
   ],
   [
    "root/xc3511",
-   12829
+   12876
   ],
   [
    "support/support123",
-   12701
+   12705
   ],
   [
    "root/vizxv",
-   12083
+   12105
   ],
   [
    "root/vertex25ektks123",
-   11520
+   11522
   ],
   [
    "cuadmin/cu@Hnunicom",
-   9364
-  ],
-  [
-   "gdcuadmin/gdcuadmin",
-   9025
+   9421
   ],
   [
    "support/support",
-   9002
+   9111
+  ],
+  [
+   "gdcuadmin/gdcuadmin",
+   9037
   ],
   [
    "admin/vnpt",
-   8632
+   8633
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   8054
+   8056
   ],
   [
    "ftp/ftp",
-   6720
+   6752
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 332,
-  "distinct_credentials": 2471,
-  "distinct_payload_urls": 513,
+  "distinct_c2_hosts": 337,
+  "distinct_credentials": 2472,
+  "distinct_payload_urls": 521,
   "events": 7731890,
   "new_sources": 2941,
-  "shared_c2_hosts": 109,
+  "shared_c2_hosts": 111,
   "sources": 3409
  },
  "window": {
