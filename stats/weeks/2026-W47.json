@@ -57,8 +57,8 @@
   "connected": 2094,
   "delivered_sample": 94,
   "fetched_payload": 111,
-  "ran_commands": 843,
-  "returned": 1304,
+  "ran_commands": 845,
+  "returned": 1307,
   "tried_creds": 521
  },
  "samples": [
@@ -139,7 +139,7 @@
   ],
   [
    "ISP-branded DSL gateway",
-   41
+   44
   ],
   [
    "IoT OEM default account",
@@ -147,7 +147,7 @@
   ],
   [
    "firmware backdoor account",
-   31
+   30
   ],
   [
    "embedded web server (boa/goform)",
@@ -155,7 +155,7 @@
   ],
   [
    "SMC Networks CPE",
-   14
+   16
   ],
   [
    "WordPress",
@@ -283,11 +283,11 @@
  "top_credentials": [
   [
    "localadmin/localadmin",
-   47019
+   47022
   ],
   [
    "root/Zte521",
-   38423
+   38484
   ],
   [
    "administrator/",
@@ -299,15 +299,15 @@
   ],
   [
    "admin/admin",
-   28715
+   28875
   ],
   [
    "support/support",
-   23854
+   23868
   ],
   [
    "super/sp-admin",
-   23710
+   23691
   ],
   [
    "CUAdmin/CUAdmin",
@@ -315,7 +315,7 @@
   ],
   [
    "admin/12345678",
-   16392
+   16396
   ],
   [
    "nmgcuadmin/nmgcuadmin",
@@ -323,31 +323,31 @@
   ],
   [
    "root/root",
-   15916
+   15919
   ],
   [
    "root/xmhdipc",
-   14592
+   14594
   ],
   [
    "gdcuadmin/gdcuadmin",
-   13067
+   13079
   ],
   [
    "root/xc3511",
-   12466
+   12472
   ],
   [
    "support/support123",
-   10120
+   10113
   ],
   [
    "root/",
-   9658
+   9667
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   8171
+   8173
   ],
   [
    "root/Pon521",
@@ -355,40 +355,40 @@
   ],
   [
    "admin/88888888",
-   6332
+   6359
   ],
   [
    "ftp/ftp",
-   6121
+   6159
   ],
   [
    "root/2010vesta",
-   6116
+   6125
   ],
   [
    "support/1234",
-   5419
+   5421
   ],
   [
    "admin/1234",
-   5314
+   5321
   ],
   [
    "root/54321",
-   4767
+   4772
   ],
   [
    "root/vertex25ektks123",
-   4598
+   4600
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 272,
-  "distinct_credentials": 1908,
-  "distinct_payload_urls": 413,
+  "distinct_c2_hosts": 274,
+  "distinct_credentials": 1945,
+  "distinct_payload_urls": 416,
   "events": 5853217,
   "new_sources": 2094,
-  "shared_c2_hosts": 77,
+  "shared_c2_hosts": 78,
   "sources": 2094
  },
  "window": {
