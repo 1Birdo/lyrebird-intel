@@ -57,9 +57,9 @@
   "connected": 1633,
   "delivered_sample": 77,
   "fetched_payload": 102,
-  "ran_commands": 683,
-  "returned": 1040,
-  "tried_creds": 406
+  "ran_commands": 684,
+  "returned": 1045,
+  "tried_creds": 407
  },
  "samples": [
   "033b39708470da85ca3530dda80fff151113772086f909c31d90a39f939ba557",
@@ -122,7 +122,7 @@
   ],
   [
    "ZTE CPE",
-   63
+   64
   ],
   [
    "Huawei HG gateway",
@@ -134,11 +134,11 @@
   ],
   [
    "ISP-branded DSL gateway",
-   41
+   39
   ],
   [
    "IoT OEM default account",
-   29
+   30
   ],
   [
    "embedded web server (boa/goform)",
@@ -150,7 +150,7 @@
   ],
   [
    "SMC Networks CPE",
-   14
+   12
   ],
   [
    "WordPress",
@@ -278,27 +278,27 @@
  "top_credentials": [
   [
    "localadmin/localadmin",
-   46993
+   46988
   ],
   [
    "guest/123456",
-   30937
+   31414
   ],
   [
    "root/Zte521",
-   28015
+   28048
   ],
   [
    "admin/admin",
-   24670
+   24761
   ],
   [
    "super/sp-admin",
-   23631
+   23638
   ],
   [
    "support/support",
-   23216
+   23228
   ],
   [
    "administrator/",
@@ -306,7 +306,7 @@
   ],
   [
    "CUAdmin/CUAdmin",
-   19514
+   19506
   ],
   [
    "nmgcuadmin/nmgcuadmin",
@@ -314,35 +314,35 @@
   ],
   [
    "root/root",
-   15155
+   15596
   ],
   [
    "root/xmhdipc",
-   14379
+   14392
   ],
   [
    "gdcuadmin/gdcuadmin",
-   12307
+   12308
+  ],
+  [
+   "support/support123",
+   10477
   ],
   [
    "root/xc3511",
-   10285
+   10288
   ],
   [
    "admin/12345678",
    10238
   ],
   [
-   "support/support123",
-   10226
-  ],
-  [
    "root/",
-   8809
+   8817
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   8049
+   8050
   ],
   [
    "admin/88888888",
@@ -350,15 +350,15 @@
   ],
   [
    "root/Pon521",
-   6156
+   6160
   ],
   [
    "ftp/ftp",
-   6133
+   6118
   ],
   [
    "support/1234",
-   5401
+   5393
   ],
   [
    "root/2010vesta",
@@ -366,21 +366,21 @@
   ],
   [
    "admin/1234",
-   4606
+   4618
   ],
   [
    "root/54321",
-   4566
+   4557
   ],
   [
    "e8telnet/e8telnet",
-   3984
+   3977
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 251,
+  "distinct_c2_hosts": 253,
   "distinct_credentials": 1628,
-  "distinct_payload_urls": 380,
+  "distinct_payload_urls": 382,
   "events": 4667250,
   "new_sources": 1633,
   "shared_c2_hosts": 71,
