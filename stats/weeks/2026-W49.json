@@ -2,11 +2,15 @@
  "cves": [
   {
    "cve": "CVE-2017-0144",
-   "sources": 263
+   "sources": 285
   },
   {
    "cve": "CVE-2022-0543",
    "sources": 9
+  },
+  {
+   "cve": "CVE-2021-35394",
+   "sources": 4
   },
   {
    "cve": "CVE-2015-2051",
@@ -21,8 +25,8 @@
    "sources": 3
   },
   {
-   "cve": "CVE-2021-35394",
-   "sources": 3
+   "cve": "CVE-2014-8361",
+   "sources": 2
   },
   {
    "cve": "CVE-2016-20016",
@@ -31,10 +35,6 @@
   {
    "cve": "CVE-2017-9841",
    "sources": 2
-  },
-  {
-   "cve": "CVE-2014-8361",
-   "sources": 1
   },
   {
    "cve": "CVE-2015-1427",
@@ -58,12 +58,12 @@
   }
  ],
  "funnel": {
-  "connected": 2036,
-  "delivered_sample": 72,
-  "fetched_payload": 133,
-  "ran_commands": 869,
-  "returned": 1264,
-  "tried_creds": 486
+  "connected": 2155,
+  "delivered_sample": 74,
+  "fetched_payload": 134,
+  "ran_commands": 913,
+  "returned": 1324,
+  "tried_creds": 508
  },
  "samples": [
   "031443f0c0d7c9aaf10b55ca2efdeb5b6d3790d6985bc0a3e23cb95c564df6a9",
@@ -122,6 +122,7 @@
   "e115c9b995f74018636bff111f65edb17dc88607987af947e055b0736097ff6e",
   "e34396228024a94990d5a41ed7ab0f8e60972b7186fecf594eede40b7b4ff1f5",
   "e374a7ad447d2cf791ecae122894a51ba723901ea132e7fa16cd47c44e4a1769",
+  "e3e00987f97b08e4cecfa78377f39e5b372b41ea488cbc2bef387150c30ff17e",
   "e4c02de23273a6709461c431e6a79c75a35b246db8588d0cddf1d255fa023a78",
   "e55cafa8d074648deef265aa3da353fba04652b3255e8b31ad22156a1312cc88",
   "e7671eb9cd38d91377a3666497cb252a6d4f797d8768b7d61895f7838f41fadb",
@@ -136,39 +137,39 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   113
+   114
   ],
   [
    "GPON/ONT fibre terminal",
-   111
+   112
   ],
   [
    "ZTE CPE",
-   75
+   74
   ],
   [
    "Huawei HG gateway",
-   60
+   61
   ],
   [
    "DrayTek router",
-   55
-  ],
-  [
-   "IoT OEM default account",
-   38
+   54
   ],
   [
    "ISP-branded DSL gateway",
-   36
+   41
+  ],
+  [
+   "IoT OEM default account",
+   39
   ],
   [
    "firmware backdoor account",
-   34
+   36
   ],
   [
    "SMC Networks CPE",
-   18
+   19
   ],
   [
    "WordPress",
@@ -176,7 +177,7 @@
   ],
   [
    "embedded web server (boa/goform)",
-   8
+   9
   ],
   [
    "Apache Tomcat / Struts",
@@ -292,7 +293,7 @@
  "top_credentials": [
   [
    "666666/666666",
-   55537
+   55547
   ],
   [
    "administrator/",
@@ -300,105 +301,105 @@
   ],
   [
    "root/",
-   29604
+   29833
   ],
   [
    "guest/123456",
-   29159
+   29595
   ],
   [
    "root/7ujMko0admin",
-   24808
+   24855
   ],
   [
    "super/sp-admin",
-   23955
-  ],
-  [
-   "admin/admin",
-   16872
+   23929
   ],
   [
    "root/root",
-   16382
+   17225
+  ],
+  [
+   "admin/admin",
+   16470
   ],
   [
    "admin/ho4uku6at",
-   16049
+   16033
   ],
   [
    "tech/tech",
-   15332
+   15650
   ],
   [
    "supervisor/supervisor",
-   14496
+   14973
   ],
   [
    "root/vizxv",
-   14421
+   14651
   ],
   [
    "admin/gw1admin",
-   14380
+   14367
   ],
   [
    "root/Zte521",
-   13903
+   14097
   ],
   [
    "support/support123",
-   11799
+   11983
   ],
   [
    "root/xmhdipc",
-   10495
+   10497
   ],
   [
    "root/xc3511",
-   9500
+   9738
   ],
   [
    "cuadmin/cu@Hnunicom",
-   9496
+   9577
   ],
   [
    "cunmgadmin/cunmgadmin",
-   8329
+   8332
   ],
   [
    "root/1111",
-   7938
-  ],
-  [
-   "CMCCAdmin/CMCCAdmin",
-   7393
+   7954
   ],
   [
    "draytek/1234",
-   7306
+   7445
+  ],
+  [
+   "CMCCAdmin/CMCCAdmin",
+   7388
   ],
   [
    "admin/12345678",
-   7201
+   7360
   ],
   [
    "gdcuadmin/gdcuadmin",
-   7152
+   7155
   ],
   [
    "user/1234",
-   7078
+   7138
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 270,
-  "distinct_credentials": 1537,
-  "distinct_payload_urls": 404,
-  "events": 6088567,
-  "new_sources": 1512,
-  "shared_c2_hosts": 104,
-  "sources": 2036
+  "distinct_c2_hosts": 277,
+  "distinct_credentials": 1597,
+  "distinct_payload_urls": 413,
+  "events": 6281273,
+  "new_sources": 1624,
+  "shared_c2_hosts": 106,
+  "sources": 2155
  },
  "window": {
   "days": 5,
