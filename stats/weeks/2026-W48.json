@@ -74,7 +74,7 @@
   "delivered_sample": 122,
   "fetched_payload": 161,
   "ran_commands": 1478,
-  "returned": 1996,
+  "returned": 1998,
   "tried_creds": 705
  },
  "samples": [
@@ -163,19 +163,19 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   134
+   137
   ],
   [
    "ZTE CPE",
-   100
+   101
   ],
   [
    "Huawei HG gateway",
-   84
+   85
   ],
   [
    "DrayTek router",
-   77
+   76
   ],
   [
    "ISP-branded DSL gateway",
@@ -187,11 +187,11 @@
   ],
   [
    "firmware backdoor account",
-   43
+   44
   ],
   [
    "SMC Networks CPE",
-   15
+   17
   ],
   [
    "WordPress",
@@ -339,15 +339,15 @@
   ],
   [
    "root/Zte521",
-   36902
+   37020
   ],
   [
    "guest/123456",
-   31588
+   31593
   ],
   [
    "root/",
-   30247
+   30263
   ],
   [
    "root/7ujMko0admin",
@@ -355,15 +355,15 @@
   ],
   [
    "root/root",
-   26141
+   26284
   ],
   [
    "super/sp-admin",
-   23770
+   23773
   ],
   [
    "admin/admin",
-   21144
+   21264
   ],
   [
    "CUAdmin/CUAdmin",
@@ -371,69 +371,69 @@
   ],
   [
    "supervisor/supervisor",
-   16982
+   17173
   ],
   [
    "nmgcuadmin/nmgcuadmin",
-   16290
+   16289
   ],
   [
    "administrator/administrator",
-   15479
+   15489
   ],
   [
    "admin/ho4uku6at",
-   15335
+   15336
   ],
   [
    "root/xmhdipc",
-   13954
+   13957
   ],
   [
    "support/support123",
-   13501
+   13499
   ],
   [
    "root/xc3511",
-   12387
+   12392
   ],
   [
    "root/vizxv",
-   12107
+   12123
   ],
   [
    "cuadmin/cu@Hnunicom",
-   9745
+   9759
   ],
   [
    "support/support",
-   9536
+   9638
   ],
   [
    "root/vertex25ektks123",
-   9326
+   9345
   ],
   [
    "gdcuadmin/gdcuadmin",
-   9033
+   9034
   ],
   [
    "admin/vnpt",
-   8634
+   8622
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   7975
+   7989
   ],
   [
    "ftp/ftp",
-   6749
+   6723
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 337,
-  "distinct_credentials": 2385,
-  "distinct_payload_urls": 520,
+  "distinct_c2_hosts": 338,
+  "distinct_credentials": 2401,
+  "distinct_payload_urls": 521,
   "events": 7731890,
   "new_sources": 3092,
   "shared_c2_hosts": 116,
