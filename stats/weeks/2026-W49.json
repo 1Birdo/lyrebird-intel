@@ -2,7 +2,7 @@
  "cves": [
   {
    "cve": "CVE-2017-0144",
-   "sources": 337
+   "sources": 353
   },
   {
    "cve": "CVE-2022-0543",
@@ -58,12 +58,12 @@
   }
  ],
  "funnel": {
-  "connected": 2506,
+  "connected": 2617,
   "delivered_sample": 91,
-  "fetched_payload": 155,
-  "ran_commands": 1053,
-  "returned": 1510,
-  "tried_creds": 604
+  "fetched_payload": 169,
+  "ran_commands": 1099,
+  "returned": 1576,
+  "tried_creds": 632
  },
  "samples": [
   "031443f0c0d7c9aaf10b55ca2efdeb5b6d3790d6985bc0a3e23cb95c564df6a9",
@@ -88,7 +88,6 @@
   "6586d8f06a628474496487dc337b3babe54b6209275cc390a9d3b46921a53210",
   "65a154b5c494bc7ea01447edb6da517aa79767b32443af79f8f12b1d796049a8",
   "72e2c5ac082fe501730437824ee4374c4e5e34492a26df0331064e5c27764773",
-  "7407b0f0072c89eff4e2d86ee4e4f16c312c5066463ed8a7b09c880579753a73",
   "75c4a0d683726bcd4a2f77f43301686e911dbe4bcdc1526389df65b2cbd3e8d1",
   "7625470866eb9952013b1fd67686535af6f5227ac9a1d7bcca02845b5787ad08",
   "79f7e841e185100040c7e17468326ae6d1045518cb52e4b78b292ce34af88a1c",
@@ -112,7 +111,6 @@
   "bc36e729c6463e7120677c0d59b9d793401b320520201043048577d4d94cee28",
   "beaed1fe5a4c3a6089cc4a4a02e87ebcfd7b0ffe4338cbf1302e9184ba82f1c5",
   "bf7bdc5b065b15457d48b839ac5163268c98967430a93ca72e2da9356c9249f7",
-  "bf7f0fc43736414c0ee1b131bfb0efe3588238ecbd45a2174895575bd672c740",
   "c4283306a7b20aa6a32ba39c8246653aac5f4ff0fb536ec9471c35f277ee8b00",
   "c852d599322d3abf8e5f211e9b429f0a7f174833ad521109deec41cf16b4cdfd",
   "c925cea985edcd2586e3c21da243dc26401a1fcd70290dcd886d370b11e0e3ca",
@@ -145,39 +143,39 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   120
+   123
   ],
   [
    "GPON/ONT fibre terminal",
-   119
+   121
   ],
   [
    "ZTE CPE",
-   84
-  ],
-  [
-   "Huawei HG gateway",
-   68
+   87
   ],
   [
    "DrayTek router",
-   66
+   71
+  ],
+  [
+   "Huawei HG gateway",
+   71
   ],
   [
    "ISP-branded DSL gateway",
-   44
-  ],
-  [
-   "firmware backdoor account",
-   42
+   49
   ],
   [
    "IoT OEM default account",
-   41
+   43
+  ],
+  [
+   "firmware backdoor account",
+   43
   ],
   [
    "SMC Networks CPE",
-   17
+   18
   ],
   [
    "WordPress",
@@ -202,6 +200,10 @@
  ],
  "top_c2_hosts": [
   [
+   "115.57.228.95",
+   24
+  ],
+  [
    "112.242.56.24",
    17
   ],
@@ -216,10 +218,6 @@
   [
    "196.191.231.12",
    17
-  ],
-  [
-   "115.57.228.95",
-   14
   ],
   [
    "123.4.198.159",
@@ -278,6 +276,10 @@
    6
   ],
   [
+   "123.5.179.218",
+   6
+  ],
+  [
    "123.8.81.51",
    6
   ],
@@ -296,122 +298,118 @@
   [
    "221.15.91.182",
    6
-  ],
-  [
-   "222.142.162.43",
-   6
   ]
  ],
  "top_credentials": [
   [
    "administrator/",
-   58085
+   67413
   ],
   [
    "666666/666666",
-   55599
+   55641
   ],
   [
    "guest/123456",
-   31018
+   31006
   ],
   [
    "root/",
-   30579
+   30577
   ],
   [
    "super/PhrQjGzk",
-   26622
+   26618
   ],
   [
    "root/7ujMko0admin",
-   24992
+   25016
   ],
   [
    "super/sp-admin",
-   23942
+   23933
   ],
   [
    "root/root",
-   19940
+   20057
   ],
   [
    "admin/admin",
-   17069
+   17115
   ],
   [
    "supervisor/supervisor",
-   16282
-  ],
-  [
-   "tech/tech",
-   16262
+   16618
   ],
   [
    "admin/ho4uku6at",
-   16196
+   16338
+  ],
+  [
+   "tech/tech",
+   16257
   ],
   [
    "root/Zte521",
-   16030
+   16054
   ],
   [
    "root/vizxv",
-   14702
+   14698
   ],
   [
    "admin/gw1admin",
-   14420
+   14409
   ],
   [
    "support/support123",
-   12692
-  ],
-  [
-   "root/xmhdipc",
-   10618
-  ],
-  [
-   "root/xc3511",
-   10331
-  ],
-  [
-   "cuadmin/cu@Hnunicom",
-   9753
-  ],
-  [
-   "cunmgadmin/cunmgadmin",
-   8308
-  ],
-  [
-   "root/20080826",
-   8044
-  ],
-  [
-   "root/1111",
-   8031
+   12845
   ],
   [
    "draytek/1234",
-   7969
+   11176
+  ],
+  [
+   "root/xmhdipc",
+   10619
+  ],
+  [
+   "root/xc3511",
+   10358
+  ],
+  [
+   "cuadmin/cu@Hnunicom",
+   9795
+  ],
+  [
+   "cunmgadmin/cunmgadmin",
+   8310
+  ],
+  [
+   "root/20080826",
+   8058
+  ],
+  [
+   "root/1111",
+   8048
   ],
   [
    "admin/12345678",
-   7481
+   7473
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   7406
+   7401
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 292,
-  "distinct_credentials": 1778,
-  "distinct_payload_urls": 435,
-  "events": 7648418,
-  "new_sources": 1926,
-  "shared_c2_hosts": 114,
-  "sources": 2506
+  "distinct_c2_hosts": 294,
+  "distinct_credentials": 1836,
+  "distinct_payload_urls": 438,
+  "events": 7849298,
+  "new_sources": 2060,
+  "shared_c2_hosts": 113,
+  "sources": 2617
  },
  "window": {
   "days": 6,

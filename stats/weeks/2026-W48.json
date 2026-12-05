@@ -71,16 +71,15 @@
  ],
  "funnel": {
   "connected": 3409,
-  "delivered_sample": 125,
+  "delivered_sample": 122,
   "fetched_payload": 161,
-  "ran_commands": 1481,
-  "returned": 2019,
-  "tried_creds": 707
+  "ran_commands": 1474,
+  "returned": 1991,
+  "tried_creds": 705
  },
  "samples": [
   "047a8afc6f0bd6d81fa0c1c86076b0c3d68c35371e38d2eec8d5dde3dc7f6f24",
   "075368f947e7b5399efee4f002b99c8cdc704276e63b46adae9a46256ddf1eb8",
-  "0865704d2580b26f3bb690cc668a559671f3cb368f2e68428b7b748d2e40d3bb",
   "0bcf12f06cb54585133b1869c2754331a6be583437b3cf01138c60dc28cf806d",
   "132be58f3c2e7a489b41dd7148029097481b6b1a5f32f5572dde79ef84920cd3",
   "1351d9686de093f465fb9142fd90c2b28cee402c3ff8bb0f5ca67e526e9a38e3",
@@ -110,7 +109,6 @@
   "6d1fe6ab3cd04ca5d1ab790339ee2b6577553bc042af3b7587ece0c195267c9b",
   "6ef01007eba00b81fff00984c2a3be76eb8d07c86fa226effa9269ba99f7e81c",
   "72e2c5ac082fe501730437824ee4374c4e5e34492a26df0331064e5c27764773",
-  "7407b0f0072c89eff4e2d86ee4e4f16c312c5066463ed8a7b09c880579753a73",
   "75c4a0d683726bcd4a2f77f43301686e911dbe4bcdc1526389df65b2cbd3e8d1",
   "7625470866eb9952013b1fd67686535af6f5227ac9a1d7bcca02845b5787ad08",
   "76ac14ec459aa4237f67fe23f8e970ee37569412fa624ab9094aee3a006cb83a",
@@ -130,7 +128,6 @@
   "bbfd459976e29b179e11f6698a082410b1bc74e4d188f841c9e767cab4680f5a",
   "bc23ee7926d48e32b366c2168a339c7748fc893db2fd355c93afa6fce12d4e32",
   "bc36e729c6463e7120677c0d59b9d793401b320520201043048577d4d94cee28",
-  "bf7f0fc43736414c0ee1b131bfb0efe3588238ecbd45a2174895575bd672c740",
   "c1a8fdbae124f9d0f67d2e35d671698382e5bbcf390584392020f808b668afb5",
   "c4b34ca431cf5efd6ea685226fdc606f905ba978c8595c511552574b3174fa80",
   "c852d599322d3abf8e5f211e9b429f0a7f174833ad521109deec41cf16b4cdfd",
@@ -149,7 +146,6 @@
   "e8705b8cef34e528ac3cf80a4479393f5fe066f56d85a447708c89fea072dbda",
   "ee637c722293880ee8fe966f8470af4c6df61bc3b026a8cc78b58b3c75e7add3",
   "efd986c7182a1515045018062d1096815ca9d012a8dc5c175d5ecc1a378debd9",
-  "f3d7185122d325ceb750c3460905bdf759d8ac3de67d1780fbd6ac545b19bd42",
   "f4b1a233c3172a9e929fe799323686f1d522c72d5df16fa79cd84bcf644a4799",
   "f576e979d669eb651a41d62c64d350a88dfab128411a83c1d25e8b206ba43496",
   "f74a8b06db4f8f48f4a19ea5c01bade2a0dfb9290c4ed04a3f1a3eaa298a843d",
@@ -171,7 +167,7 @@
   ],
   [
    "ZTE CPE",
-   103
+   100
   ],
   [
    "Huawei HG gateway",
@@ -183,15 +179,15 @@
   ],
   [
    "ISP-branded DSL gateway",
-   66
+   65
   ],
   [
    "IoT OEM default account",
-   42
+   44
   ],
   [
    "firmware backdoor account",
-   40
+   43
   ],
   [
    "SMC Networks CPE",
@@ -324,12 +320,12 @@
    7
   ],
   [
-   "61.53.121.121",
+   "91.240.165.44",
    7
   ],
   [
-   "91.240.165.44",
-   7
+   "109.236.46.199",
+   6
   ]
  ],
  "top_credentials": [
@@ -339,107 +335,107 @@
   ],
   [
    "localadmin/localadmin",
-   58139
+   58105
   ],
   [
    "root/Zte521",
-   37568
+   36786
   ],
   [
    "guest/123456",
-   31622
+   31584
   ],
   [
    "root/",
-   30317
+   30230
   ],
   [
    "root/7ujMko0admin",
-   29130
+   29102
   ],
   [
    "root/root",
-   26050
+   26009
   ],
   [
    "super/sp-admin",
-   23783
+   23768
   ],
   [
    "admin/admin",
-   21684
+   21031
   ],
   [
    "CUAdmin/CUAdmin",
-   20005
+   19971
   ],
   [
    "supervisor/supervisor",
-   16400
+   16708
   ],
   [
    "nmgcuadmin/nmgcuadmin",
-   16286
+   16289
   ],
   [
    "administrator/administrator",
-   15502
+   15478
   ],
   [
    "admin/ho4uku6at",
-   15350
+   15332
   ],
   [
    "root/xmhdipc",
-   14013
+   13949
   ],
   [
    "support/support123",
-   13535
+   13494
   ],
   [
    "root/xc3511",
-   12707
+   12375
   ],
   [
    "root/vizxv",
-   12096
-  ],
-  [
-   "root/vertex25ektks123",
-   9942
+   12082
   ],
   [
    "cuadmin/cu@Hnunicom",
-   9685
+   9715
   ],
   [
    "support/support",
-   9469
+   9471
+  ],
+  [
+   "root/vertex25ektks123",
+   9330
   ],
   [
    "gdcuadmin/gdcuadmin",
-   9021
+   9034
   ],
   [
    "admin/vnpt",
-   8603
+   8634
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   8014
+   7971
   ],
   [
    "ftp/ftp",
-   6725
+   6749
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 342,
-  "distinct_credentials": 2401,
-  "distinct_payload_urls": 528,
+  "distinct_c2_hosts": 337,
+  "distinct_credentials": 2377,
+  "distinct_payload_urls": 520,
   "events": 7731890,
-  "new_sources": 3006,
+  "new_sources": 3092,
   "shared_c2_hosts": 116,
   "sources": 3409
  },
