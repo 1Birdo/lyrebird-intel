@@ -46,7 +46,7 @@
   "delivered_sample": 54,
   "fetched_payload": 84,
   "ran_commands": 480,
-  "returned": 722,
+  "returned": 723,
   "tried_creds": 308
  },
  "samples": [
@@ -92,7 +92,7 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   74
+   75
   ],
   [
    "GPON/ONT fibre terminal",
@@ -104,15 +104,15 @@
   ],
   [
    "Huawei HG gateway",
-   49
+   50
   ],
   [
    "DrayTek router",
-   46
+   47
   ],
   [
    "ISP-branded DSL gateway",
-   28
+   29
   ],
   [
    "IoT OEM default account",
@@ -128,7 +128,7 @@
   ],
   [
    "SMC Networks CPE",
-   9
+   8
   ],
   [
    "WordPress",
@@ -252,19 +252,19 @@
  "top_credentials": [
   [
    "localadmin/localadmin",
-   46973
+   46989
   ],
   [
    "guest/123456",
-   31704
+   31705
   ],
   [
    "super/sp-admin",
-   23591
+   23597
   ],
   [
    "support/support",
-   22748
+   22756
   ],
   [
    "administrator/",
@@ -272,7 +272,7 @@
   ],
   [
    "admin/admin",
-   20365
+   20449
   ],
   [
    "CUAdmin/CUAdmin",
@@ -280,31 +280,31 @@
   ],
   [
    "root/Zte521",
-   17800
+   17838
   ],
   [
    "nmgcuadmin/nmgcuadmin",
-   16243
+   16247
   ],
   [
    "root/root",
-   15343
+   15355
   ],
   [
    "gdcuadmin/gdcuadmin",
-   11616
+   11622
   ],
   [
    "support/support123",
-   10816
+   10823
   ],
   [
    "root/xmhdipc",
-   9732
+   9739
   ],
   [
    "root/xc3511",
-   8132
+   8137
   ],
   [
    "CMCCAdmin/CMCCAdmin",
@@ -312,23 +312,23 @@
   ],
   [
    "ftp/ftp",
-   6135
+   6126
   ],
   [
    "admin/88888888",
-   6106
+   6105
   ],
   [
    "root/Pon521",
-   5723
+   5719
   ],
   [
    "root/",
-   5381
+   5387
   ],
   [
    "support/1234",
-   5354
+   5359
   ],
   [
    "root/2010vesta",
@@ -336,11 +336,11 @@
   ],
   [
    "e8telnet/e8telnet",
-   3987
+   3992
   ],
   [
    "admin/1234567890",
-   3669
+   3675
   ],
   [
    "admin/1234",
@@ -348,12 +348,12 @@
   ],
   [
    "0/0",
-   3404
+   3468
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 238,
-  "distinct_credentials": 1302,
+  "distinct_credentials": 1328,
   "distinct_payload_urls": 349,
   "events": 3357584,
   "new_sources": 1134,

@@ -73,8 +73,8 @@
   "connected": 3409,
   "delivered_sample": 122,
   "fetched_payload": 161,
-  "ran_commands": 1474,
-  "returned": 1991,
+  "ran_commands": 1478,
+  "returned": 1996,
   "tried_creds": 705
  },
  "samples": [
@@ -335,35 +335,35 @@
   ],
   [
    "localadmin/localadmin",
-   58105
+   58121
   ],
   [
    "root/Zte521",
-   36786
+   36902
   ],
   [
    "guest/123456",
-   31584
+   31588
   ],
   [
    "root/",
-   30230
+   30247
   ],
   [
    "root/7ujMko0admin",
-   29102
+   29105
   ],
   [
    "root/root",
-   26009
+   26141
   ],
   [
    "super/sp-admin",
-   23768
+   23770
   ],
   [
    "admin/admin",
-   21031
+   21144
   ],
   [
    "CUAdmin/CUAdmin",
@@ -371,51 +371,51 @@
   ],
   [
    "supervisor/supervisor",
-   16708
+   16982
   ],
   [
    "nmgcuadmin/nmgcuadmin",
-   16289
+   16290
   ],
   [
    "administrator/administrator",
-   15478
+   15479
   ],
   [
    "admin/ho4uku6at",
-   15332
+   15335
   ],
   [
    "root/xmhdipc",
-   13949
+   13954
   ],
   [
    "support/support123",
-   13494
+   13501
   ],
   [
    "root/xc3511",
-   12375
+   12387
   ],
   [
    "root/vizxv",
-   12082
+   12107
   ],
   [
    "cuadmin/cu@Hnunicom",
-   9715
+   9745
   ],
   [
    "support/support",
-   9471
+   9536
   ],
   [
    "root/vertex25ektks123",
-   9330
+   9326
   ],
   [
    "gdcuadmin/gdcuadmin",
-   9034
+   9033
   ],
   [
    "admin/vnpt",
@@ -423,7 +423,7 @@
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   7971
+   7975
   ],
   [
    "ftp/ftp",
@@ -432,7 +432,7 @@
  ],
  "totals": {
   "distinct_c2_hosts": 337,
-  "distinct_credentials": 2377,
+  "distinct_credentials": 2385,
   "distinct_payload_urls": 520,
   "events": 7731890,
   "new_sources": 3092,
