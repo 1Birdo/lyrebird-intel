@@ -45,9 +45,9 @@
   "connected": 1134,
   "delivered_sample": 54,
   "fetched_payload": 84,
-  "ran_commands": 480,
-  "returned": 723,
-  "tried_creds": 308
+  "ran_commands": 482,
+  "returned": 726,
+  "tried_creds": 309
  },
  "samples": [
   "033b39708470da85ca3530dda80fff151113772086f909c31d90a39f939ba557",
@@ -92,7 +92,7 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   75
+   74
   ],
   [
    "GPON/ONT fibre terminal",
@@ -100,11 +100,11 @@
   ],
   [
    "ZTE CPE",
-   52
+   54
   ],
   [
    "Huawei HG gateway",
-   50
+   49
   ],
   [
    "DrayTek router",
@@ -115,12 +115,12 @@
    29
   ],
   [
-   "IoT OEM default account",
-   27
+   "firmware backdoor account",
+   29
   ],
   [
-   "firmware backdoor account",
-   27
+   "IoT OEM default account",
+   28
   ],
   [
    "embedded web server (boa/goform)",
@@ -128,7 +128,7 @@
   ],
   [
    "SMC Networks CPE",
-   8
+   10
   ],
   [
    "WordPress",
@@ -256,15 +256,15 @@
   ],
   [
    "guest/123456",
-   31705
+   31706
   ],
   [
    "super/sp-admin",
-   23597
+   23596
   ],
   [
    "support/support",
-   22756
+   22761
   ],
   [
    "administrator/",
@@ -272,63 +272,67 @@
   ],
   [
    "admin/admin",
-   20449
+   20540
   ],
   [
    "CUAdmin/CUAdmin",
-   19464
+   19463
   ],
   [
    "root/Zte521",
-   17838
+   17872
   ],
   [
    "nmgcuadmin/nmgcuadmin",
-   16247
+   16251
   ],
   [
    "root/root",
-   15355
+   15352
   ],
   [
    "gdcuadmin/gdcuadmin",
-   11622
+   11617
   ],
   [
    "support/support123",
-   10823
+   10821
   ],
   [
    "root/xmhdipc",
-   9739
+   9742
   ],
   [
    "root/xc3511",
-   8137
+   8135
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   7929
+   7943
   ],
   [
    "ftp/ftp",
-   6126
+   6102
   ],
   [
    "admin/88888888",
-   6105
+   6081
   ],
   [
    "root/Pon521",
-   5719
+   5731
+  ],
+  [
+   "0/0",
+   5546
   ],
   [
    "root/",
-   5387
+   5396
   ],
   [
    "support/1234",
-   5359
+   5357
   ],
   [
    "root/2010vesta",
@@ -340,21 +344,17 @@
   ],
   [
    "admin/1234567890",
-   3675
+   3674
   ],
   [
    "admin/1234",
-   3547
-  ],
-  [
-   "0/0",
-   3468
+   3550
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 238,
-  "distinct_credentials": 1328,
-  "distinct_payload_urls": 349,
+  "distinct_c2_hosts": 239,
+  "distinct_credentials": 1333,
+  "distinct_payload_urls": 350,
   "events": 3357584,
   "new_sources": 1134,
   "shared_c2_hosts": 63,
