@@ -71,10 +71,10 @@
  ],
  "funnel": {
   "connected": 3409,
-  "delivered_sample": 124,
+  "delivered_sample": 125,
   "fetched_payload": 161,
-  "ran_commands": 1479,
-  "returned": 2015,
+  "ran_commands": 1481,
+  "returned": 2019,
   "tried_creds": 707
  },
  "samples": [
@@ -133,6 +133,7 @@
   "bf7f0fc43736414c0ee1b131bfb0efe3588238ecbd45a2174895575bd672c740",
   "c1a8fdbae124f9d0f67d2e35d671698382e5bbcf390584392020f808b668afb5",
   "c4b34ca431cf5efd6ea685226fdc606f905ba978c8595c511552574b3174fa80",
+  "c852d599322d3abf8e5f211e9b429f0a7f174833ad521109deec41cf16b4cdfd",
   "cced8465af40a07d04bc91ab8368e3764bfa8413db4ea698b6ee654c228f1ef5",
   "cd6350f58a9e8f244ee54dfb59778b07e46d715390ceaf3402131807238f89b0",
   "d4d7fbd24aeb0ca9217419f2160648b4e7229f5fa32a556e739e2051bafec1b2",
@@ -170,7 +171,7 @@
   ],
   [
    "ZTE CPE",
-   102
+   103
   ],
   [
    "Huawei HG gateway",
@@ -186,11 +187,11 @@
   ],
   [
    "IoT OEM default account",
-   43
+   42
   ],
   [
    "firmware backdoor account",
-   39
+   40
   ],
   [
    "SMC Networks CPE",
@@ -338,108 +339,108 @@
   ],
   [
    "localadmin/localadmin",
-   58123
+   58139
   ],
   [
    "root/Zte521",
-   37544
+   37568
   ],
   [
    "guest/123456",
-   31204
+   31622
   ],
   [
    "root/",
-   30300
+   30317
   ],
   [
    "root/7ujMko0admin",
-   29109
+   29130
   ],
   [
    "root/root",
-   25529
+   26050
   ],
   [
    "super/sp-admin",
-   23782
+   23783
   ],
   [
    "admin/admin",
-   21557
+   21684
   ],
   [
    "CUAdmin/CUAdmin",
    20005
   ],
   [
-   "nmgcuadmin/nmgcuadmin",
-   16292
+   "supervisor/supervisor",
+   16400
   ],
   [
-   "supervisor/supervisor",
-   16033
+   "nmgcuadmin/nmgcuadmin",
+   16286
   ],
   [
    "administrator/administrator",
-   15460
+   15502
   ],
   [
    "admin/ho4uku6at",
-   15362
+   15350
   ],
   [
    "root/xmhdipc",
-   14011
+   14013
   ],
   [
    "support/support123",
-   13339
+   13535
   ],
   [
    "root/xc3511",
-   12698
+   12707
   ],
   [
    "root/vizxv",
-   12095
+   12096
   ],
   [
    "root/vertex25ektks123",
-   9952
+   9942
   ],
   [
    "cuadmin/cu@Hnunicom",
-   9630
+   9685
   ],
   [
    "support/support",
-   9402
+   9469
   ],
   [
    "gdcuadmin/gdcuadmin",
-   9022
+   9021
   ],
   [
    "admin/vnpt",
-   8616
+   8603
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   8013
+   8014
   ],
   [
    "ftp/ftp",
-   6751
+   6725
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 339,
-  "distinct_credentials": 2399,
-  "distinct_payload_urls": 521,
+  "distinct_c2_hosts": 342,
+  "distinct_credentials": 2401,
+  "distinct_payload_urls": 528,
   "events": 7731890,
   "new_sources": 3006,
-  "shared_c2_hosts": 112,
+  "shared_c2_hosts": 116,
   "sources": 3409
  },
  "window": {
