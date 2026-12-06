@@ -73,8 +73,8 @@
   "connected": 3409,
   "delivered_sample": 122,
   "fetched_payload": 161,
-  "ran_commands": 1478,
-  "returned": 1998,
+  "ran_commands": 1479,
+  "returned": 2000,
   "tried_creds": 705
  },
  "samples": [
@@ -167,7 +167,7 @@
   ],
   [
    "ZTE CPE",
-   101
+   100
   ],
   [
    "Huawei HG gateway",
@@ -187,11 +187,11 @@
   ],
   [
    "firmware backdoor account",
-   44
+   42
   ],
   [
    "SMC Networks CPE",
-   17
+   16
   ],
   [
    "WordPress",
@@ -339,83 +339,83 @@
   ],
   [
    "root/Zte521",
-   37020
+   37137
   ],
   [
    "guest/123456",
-   31593
+   31614
   ],
   [
    "root/",
-   30263
+   30275
   ],
   [
    "root/7ujMko0admin",
-   29105
+   29116
   ],
   [
    "root/root",
-   26284
+   26417
   ],
   [
    "super/sp-admin",
-   23773
+   23771
   ],
   [
    "admin/admin",
-   21264
+   21360
   ],
   [
    "CUAdmin/CUAdmin",
-   19971
+   19968
   ],
   [
    "supervisor/supervisor",
-   17173
+   17232
   ],
   [
    "nmgcuadmin/nmgcuadmin",
-   16289
+   16290
   ],
   [
    "administrator/administrator",
-   15489
+   15438
   ],
   [
    "admin/ho4uku6at",
-   15336
+   15343
   ],
   [
    "root/xmhdipc",
-   13957
+   13974
   ],
   [
    "support/support123",
-   13499
+   13504
   ],
   [
    "root/xc3511",
-   12392
+   12398
   ],
   [
    "root/vizxv",
-   12123
+   12148
   ],
   [
    "cuadmin/cu@Hnunicom",
-   9759
+   9771
   ],
   [
    "support/support",
-   9638
+   9721
   ],
   [
    "root/vertex25ektks123",
-   9345
+   9348
   ],
   [
    "gdcuadmin/gdcuadmin",
-   9034
+   9023
   ],
   [
    "admin/vnpt",
@@ -427,12 +427,12 @@
   ],
   [
    "ftp/ftp",
-   6723
+   6725
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 338,
-  "distinct_credentials": 2401,
+  "distinct_credentials": 2415,
   "distinct_payload_urls": 521,
   "events": 7731890,
   "new_sources": 3092,
