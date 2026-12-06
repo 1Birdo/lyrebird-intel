@@ -71,10 +71,10 @@
  ],
  "funnel": {
   "connected": 3409,
-  "delivered_sample": 122,
+  "delivered_sample": 123,
   "fetched_payload": 161,
   "ran_commands": 1475,
-  "returned": 1980,
+  "returned": 1987,
   "tried_creds": 705
  },
  "samples": [
@@ -164,7 +164,7 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   134
+   135
   ],
   [
    "ZTE CPE",
@@ -192,7 +192,7 @@
   ],
   [
    "SMC Networks CPE",
-   16
+   15
   ],
   [
    "WordPress",
@@ -340,23 +340,23 @@
   ],
   [
    "root/Zte521",
-   36098
+   36137
   ],
   [
    "root/",
-   30167
+   30176
   ],
   [
    "root/7ujMko0admin",
-   29086
+   29078
   ],
   [
    "guest/123456",
-   27936
+   28466
   ],
   [
    "root/root",
-   25970
+   26660
   ],
   [
    "super/sp-admin",
@@ -364,11 +364,11 @@
   ],
   [
    "CUAdmin/CUAdmin",
-   19919
+   19913
   ],
   [
    "admin/admin",
-   19492
+   19608
   ],
   [
    "supervisor/supervisor",
@@ -376,7 +376,7 @@
   ],
   [
    "nmgcuadmin/nmgcuadmin",
-   16283
+   16282
   ],
   [
    "administrator/administrator",
@@ -384,39 +384,39 @@
   ],
   [
    "admin/ho4uku6at",
-   15314
-  ],
-  [
-   "root/xmhdipc",
-   13819
+   15344
   ],
   [
    "support/support123",
-   13671
+   13919
+  ],
+  [
+   "root/xmhdipc",
+   13824
   ],
   [
    "root/vizxv",
-   12093
+   12094
   ],
   [
    "root/xc3511",
-   11074
-  ],
-  [
-   "cuadmin/cu@Hnunicom",
-   9768
+   11068
   ],
   [
    "support/support",
-   9707
+   9790
+  ],
+  [
+   "cuadmin/cu@Hnunicom",
+   9767
   ],
   [
    "gdcuadmin/gdcuadmin",
-   8983
+   8982
   ],
   [
    "root/vertex25ektks123",
-   8753
+   8762
   ],
   [
    "admin/vnpt",
@@ -424,17 +424,17 @@
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   7925
+   7937
   ],
   [
    "ftp/ftp",
-   6762
+   6721
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 323,
-  "distinct_credentials": 2363,
-  "distinct_payload_urls": 493,
+  "distinct_c2_hosts": 324,
+  "distinct_credentials": 2371,
+  "distinct_payload_urls": 494,
   "events": 7731890,
   "new_sources": 3195,
   "shared_c2_hosts": 113,

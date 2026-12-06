@@ -38,7 +38,7 @@
   "delivered_sample": 28,
   "fetched_payload": 74,
   "ran_commands": 266,
-  "returned": 415,
+  "returned": 416,
   "tried_creds": 207
  },
  "samples": [
@@ -73,7 +73,7 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   62
+   61
   ],
   [
    "ZTE CPE",
@@ -88,12 +88,12 @@
    38
   ],
   [
-   "IoT OEM default account",
+   "ISP-branded DSL gateway",
    24
   ],
   [
-   "ISP-branded DSL gateway",
-   23
+   "IoT OEM default account",
+   24
   ],
   [
    "firmware backdoor account",
@@ -233,11 +233,11 @@
   ],
   [
    "guest/123456",
-   27599
+   28129
   ],
   [
    "super/sp-admin",
-   23511
+   23509
   ],
   [
    "CUAdmin/CUAdmin",
@@ -249,31 +249,31 @@
   ],
   [
    "admin/admin",
-   15023
+   15101
   ],
   [
    "root/root",
-   14343
+   14905
   ],
   [
    "support/support",
-   12083
-  ],
-  [
-   "root/Zte521",
-   11131
-  ],
-  [
-   "gdcuadmin/gdcuadmin",
-   11027
+   12091
   ],
   [
    "support/support123",
-   10979
+   11227
+  ],
+  [
+   "root/Zte521",
+   11165
+  ],
+  [
+   "gdcuadmin/gdcuadmin",
+   11026
   ],
   [
    "root/xmhdipc",
-   9566
+   9571
   ],
   [
    "administrator/",
@@ -281,27 +281,27 @@
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   7851
+   7855
   ],
   [
    "ftp/ftp",
-   6142
+   6096
   ],
   [
    "root/xc3511",
-   5253
+   5254
   ],
   [
    "0/0",
-   5122
+   5164
   ],
   [
    "admin/88888888",
-   5101
+   5111
   ],
   [
    "e8telnet/e8telnet",
-   3934
+   3937
   ],
   [
    "root/2010vesta",
@@ -313,24 +313,24 @@
   ],
   [
    "admin/1234",
-   2969
+   2971
   ],
   [
    "default/default",
-   2739
+   2742
   ],
   [
    "root/Pon521",
-   2490
+   2497
   ],
   [
    "admin/1111111",
-   2472
+   2476
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 204,
-  "distinct_credentials": 1034,
+  "distinct_credentials": 1031,
   "distinct_payload_urls": 287,
   "events": 2034808,
   "new_sources": 620,
