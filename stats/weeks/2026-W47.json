@@ -69,7 +69,7 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   65
+   66
   ],
   [
    "GPON/ONT fibre terminal",
@@ -77,7 +77,7 @@
   ],
   [
    "ZTE CPE",
-   49
+   50
   ],
   [
    "Huawei HG gateway",
@@ -88,16 +88,16 @@
    38
   ],
   [
-   "ISP-branded DSL gateway",
-   24
-  ],
-  [
    "IoT OEM default account",
    24
   ],
   [
+   "ISP-branded DSL gateway",
+   23
+  ],
+  [
    "firmware backdoor account",
-   21
+   22
   ],
   [
    "embedded web server (boa/goform)",
@@ -105,7 +105,7 @@
   ],
   [
    "SMC Networks CPE",
-   8
+   7
   ],
   [
    "Hikvision / ONVIF camera",
@@ -229,43 +229,43 @@
  "top_credentials": [
   [
    "localadmin/localadmin",
-   46946
+   46930
   ],
   [
    "guest/123456",
-   28129
+   28730
   ],
   [
    "super/sp-admin",
-   23509
+   23518
   ],
   [
    "CUAdmin/CUAdmin",
-   19395
+   19397
   ],
   [
    "nmgcuadmin/nmgcuadmin",
    16222
   ],
   [
-   "admin/admin",
-   15101
+   "root/root",
+   15473
   ],
   [
-   "root/root",
-   14905
+   "admin/admin",
+   15181
   ],
   [
    "support/support",
-   12091
+   12101
   ],
   [
    "support/support123",
-   11227
+   11531
   ],
   [
    "root/Zte521",
-   11165
+   11218
   ],
   [
    "gdcuadmin/gdcuadmin",
@@ -273,7 +273,7 @@
   ],
   [
    "root/xmhdipc",
-   9571
+   9575
   ],
   [
    "administrator/",
@@ -281,27 +281,27 @@
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   7855
-  ],
-  [
-   "ftp/ftp",
-   6096
-  ],
-  [
-   "root/xc3511",
-   5254
+   7854
   ],
   [
    "0/0",
-   5164
+   7106
+  ],
+  [
+   "ftp/ftp",
+   6138
+  ],
+  [
+   "root/xc3511",
+   5256
   ],
   [
    "admin/88888888",
-   5111
+   5106
   ],
   [
    "e8telnet/e8telnet",
-   3937
+   3939
   ],
   [
    "root/2010vesta",
@@ -313,11 +313,11 @@
   ],
   [
    "admin/1234",
-   2971
+   2972
   ],
   [
    "default/default",
-   2742
+   2737
   ],
   [
    "root/Pon521",
@@ -325,12 +325,12 @@
   ],
   [
    "admin/1111111",
-   2476
+   2474
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 204,
-  "distinct_credentials": 1031,
+  "distinct_credentials": 1036,
   "distinct_payload_urls": 287,
   "events": 2034808,
   "new_sources": 620,

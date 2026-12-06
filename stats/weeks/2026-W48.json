@@ -71,10 +71,10 @@
  ],
  "funnel": {
   "connected": 3409,
-  "delivered_sample": 123,
+  "delivered_sample": 127,
   "fetched_payload": 161,
-  "ran_commands": 1475,
-  "returned": 1987,
+  "ran_commands": 1477,
+  "returned": 1995,
   "tried_creds": 705
  },
  "samples": [
@@ -146,6 +146,7 @@
   "e8260137e47131e38f1a164ded9690d0341596ca8849368994392b2526bac245",
   "e8705b8cef34e528ac3cf80a4479393f5fe066f56d85a447708c89fea072dbda",
   "ee637c722293880ee8fe966f8470af4c6df61bc3b026a8cc78b58b3c75e7add3",
+  "ef1f5de3f7a4116d6e52d3a363f6b22963931acf48f9d2f579e3a3e159cdd83d",
   "efd986c7182a1515045018062d1096815ca9d012a8dc5c175d5ecc1a378debd9",
   "f4b1a233c3172a9e929fe799323686f1d522c72d5df16fa79cd84bcf644a4799",
   "f576e979d669eb651a41d62c64d350a88dfab128411a83c1d25e8b206ba43496",
@@ -160,7 +161,7 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   144
+   145
   ],
   [
    "GPON/ONT fibre terminal",
@@ -168,11 +169,11 @@
   ],
   [
    "ZTE CPE",
-   102
+   103
   ],
   [
    "Huawei HG gateway",
-   85
+   84
   ],
   [
    "DrayTek router",
@@ -184,7 +185,7 @@
   ],
   [
    "IoT OEM default account",
-   43
+   42
   ],
   [
    "firmware backdoor account",
@@ -192,7 +193,7 @@
   ],
   [
    "SMC Networks CPE",
-   15
+   14
   ],
   [
    "WordPress",
@@ -336,43 +337,43 @@
   ],
   [
    "localadmin/localadmin",
-   58102
+   58086
   ],
   [
    "root/Zte521",
-   36137
+   36190
   ],
   [
    "root/",
-   30176
+   30185
   ],
   [
    "root/7ujMko0admin",
-   29078
+   29079
   ],
   [
    "guest/123456",
-   28466
+   29065
   ],
   [
    "root/root",
-   26660
+   27362
   ],
   [
    "super/sp-admin",
-   23737
+   23745
   ],
   [
    "CUAdmin/CUAdmin",
-   19913
+   19914
   ],
   [
    "admin/admin",
-   19608
+   19724
   ],
   [
    "supervisor/supervisor",
-   17249
+   17258
   ],
   [
    "nmgcuadmin/nmgcuadmin",
@@ -380,35 +381,35 @@
   ],
   [
    "administrator/administrator",
-   15459
+   15470
   ],
   [
    "admin/ho4uku6at",
-   15344
+   15335
   ],
   [
    "support/support123",
-   13919
+   14226
   ],
   [
    "root/xmhdipc",
-   13824
+   13828
   ],
   [
    "root/vizxv",
-   12094
+   12095
   ],
   [
    "root/xc3511",
-   11068
+   11078
   ],
   [
    "support/support",
-   9790
+   9849
   ],
   [
    "cuadmin/cu@Hnunicom",
-   9767
+   9779
   ],
   [
    "gdcuadmin/gdcuadmin",
@@ -416,7 +417,7 @@
   ],
   [
    "root/vertex25ektks123",
-   8762
+   8770
   ],
   [
    "admin/vnpt",
@@ -424,16 +425,16 @@
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   7937
+   7936
   ],
   [
-   "ftp/ftp",
-   6721
+   "0/0",
+   7545
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 324,
-  "distinct_credentials": 2371,
+  "distinct_credentials": 2386,
   "distinct_payload_urls": 494,
   "events": 7731890,
   "new_sources": 3195,
