@@ -63,11 +63,11 @@
  ],
  "funnel": {
   "connected": 3252,
-  "delivered_sample": 128,
-  "fetched_payload": 204,
-  "ran_commands": 1371,
-  "returned": 1948,
-  "tried_creds": 803
+  "delivered_sample": 126,
+  "fetched_payload": 202,
+  "ran_commands": 1367,
+  "returned": 1935,
+  "tried_creds": 800
  },
  "samples": [
   "02d41e4e662507bc5e9e5490c7e80c9b860d9a75723489944556d6a0e486c854",
@@ -76,7 +76,6 @@
   "0a57c6be6bcc2b873f0279f9c80c3858ea877daeb5e616e92b61b2f979c04886",
   "13d48b1211fccf32107561db348408061239d14354da871d51d50652e5f21cd6",
   "1b2cc35c0bab6a4dd03748f6a1c23ae6297ed13690df04653a4c96d22b7823fb",
-  "2123c57b1e8efccf3fe986cc47e400cbd875cfe64ab6c8891d499328bea53916",
   "235832c23e5eb85674e8df15c8fd71b7931754976a2dfa036b2c1ac1d0e42ac3",
   "260a7a475dc505f698c7b7c1427c6ff1ab831e6d4eb0192dbb1026c2240cd6cc",
   "2aecb881e4f7341a70ff7e7b87b9ccb363eb19312712e2cb19880b1991e01167",
@@ -157,7 +156,6 @@
   "f4a5d38e25957759e6ab23e72bc0f3b8d4873a12bebbdd08c52347ab9cd8026f",
   "f576e979d669eb651a41d62c64d350a88dfab128411a83c1d25e8b206ba43496",
   "f74a8b06db4f8f48f4a19ea5c01bade2a0dfb9290c4ed04a3f1a3eaa298a843d",
-  "f86119462a3977e91e7fde0618e47ff4b17a7c434fa9be131a69ac883c24f998",
   "f9a1842956e668183187e72f5ec4869704d091543f6b70965273173f019b037d",
   "fe83aadea6146620f3c37a87ce89fcef377109c47a1b823454b72607c901de62",
   "ff852014d11be825135af964a1c5374335299453e35c76cefd19b394a66a8ee3"
@@ -169,35 +167,35 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   149
+   147
   ],
   [
    "ZTE CPE",
-   104
-  ],
-  [
-   "Huawei HG gateway",
-   84
+   105
   ],
   [
    "DrayTek router",
-   81
+   83
+  ],
+  [
+   "Huawei HG gateway",
+   83
   ],
   [
    "ISP-branded DSL gateway",
-   57
+   61
   ],
   [
    "firmware backdoor account",
-   52
+   55
   ],
   [
    "IoT OEM default account",
-   49
+   50
   ],
   [
    "SMC Networks CPE",
-   20
+   22
   ],
   [
    "WordPress",
@@ -286,10 +284,6 @@
    6
   ],
   [
-   "112.248.80.87",
-   6
-  ],
-  [
    "112.250.137.138",
    6
   ],
@@ -298,15 +292,7 @@
    6
   ],
   [
-   "115.63.8.47",
-   6
-  ],
-  [
    "123.11.180.127",
-   6
-  ],
-  [
-   "123.11.242.70",
    6
   ],
   [
@@ -328,6 +314,18 @@
   [
    "219.157.179.218",
    6
+  ],
+  [
+   "221.15.91.182",
+   6
+  ],
+  [
+   "222.142.162.43",
+   6
+  ],
+  [
+   "42.180.10.10",
+   6
   ]
  ],
  "top_credentials": [
@@ -337,108 +335,108 @@
   ],
   [
    "666666/666666",
-   55985
+   56008
   ],
   [
    "root/7ujMko0admin",
-   47782
-  ],
-  [
-   "guest/123456",
-   32877
+   47872
   ],
   [
    "root/",
-   31866
+   31859
   ],
   [
    "super/PhrQjGzk",
-   26826
+   26831
   ],
   [
    "super/sp-admin",
-   23982
+   23610
+  ],
+  [
+   "guest/123456",
+   22351
   ],
   [
    "root/root",
-   23769
-  ],
-  [
-   "admin/admin",
-   19016
+   21513
   ],
   [
    "root/Zte521",
-   18821
+   18930
+  ],
+  [
+   "admin/admin",
+   18401
   ],
   [
    "supervisor/supervisor",
-   17652
+   17694
   ],
   [
    "admin/ho4uku6at",
-   17082
+   17058
   ],
   [
    "tech/tech",
-   16712
+   16703
   ],
   [
    "root/vizxv",
-   14918
+   14912
   ],
   [
    "admin/gw1admin",
-   14522
-  ],
-  [
-   "support/support123",
-   14269
+   14636
   ],
   [
    "draytek/1234",
-   13651
+   13628
+  ],
+  [
+   "support/support123",
+   11343
   ],
   [
    "root/xc3511",
-   11242
+   11183
   ],
   [
    "root/xmhdipc",
-   10826
+   10857
   ],
   [
    "root/1111",
-   10664
+   10674
   ],
   [
    "cuadmin/cu@Hnunicom",
-   9955
+   9966
   ],
   [
    "root/20080826",
-   8803
+   8821
   ],
   [
    "ftp/ftp",
-   8373
+   8469
   ],
   [
    "cunmgadmin/cunmgadmin",
-   8345
+   8336
   ],
   [
    "0/0",
-   7587
+   7618
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 321,
-  "distinct_credentials": 2204,
-  "distinct_payload_urls": 467,
+  "distinct_c2_hosts": 317,
+  "distinct_credentials": 2221,
+  "distinct_payload_urls": 463,
   "events": 10013492,
-  "new_sources": 2650,
-  "shared_c2_hosts": 116,
+  "new_sources": 2686,
+  "shared_c2_hosts": 114,
   "sources": 3252
  },
  "window": {
