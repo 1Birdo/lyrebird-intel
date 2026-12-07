@@ -1,0 +1,143 @@
+{
+ "cves": [],
+ "funnel": {
+  "connected": 2,
+  "fetched_payload": 2,
+  "ran_commands": 2,
+  "returned": 2,
+  "tried_creds": 2
+ },
+ "samples": [],
+ "targets": [
+  [
+   "DVR / IP camera (OEM default)",
+   2
+  ],
+  [
+   "GPON/ONT fibre terminal",
+   2
+  ],
+  [
+   "Huawei HG gateway",
+   2
+  ],
+  [
+   "ZTE CPE",
+   2
+  ],
+  [
+   "firmware backdoor account",
+   2
+  ],
+  [
+   "DrayTek router",
+   1
+  ],
+  [
+   "IoT OEM default account",
+   1
+  ],
+  [
+   "SMC Networks CPE",
+   1
+  ]
+ ],
+ "top_c2_hosts": [
+  [
+   "112.237.140.19",
+   1
+  ],
+  [
+   "220.201.101.23",
+   1
+  ],
+  [
+   "42.176.125.207",
+   1
+  ],
+  [
+   "61.52.150.154",
+   1
+  ],
+  [
+   "95.137.175.198",
+   1
+  ]
+ ],
+ "top_credentials": [
+  [
+   "ubnt/ubnt",
+   3622
+  ],
+  [
+   "admin/12345",
+   530
+  ],
+  [
+   "admin/1234",
+   330
+  ],
+  [
+   "admin/admin",
+   235
+  ],
+  [
+   "root/root",
+   123
+  ],
+  [
+   "root/hi3518",
+   113
+  ],
+  [
+   "root/Zte521",
+   80
+  ],
+  [
+   "root/2011vesta",
+   75
+  ],
+  [
+   "root/GM8182",
+   70
+  ],
+  [
+   "root/54321",
+   69
+  ],
+  [
+   "super/xJ4pCYeW",
+   69
+  ],
+  [
+   "888888/888888",
+   68
+  ],
+  [
+   "guest/123456",
+   64
+  ],
+  [
+   "super/PhrQjGzk",
+   64
+  ],
+  [
+   "rapport/r@p8p0r+",
+   62
+  ]
+ ],
+ "totals": {
+  "distinct_c2_hosts": 5,
+  "distinct_credentials": 65,
+  "distinct_payload_urls": 8,
+  "events": 21,
+  "shared_c2_hosts": 0,
+  "sources": 2
+ },
+ "window": {
+  "days": 1,
+  "first_day": "2026-12-07",
+  "last_day": "2026-12-07",
+  "week": "2026-W50"
+ }
+}
