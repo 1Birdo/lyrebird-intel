@@ -37,8 +37,8 @@
   "connected": 620,
   "delivered_sample": 28,
   "fetched_payload": 74,
-  "ran_commands": 266,
-  "returned": 416,
+  "ran_commands": 268,
+  "returned": 417,
   "tried_creds": 207
  },
  "samples": [
@@ -69,7 +69,7 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   66
+   65
   ],
   [
    "GPON/ONT fibre terminal",
@@ -77,7 +77,7 @@
   ],
   [
    "ZTE CPE",
-   50
+   49
   ],
   [
    "Huawei HG gateway",
@@ -92,12 +92,12 @@
    24
   ],
   [
-   "ISP-branded DSL gateway",
+   "firmware backdoor account",
    23
   ],
   [
-   "firmware backdoor account",
-   22
+   "ISP-branded DSL gateway",
+   21
   ],
   [
    "embedded web server (boa/goform)",
@@ -233,15 +233,15 @@
   ],
   [
    "guest/123456",
-   28730
+   29226
   ],
   [
    "super/sp-admin",
-   23518
+   23521
   ],
   [
    "CUAdmin/CUAdmin",
-   19397
+   19402
   ],
   [
    "nmgcuadmin/nmgcuadmin",
@@ -249,23 +249,23 @@
   ],
   [
    "root/root",
-   15473
+   15908
   ],
   [
    "admin/admin",
-   15181
+   15244
   ],
   [
    "support/support",
-   12101
+   12115
   ],
   [
    "support/support123",
-   11531
+   11733
   ],
   [
    "root/Zte521",
-   11218
+   11244
   ],
   [
    "gdcuadmin/gdcuadmin",
@@ -273,7 +273,7 @@
   ],
   [
    "root/xmhdipc",
-   9575
+   9572
   ],
   [
    "administrator/",
@@ -281,27 +281,27 @@
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   7854
+   7856
   ],
   [
    "0/0",
-   7106
+   7147
   ],
   [
    "ftp/ftp",
-   6138
+   6119
   ],
   [
    "root/xc3511",
-   5256
+   5259
   ],
   [
    "admin/88888888",
-   5106
+   5082
   ],
   [
    "e8telnet/e8telnet",
-   3939
+   3935
   ],
   [
    "root/2010vesta",
@@ -309,28 +309,28 @@
   ],
   [
    "admin/1234567890",
-   3599
+   3598
   ],
   [
    "admin/1234",
-   2972
+   2978
   ],
   [
    "default/default",
-   2737
+   2736
   ],
   [
    "root/Pon521",
-   2497
+   2494
   ],
   [
    "admin/1111111",
-   2474
+   2468
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 204,
-  "distinct_credentials": 1036,
+  "distinct_credentials": 1029,
   "distinct_payload_urls": 287,
   "events": 2034808,
   "new_sources": 620,

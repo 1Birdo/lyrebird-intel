@@ -73,8 +73,8 @@
   "connected": 3409,
   "delivered_sample": 127,
   "fetched_payload": 161,
-  "ran_commands": 1477,
-  "returned": 1995,
+  "ran_commands": 1479,
+  "returned": 1998,
   "tried_creds": 705
  },
  "samples": [
@@ -161,7 +161,7 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   145
+   144
   ],
   [
    "GPON/ONT fibre terminal",
@@ -169,15 +169,15 @@
   ],
   [
    "ZTE CPE",
-   103
+   101
   ],
   [
    "Huawei HG gateway",
-   84
+   85
   ],
   [
    "DrayTek router",
-   74
+   75
   ],
   [
    "ISP-branded DSL gateway",
@@ -185,7 +185,7 @@
   ],
   [
    "IoT OEM default account",
-   42
+   41
   ],
   [
    "firmware backdoor account",
@@ -341,39 +341,39 @@
   ],
   [
    "root/Zte521",
-   36190
+   36209
   ],
   [
    "root/",
-   30185
+   30193
+  ],
+  [
+   "guest/123456",
+   29564
   ],
   [
    "root/7ujMko0admin",
    29079
   ],
   [
-   "guest/123456",
-   29065
-  ],
-  [
    "root/root",
-   27362
+   27908
   ],
   [
    "super/sp-admin",
-   23745
+   23746
   ],
   [
    "CUAdmin/CUAdmin",
-   19914
+   19921
   ],
   [
    "admin/admin",
-   19724
+   19815
   ],
   [
    "supervisor/supervisor",
-   17258
+   17254
   ],
   [
    "nmgcuadmin/nmgcuadmin",
@@ -381,43 +381,43 @@
   ],
   [
    "administrator/administrator",
-   15470
+   15469
   ],
   [
    "admin/ho4uku6at",
-   15335
+   15349
   ],
   [
    "support/support123",
-   14226
+   14427
   ],
   [
    "root/xmhdipc",
-   13828
+   13829
   ],
   [
    "root/vizxv",
-   12095
+   12096
   ],
   [
    "root/xc3511",
-   11078
+   11065
   ],
   [
    "support/support",
-   9849
+   9918
   ],
   [
    "cuadmin/cu@Hnunicom",
-   9779
+   9768
   ],
   [
    "gdcuadmin/gdcuadmin",
-   8982
+   8983
   ],
   [
    "root/vertex25ektks123",
-   8770
+   8777
   ],
   [
    "admin/vnpt",
@@ -425,16 +425,16 @@
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   7936
+   7938
   ],
   [
    "0/0",
-   7545
+   7586
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 324,
-  "distinct_credentials": 2386,
+  "distinct_credentials": 2381,
   "distinct_payload_urls": 494,
   "events": 7731890,
   "new_sources": 3195,
