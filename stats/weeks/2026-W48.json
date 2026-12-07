@@ -73,8 +73,8 @@
   "connected": 3409,
   "delivered_sample": 123,
   "fetched_payload": 161,
-  "ran_commands": 1474,
-  "returned": 1978,
+  "ran_commands": 1475,
+  "returned": 1984,
   "tried_creds": 701
  },
  "samples": [
@@ -117,6 +117,7 @@
   "7c61c47658a1b09e4551718686997cae53a930013d27e6d73aa6270000f7354c",
   "7c7579c2d47ee5e7f35e7cf61f11b8eadd35b045b72bec3a49b23bb211852581",
   "8cb3e7ca7d29207906f3868ad099a1a2d74b67be4072e666d1e566cb126f92cf",
+  "914b5ecc95f0914b7c44b18114ede2c6f08365ec37b854788ca4e421a982cdaa",
   "949acf01d8c2cc136a8bf153bfadf7d1a333a6865c73079337d5b05c85e7b909",
   "978940f89ce896eee3374b52356d1f87fe73f455ec5e582076e366f8cb6dabe7",
   "a35537bef41bad64d8925cbfcb79b8e5421c8f6d4b231d5c820ced5155eee424",
@@ -166,31 +167,31 @@
   ],
   [
    "ZTE CPE",
-   103
+   102
   ],
   [
    "Huawei HG gateway",
-   81
+   80
   ],
   [
    "DrayTek router",
-   75
+   76
   ],
   [
    "ISP-branded DSL gateway",
-   65
+   64
   ],
   [
    "IoT OEM default account",
-   41
+   40
   ],
   [
    "firmware backdoor account",
-   41
+   40
   ],
   [
    "SMC Networks CPE",
-   19
+   17
   ],
   [
    "WordPress",
@@ -338,11 +339,11 @@
   ],
   [
    "root/Zte521",
-   33580
+   33677
   ],
   [
    "root/",
-   29965
+   29972
   ],
   [
    "root/7ujMko0admin",
@@ -350,89 +351,89 @@
   ],
   [
    "root/root",
-   25430
+   25572
   ],
   [
    "super/sp-admin",
-   23201
+   23214
   ],
   [
    "guest/123456",
-   18220
+   18221
   ],
   [
    "supervisor/supervisor",
-   17233
+   17237
   ],
   [
    "admin/admin",
-   16947
+   17038
   ],
   [
    "nmgcuadmin/nmgcuadmin",
-   16248
+   16259
   ],
   [
    "administrator/administrator",
-   15390
+   15394
   ],
   [
    "admin/ho4uku6at",
-   15325
+   15326
   ],
   [
    "root/xmhdipc",
-   13632
+   13639
   ],
   [
    "root/vizxv",
-   12016
+   12028
   ],
   [
    "support/support123",
-   11507
+   11512
   ],
   [
    "cuadmin/cu@Hnunicom",
-   9771
+   9762
   ],
   [
    "root/xc3511",
-   9497
+   9517
   ],
   [
    "gdcuadmin/gdcuadmin",
-   8721
+   8722
   ],
   [
    "admin/vnpt",
-   8627
+   8617
   ],
   [
    "root/vertex25ektks123",
-   8390
+   8395
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   7757
+   7758
   ],
   [
    "0/0",
-   7617
+   7667
   ],
   [
    "ftp/ftp",
-   6727
+   6704
   ],
   [
    "admin/88888888",
-   6139
+   6146
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 300,
-  "distinct_credentials": 2356,
-  "distinct_payload_urls": 451,
+  "distinct_c2_hosts": 302,
+  "distinct_credentials": 2357,
+  "distinct_payload_urls": 453,
   "events": 7731890,
   "new_sources": 3409,
   "shared_c2_hosts": 109,

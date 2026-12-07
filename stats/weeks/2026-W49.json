@@ -66,7 +66,7 @@
   "delivered_sample": 126,
   "fetched_payload": 202,
   "ran_commands": 1367,
-  "returned": 1935,
+  "returned": 1941,
   "tried_creds": 800
  },
  "samples": [
@@ -111,6 +111,7 @@
   "8682fe7c27c9286d106efe8625fb0bccbc99fc146536e40a44c18868accf9a7f",
   "8950f02d238f02144d8691509eefe140b88a35d6eb0948f82579ab52dc26ffe9",
   "8cb3e7ca7d29207906f3868ad099a1a2d74b67be4072e666d1e566cb126f92cf",
+  "914b5ecc95f0914b7c44b18114ede2c6f08365ec37b854788ca4e421a982cdaa",
   "9280c8611257e73f6f18a71c29c591c5bdbfbf450a4cb6756d405c3eea8095ac",
   "949acf01d8c2cc136a8bf153bfadf7d1a333a6865c73079337d5b05c85e7b909",
   "97964b43c8d05f78caf59012f9abdda0d7d7ec7deba7132822750e8c8f9daf82",
@@ -167,7 +168,7 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   147
+   148
   ],
   [
    "ZTE CPE",
@@ -175,27 +176,27 @@
   ],
   [
    "DrayTek router",
-   83
+   84
   ],
   [
    "Huawei HG gateway",
-   83
+   82
   ],
   [
    "ISP-branded DSL gateway",
-   61
+   60
   ],
   [
    "firmware backdoor account",
-   55
+   54
   ],
   [
    "IoT OEM default account",
-   50
+   49
   ],
   [
    "SMC Networks CPE",
-   22
+   23
   ],
   [
    "WordPress",
@@ -335,91 +336,91 @@
   ],
   [
    "666666/666666",
-   56008
+   56054
   ],
   [
    "root/7ujMko0admin",
-   47872
+   47889
   ],
   [
    "root/",
-   31859
+   31889
   ],
   [
    "super/PhrQjGzk",
-   26831
+   26826
   ],
   [
    "super/sp-admin",
-   23610
+   23702
   ],
   [
    "guest/123456",
-   22351
+   22987
   ],
   [
    "root/root",
-   21513
+   21679
   ],
   [
    "root/Zte521",
-   18930
+   19267
   ],
   [
    "admin/admin",
-   18401
+   18539
   ],
   [
    "supervisor/supervisor",
-   17694
+   17725
   ],
   [
    "admin/ho4uku6at",
-   17058
+   17061
   ],
   [
    "tech/tech",
-   16703
+   16696
   ],
   [
    "root/vizxv",
-   14912
+   14948
   ],
   [
    "admin/gw1admin",
-   14636
+   14742
   ],
   [
    "draytek/1234",
-   13628
+   13632
   ],
   [
    "support/support123",
-   11343
+   11357
   ],
   [
    "root/xc3511",
-   11183
+   11292
   ],
   [
    "root/xmhdipc",
-   10857
+   10912
   ],
   [
    "root/1111",
-   10674
+   10696
   ],
   [
    "cuadmin/cu@Hnunicom",
-   9966
+   9962
   ],
   [
    "root/20080826",
-   8821
+   8825
   ],
   [
    "ftp/ftp",
-   8469
+   8567
   ],
   [
    "cunmgadmin/cunmgadmin",
@@ -427,13 +428,13 @@
   ],
   [
    "0/0",
-   7618
+   7668
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 317,
-  "distinct_credentials": 2221,
-  "distinct_payload_urls": 463,
+  "distinct_c2_hosts": 320,
+  "distinct_credentials": 2212,
+  "distinct_payload_urls": 466,
   "events": 10013492,
   "new_sources": 2686,
   "shared_c2_hosts": 114,
