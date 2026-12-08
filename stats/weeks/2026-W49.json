@@ -65,8 +65,8 @@
   "connected": 3252,
   "delivered_sample": 129,
   "fetched_payload": 202,
-  "ran_commands": 1368,
-  "returned": 1929,
+  "ran_commands": 1369,
+  "returned": 1934,
   "tried_creds": 803
  },
  "samples": [
@@ -162,15 +162,15 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   152
+   151
   ],
   [
    "GPON/ONT fibre terminal",
-   150
+   149
   ],
   [
    "ZTE CPE",
-   106
+   107
   ],
   [
    "DrayTek router",
@@ -194,7 +194,7 @@
   ],
   [
    "SMC Networks CPE",
-   23
+   22
   ],
   [
    "WordPress",
@@ -334,75 +334,75 @@
   ],
   [
    "666666/666666",
-   56068
+   56083
   ],
   [
    "root/7ujMko0admin",
-   48137
+   48311
   ],
   [
    "root/",
-   32061
+   32195
   ],
   [
    "super/PhrQjGzk",
-   26852
+   26910
   ],
   [
    "root/root",
-   20900
+   21054
   ],
   [
    "guest/123456",
-   20786
+   20789
   ],
   [
    "root/Zte521",
-   19654
+   19750
   ],
   [
    "admin/admin",
-   18697
+   19070
   ],
   [
    "supervisor/supervisor",
-   17879
+   17941
   ],
   [
    "admin/ho4uku6at",
-   17174
+   17203
   ],
   [
    "tech/tech",
-   16741
+   16754
   ],
   [
    "admin/gw1admin",
-   14985
+   14984
   ],
   [
    "root/vizxv",
-   14951
+   14947
   ],
   [
    "draytek/1234",
-   13628
+   13629
   ],
   [
    "root/xc3511",
-   11551
+   11634
   ],
   [
    "root/xmhdipc",
-   10875
+   10886
   ],
   [
    "root/1111",
-   10751
+   10762
   ],
   [
    "support/support123",
-   10036
+   10166
   ],
   [
    "cuadmin/cu@Hnunicom",
@@ -410,7 +410,7 @@
   ],
   [
    "root/20080826",
-   8866
+   8878
   ],
   [
    "ftp/ftp",
@@ -418,24 +418,24 @@
   ],
   [
    "cunmgadmin/cunmgadmin",
-   8420
+   8444
   ],
   [
    "0/0",
-   7892
+   7954
   ],
   [
    "admin/12345678",
-   7524
+   7525
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 328,
-  "distinct_credentials": 2220,
-  "distinct_payload_urls": 481,
+  "distinct_c2_hosts": 330,
+  "distinct_credentials": 2244,
+  "distinct_payload_urls": 483,
   "events": 10013492,
   "new_sources": 2739,
-  "shared_c2_hosts": 111,
+  "shared_c2_hosts": 112,
   "sources": 3252
  },
  "window": {
