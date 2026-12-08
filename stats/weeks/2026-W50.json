@@ -2,11 +2,11 @@
  "cves": [
   {
    "cve": "CVE-2017-0144",
-   "sources": 46
+   "sources": 61
   },
   {
    "cve": "CVE-2016-6277",
-   "sources": 1
+   "sources": 2
   },
   {
    "cve": "CVE-2018-10561",
@@ -22,12 +22,12 @@
   }
  ],
  "funnel": {
-  "connected": 444,
-  "delivered_sample": 18,
-  "fetched_payload": 50,
-  "ran_commands": 194,
-  "returned": 292,
-  "tried_creds": 135
+  "connected": 545,
+  "delivered_sample": 21,
+  "fetched_payload": 54,
+  "ran_commands": 243,
+  "returned": 359,
+  "tried_creds": 159
  },
  "samples": [
   "44ea69f92c6cfd540aae61378d5214929075c171bc7915c81dccd3fd1b8b18cf",
@@ -51,43 +51,47 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   48
+   51
   ],
   [
    "GPON/ONT fibre terminal",
-   42
+   47
   ],
   [
    "ZTE CPE",
-   32
-  ],
-  [
-   "Huawei HG gateway",
-   28
+   36
   ],
   [
    "DrayTek router",
+   28
+  ],
+  [
+   "Huawei HG gateway",
    27
   ],
   [
+   "IoT OEM default account",
+   21
+  ],
+  [
    "ISP-branded DSL gateway",
-   19
+   20
   ],
   [
    "firmware backdoor account",
-   18
-  ],
-  [
-   "IoT OEM default account",
-   16
+   20
   ],
   [
    "SMC Networks CPE",
-   5
+   4
   ],
   [
    "WordPress",
    3
+  ],
+  [
+   "consumer router admin",
+   2
   ],
   [
    "Apache Tomcat / Struts",
@@ -95,10 +99,6 @@
   ],
   [
    "Java middleware",
-   1
-  ],
-  [
-   "consumer router admin",
    1
   ]
  ],
@@ -129,6 +129,10 @@
   ],
   [
    "102.53.46.234",
+   2
+  ],
+  [
+   "112.246.112.100",
    2
   ],
   [
@@ -188,46 +192,42 @@
    2
   ],
   [
+   "42.227.110.163",
+   2
+  ],
+  [
    "65.31.97.25",
    2
   ],
   [
    "78.25.143.77",
    2
-  ],
-  [
-   "100.10.4.107",
-   1
-  ],
-  [
-   "100.10.4.58",
-   1
   ]
  ],
  "top_credentials": [
   [
    "root/7ujMko0admin",
-   22961
+   22963
   ],
   [
    "guest/123456",
-   22599
+   22937
   ],
   [
    "root/root",
-   18534
+   18679
   ],
   [
    "admin/gw1admin",
-   12951
+   13114
   ],
   [
    "root/Zte521",
-   12660
+   13018
   ],
   [
    "root/password",
-   9884
+   10766
   ],
   [
    "administrator/",
@@ -235,71 +235,71 @@
   ],
   [
    "support/support123",
-   8888
+   8899
   ],
   [
    "admin/admin",
-   8328
+   8477
   ],
   [
    "0/0",
-   7707
+   7765
   ],
   [
    "root/system",
-   4570
+   4605
   ],
   [
    "ubnt/ubnt",
-   4464
+   4501
   ],
   [
    "cht/chtsgpon",
-   3838
-  ],
-  [
-   "666666/666666",
-   3641
-  ],
-  [
-   "support/support",
-   3466
-  ],
-  [
-   "root/1111",
-   3334
+   3897
   ],
   [
    "root/hi3518",
-   3236
+   3720
+  ],
+  [
+   "666666/666666",
+   3698
+  ],
+  [
+   "support/support",
+   3556
+  ],
+  [
+   "root/1111",
+   3315
   ],
   [
    "root/admin",
-   3030
-  ],
-  [
-   "8ehomeasb/8ehomeasb",
-   2812
-  ],
-  [
-   "support/1234",
-   2648
+   3129
   ],
   [
    "root/dreambox",
-   2566
+   3023
   ],
   [
-   "admin/123456789",
-   2289
+   "8ehomeasb/8ehomeasb",
+   3008
+  ],
+  [
+   "support/1234",
+   2684
   ],
   [
    "Administrator/admin",
-   2277
+   2350
+  ],
+  [
+   "admin/123456789",
+   2349
   ],
   [
    "root/",
-   2232
+   2263
   ],
   [
    "ftp_test/ftp_test",
@@ -307,18 +307,18 @@
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 158,
-  "distinct_credentials": 831,
-  "distinct_payload_urls": 215,
-  "events": 589829,
-  "new_sources": 270,
-  "shared_c2_hosts": 23,
-  "sources": 444
+  "distinct_c2_hosts": 162,
+  "distinct_credentials": 948,
+  "distinct_payload_urls": 220,
+  "events": 729961,
+  "new_sources": 341,
+  "shared_c2_hosts": 26,
+  "sources": 545
  },
  "window": {
-  "days": 1,
+  "days": 2,
   "first_day": "2026-12-07",
-  "last_day": "2026-12-07",
+  "last_day": "2026-12-08",
   "week": "2026-W50"
  }
 }
