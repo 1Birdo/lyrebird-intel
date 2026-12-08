@@ -66,7 +66,7 @@
   "delivered_sample": 128,
   "fetched_payload": 202,
   "ran_commands": 1367,
-  "returned": 1944,
+  "returned": 1947,
   "tried_creds": 800
  },
  "samples": [
@@ -164,15 +164,15 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   152
+   151
   ],
   [
    "GPON/ONT fibre terminal",
-   149
+   150
   ],
   [
    "ZTE CPE",
-   106
+   107
   ],
   [
    "DrayTek router",
@@ -180,23 +180,23 @@
   ],
   [
    "Huawei HG gateway",
-   83
+   81
   ],
   [
    "ISP-branded DSL gateway",
-   62
+   61
   ],
   [
    "firmware backdoor account",
-   52
+   51
   ],
   [
    "IoT OEM default account",
-   49
+   50
   ],
   [
    "SMC Networks CPE",
-   23
+   21
   ],
   [
    "WordPress",
@@ -285,6 +285,10 @@
    6
   ],
   [
+   "109.236.46.199",
+   6
+  ],
+  [
    "112.250.137.138",
    6
   ],
@@ -323,10 +327,6 @@
   [
    "222.142.162.43",
    6
-  ],
-  [
-   "42.180.10.10",
-   6
   ]
  ],
  "top_credentials": [
@@ -336,91 +336,91 @@
   ],
   [
    "666666/666666",
-   56109
+   56148
   ],
   [
    "root/7ujMko0admin",
-   47909
+   47906
   ],
   [
    "root/",
-   31913
+   31930
   ],
   [
    "super/PhrQjGzk",
    26819
   ],
   [
-   "super/sp-admin",
-   23778
+   "guest/123456",
+   23907
   ],
   [
-   "guest/123456",
-   23540
+   "super/sp-admin",
+   23842
   ],
   [
    "root/root",
-   21824
+   21960
   ],
   [
    "root/Zte521",
-   19610
+   19780
   ],
   [
    "admin/admin",
-   18702
+   18867
   ],
   [
    "supervisor/supervisor",
-   17752
+   17779
   ],
   [
    "admin/ho4uku6at",
-   17071
+   17074
   ],
   [
    "tech/tech",
-   16704
-  ],
-  [
-   "root/vizxv",
-   14947
+   16710
   ],
   [
    "admin/gw1admin",
-   14830
+   14990
+  ],
+  [
+   "root/vizxv",
+   14964
   ],
   [
    "draytek/1234",
-   13635
+   13638
   ],
   [
    "root/xc3511",
-   11389
+   11446
   ],
   [
    "support/support123",
-   11366
+   11371
   ],
   [
    "root/xmhdipc",
-   10954
+   10990
   ],
   [
    "root/1111",
-   10733
+   10714
   ],
   [
    "cuadmin/cu@Hnunicom",
-   9974
+   9975
   ],
   [
    "root/20080826",
-   8833
+   8848
   ],
   [
    "ftp/ftp",
-   8622
+   8678
   ],
   [
    "cunmgadmin/cunmgadmin",
@@ -428,13 +428,13 @@
   ],
   [
    "0/0",
-   7708
+   7766
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 324,
-  "distinct_credentials": 2217,
-  "distinct_payload_urls": 472,
+  "distinct_credentials": 2236,
+  "distinct_payload_urls": 473,
   "events": 10013492,
   "new_sources": 2686,
   "shared_c2_hosts": 115,
