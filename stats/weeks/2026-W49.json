@@ -63,11 +63,11 @@
  ],
  "funnel": {
   "connected": 3252,
-  "delivered_sample": 128,
+  "delivered_sample": 129,
   "fetched_payload": 202,
-  "ran_commands": 1366,
-  "returned": 1925,
-  "tried_creds": 801
+  "ran_commands": 1368,
+  "returned": 1929,
+  "tried_creds": 803
  },
  "samples": [
   "02d41e4e662507bc5e9e5490c7e80c9b860d9a75723489944556d6a0e486c854",
@@ -162,11 +162,11 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   151
+   152
   ],
   [
    "GPON/ONT fibre terminal",
-   151
+   150
   ],
   [
    "ZTE CPE",
@@ -178,19 +178,19 @@
   ],
   [
    "Huawei HG gateway",
-   80
+   81
   ],
   [
    "ISP-branded DSL gateway",
-   60
-  ],
-  [
-   "firmware backdoor account",
-   53
+   57
   ],
   [
    "IoT OEM default account",
-   50
+   52
+  ],
+  [
+   "firmware backdoor account",
+   52
   ],
   [
    "SMC Networks CPE",
@@ -334,47 +334,47 @@
   ],
   [
    "666666/666666",
-   56157
+   56068
   ],
   [
    "root/7ujMko0admin",
-   48011
+   48137
   ],
   [
    "root/",
-   31948
+   32061
   ],
   [
    "super/PhrQjGzk",
-   26818
+   26852
   ],
   [
    "root/root",
-   20668
+   20900
   ],
   [
    "guest/123456",
-   20615
+   20786
   ],
   [
    "root/Zte521",
-   19611
+   19654
   ],
   [
    "admin/admin",
-   18308
+   18697
   ],
   [
    "supervisor/supervisor",
-   17831
+   17879
   ],
   [
    "admin/ho4uku6at",
-   17147
+   17174
   ],
   [
    "tech/tech",
-   16728
+   16741
   ],
   [
    "admin/gw1admin",
@@ -382,60 +382,60 @@
   ],
   [
    "root/vizxv",
-   14945
+   14951
   ],
   [
    "draytek/1234",
-   13627
+   13628
   ],
   [
    "root/xc3511",
-   11459
+   11551
   ],
   [
    "root/xmhdipc",
-   10868
+   10875
   ],
   [
    "root/1111",
-   10719
+   10751
+  ],
+  [
+   "support/support123",
+   10036
   ],
   [
    "cuadmin/cu@Hnunicom",
    9900
   ],
   [
-   "support/support123",
-   9886
-  ],
-  [
    "root/20080826",
-   8865
+   8866
   ],
   [
    "ftp/ftp",
-   8671
+   8673
   ],
   [
    "cunmgadmin/cunmgadmin",
-   8321
+   8420
   ],
   [
    "0/0",
-   7830
+   7892
   ],
   [
    "admin/12345678",
-   7520
+   7524
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 327,
-  "distinct_credentials": 2213,
-  "distinct_payload_urls": 477,
+  "distinct_c2_hosts": 328,
+  "distinct_credentials": 2220,
+  "distinct_payload_urls": 481,
   "events": 10013492,
   "new_sources": 2739,
-  "shared_c2_hosts": 110,
+  "shared_c2_hosts": 111,
   "sources": 3252
  },
  "window": {

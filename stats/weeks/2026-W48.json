@@ -67,11 +67,11 @@
  ],
  "funnel": {
   "connected": 2936,
-  "delivered_sample": 104,
+  "delivered_sample": 105,
   "fetched_payload": 142,
-  "ran_commands": 1279,
-  "returned": 1715,
-  "tried_creds": 602
+  "ran_commands": 1281,
+  "returned": 1720,
+  "tried_creds": 603
  },
  "samples": [
   "047a8afc6f0bd6d81fa0c1c86076b0c3d68c35371e38d2eec8d5dde3dc7f6f24",
@@ -119,6 +119,7 @@
   "a9fac398a8bc220f1ae88cbf80c130cbb279e51ee9378b7c5326dcc7008b5f5a",
   "ab7f307cd22f11f24c64be2231c443a81d03ff060b244790ed43912430bf5b8d",
   "ac0c286763ddb8b78d6f96a3facd4937250d5bac16ed1519acb48a24a6a7a8a8",
+  "acef207ff542b11ad60042237c6fb7f8185f494f8183e34956b538c1b170c2a4",
   "b3eab572c3cf2117f570b9a8883807e90b3cac54561b7130939be3228f580534",
   "bbfd459976e29b179e11f6698a082410b1bc74e4d188f841c9e767cab4680f5a",
   "bc23ee7926d48e32b366c2168a339c7748fc893db2fd355c93afa6fce12d4e32",
@@ -167,19 +168,19 @@
   ],
   [
    "DrayTek router",
-   63
+   62
   ],
   [
    "ISP-branded DSL gateway",
-   52
+   54
   ],
   [
    "firmware backdoor account",
-   35
+   37
   ],
   [
    "IoT OEM default account",
-   31
+   32
   ],
   [
    "SMC Networks CPE",
@@ -327,19 +328,19 @@
   ],
   [
    "root/",
-   29616
+   29631
   ],
   [
    "root/Zte521",
-   29214
+   29238
   ],
   [
    "root/7ujMko0admin",
-   28899
+   28886
   ],
   [
    "root/root",
-   24172
+   24284
   ],
   [
    "localadmin/localadmin",
@@ -347,11 +348,11 @@
   ],
   [
    "supervisor/supervisor",
-   17223
+   17230
   ],
   [
    "admin/admin",
-   15415
+   15487
   ],
   [
    "administrator/administrator",
@@ -359,31 +360,31 @@
   ],
   [
    "admin/ho4uku6at",
-   15269
+   15268
   ],
   [
    "guest/123456",
-   14812
+   14984
   ],
   [
    "root/xmhdipc",
-   13239
+   13231
   ],
   [
    "root/vizxv",
-   11981
+   11985
   ],
   [
    "support/support123",
-   9886
+   9940
   ],
   [
    "cuadmin/cu@Hnunicom",
-   9745
+   9741
   ],
   [
    "admin/vnpt",
-   8589
+   8590
   ],
   [
    "gdcuadmin/gdcuadmin",
@@ -391,31 +392,31 @@
   ],
   [
    "root/xc3511",
-   8243
+   8249
   ],
   [
    "0/0",
-   7829
+   7891
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   7537
+   7545
   ],
   [
    "nmgcuadmin/nmgcuadmin",
-   6925
+   6923
   ],
   [
    "ftp/ftp",
-   6669
+   6671
   ],
   [
    "root/vertex25ektks123",
-   6570
+   6567
   ],
   [
    "admin/88888888",
-   6007
+   6023
   ],
   [
    "root/password",
@@ -424,7 +425,7 @@
  ],
  "totals": {
   "distinct_c2_hosts": 282,
-  "distinct_credentials": 1850,
+  "distinct_credentials": 1847,
   "distinct_payload_urls": 420,
   "events": 6010322,
   "new_sources": 2936,
