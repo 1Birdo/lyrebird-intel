@@ -69,7 +69,7 @@
   "connected": 2936,
   "delivered_sample": 105,
   "fetched_payload": 142,
-  "ran_commands": 1283,
+  "ran_commands": 1284,
   "returned": 1723,
   "tried_creds": 603
  },
@@ -168,19 +168,19 @@
   ],
   [
    "DrayTek router",
-   61
+   63
   ],
   [
    "ISP-branded DSL gateway",
-   52
+   53
   ],
   [
    "firmware backdoor account",
-   37
+   35
   ],
   [
    "IoT OEM default account",
-   34
+   32
   ],
   [
    "SMC Networks CPE",
@@ -328,19 +328,19 @@
   ],
   [
    "root/",
-   29654
+   29684
   ],
   [
    "root/Zte521",
-   29299
+   29337
   ],
   [
    "root/7ujMko0admin",
-   28910
+   28888
   ],
   [
    "root/root",
-   24314
+   24621
   ],
   [
    "localadmin/localadmin",
@@ -348,11 +348,15 @@
   ],
   [
    "supervisor/supervisor",
-   17225
+   17266
   ],
   [
    "admin/admin",
-   15565
+   17026
+  ],
+  [
+   "guest/123456",
+   15424
   ],
   [
    "administrator/administrator",
@@ -360,73 +364,69 @@
   ],
   [
    "admin/ho4uku6at",
-   15265
-  ],
-  [
-   "guest/123456",
-   14985
-  ],
-  [
-   "root/xmhdipc",
-   13249
-  ],
-  [
-   "root/vizxv",
-   11977
-  ],
-  [
-   "support/support123",
-   9938
-  ],
-  [
-   "cuadmin/cu@Hnunicom",
-   9741
-  ],
-  [
-   "admin/vnpt",
-   8589
-  ],
-  [
-   "gdcuadmin/gdcuadmin",
-   8385
-  ],
-  [
-   "root/xc3511",
-   8255
-  ],
-  [
-   "0/0",
-   7953
-  ],
-  [
-   "CMCCAdmin/CMCCAdmin",
-   7558
-  ],
-  [
-   "nmgcuadmin/nmgcuadmin",
-   6917
-  ],
-  [
-   "ftp/ftp",
-   6662
-  ],
-  [
-   "root/vertex25ektks123",
-   6573
+   15266
   ],
   [
    "admin/smcadmin",
-   6318
+   14078
+  ],
+  [
+   "root/xmhdipc",
+   13253
+  ],
+  [
+   "root/vizxv",
+   11981
+  ],
+  [
+   "support/support123",
+   10094
+  ],
+  [
+   "cuadmin/cu@Hnunicom",
+   9745
+  ],
+  [
+   "admin/vnpt",
+   8590
+  ],
+  [
+   "gdcuadmin/gdcuadmin",
+   8386
+  ],
+  [
+   "root/xc3511",
+   8267
+  ],
+  [
+   "0/0",
+   8016
+  ],
+  [
+   "CMCCAdmin/CMCCAdmin",
+   7594
+  ],
+  [
+   "nmgcuadmin/nmgcuadmin",
+   6913
+  ],
+  [
+   "ftp/ftp",
+   6672
+  ],
+  [
+   "root/vertex25ektks123",
+   6578
   ],
   [
    "admin/88888888",
-   6041
+   6046
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 283,
-  "distinct_credentials": 1871,
-  "distinct_payload_urls": 421,
+  "distinct_c2_hosts": 285,
+  "distinct_credentials": 1852,
+  "distinct_payload_urls": 424,
   "events": 6010322,
   "new_sources": 2936,
   "shared_c2_hosts": 99,
