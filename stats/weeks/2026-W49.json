@@ -65,8 +65,8 @@
   "connected": 3252,
   "delivered_sample": 128,
   "fetched_payload": 202,
-  "ran_commands": 1371,
-  "returned": 1930,
+  "ran_commands": 1373,
+  "returned": 1932,
   "tried_creds": 807
  },
  "samples": [
@@ -112,6 +112,7 @@
   "914b5ecc95f0914b7c44b18114ede2c6f08365ec37b854788ca4e421a982cdaa",
   "9280c8611257e73f6f18a71c29c591c5bdbfbf450a4cb6756d405c3eea8095ac",
   "97964b43c8d05f78caf59012f9abdda0d7d7ec7deba7132822750e8c8f9daf82",
+  "981c28fcd7d23759770eb64c177d48ee5dc43967478a998402f338138bb5e60c",
   "a25299a753b164d0b62c446d132a157fb0d9f7d361e64c3fb391f928ae6a8404",
   "a491bde0b5aff9ae04e18eee968bca3aa21fba1a438d1b1635f27d33f7340b6d",
   "a9fac398a8bc220f1ae88cbf80c130cbb279e51ee9378b7c5326dcc7008b5f5a",
@@ -132,6 +133,7 @@
   "cd6350f58a9e8f244ee54dfb59778b07e46d715390ceaf3402131807238f89b0",
   "d387146bac7bcca9977312abce54df734ef4b54f8f089884665fae402ea921ee",
   "d3f9166d5d512b047eb66b2e8d2483284c75747d3c86d2cd12c63f8b3d865ae7",
+  "d44a31fd775f06f1de1fdb3e384df4e31cc3d69ccf45134411d428b5c1cb48e7",
   "d4d7fbd24aeb0ca9217419f2160648b4e7229f5fa32a556e739e2051bafec1b2",
   "d515b78dcc76a0345a7d56b68e147baa62cd25c8a08413c3d3d9d9f33f643e25",
   "d9e25aa475f866684551bd0d041210551bd2927249b3bc58e2247e66cb7393c2",
@@ -160,11 +162,11 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   152
+   153
   ],
   [
    "GPON/ONT fibre terminal",
-   148
+   147
   ],
   [
    "ZTE CPE",
@@ -180,7 +182,7 @@
   ],
   [
    "ISP-branded DSL gateway",
-   56
+   57
   ],
   [
    "firmware backdoor account",
@@ -192,7 +194,7 @@
   ],
   [
    "SMC Networks CPE",
-   23
+   21
   ],
   [
    "WordPress",
@@ -332,71 +334,71 @@
   ],
   [
    "666666/666666",
-   56132
+   56155
   ],
   [
    "root/7ujMko0admin",
-   48522
+   48588
   ],
   [
    "root/",
-   32245
+   32285
   ],
   [
    "super/PhrQjGzk",
-   27029
+   27048
   ],
   [
    "root/root",
-   21960
+   22355
   ],
   [
    "guest/123456",
-   20057
+   20482
   ],
   [
    "root/Zte521",
-   19941
+   20119
   ],
   [
    "admin/admin",
-   19187
+   19262
   ],
   [
    "supervisor/supervisor",
-   18062
+   18092
   ],
   [
    "admin/ho4uku6at",
-   17214
+   17215
   ],
   [
    "tech/tech",
-   16909
+   16927
   ],
   [
    "root/vizxv",
-   15155
+   15173
   ],
   [
    "admin/gw1admin",
-   15010
+   15025
   ],
   [
    "draytek/1234",
-   13617
+   13623
   ],
   [
    "root/xc3511",
-   11767
+   11788
   ],
   [
    "root/1111",
-   10837
+   10839
   ],
   [
    "root/xmhdipc",
-   10129
+   10183
   ],
   [
    "cuadmin/cu@Hnunicom",
@@ -404,36 +406,36 @@
   ],
   [
    "support/support123",
-   9623
+   9747
   ],
   [
    "root/20080826",
-   8902
+   8909
   ],
   [
    "cunmgadmin/cunmgadmin",
-   8340
+   8332
   ],
   [
    "0/0",
-   8141
+   8205
   ],
   [
    "admin/12345678",
-   7530
+   7536
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   7413
+   7447
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 331,
-  "distinct_credentials": 2247,
-  "distinct_payload_urls": 484,
+  "distinct_c2_hosts": 335,
+  "distinct_credentials": 2245,
+  "distinct_payload_urls": 490,
   "events": 10013492,
   "new_sources": 2785,
-  "shared_c2_hosts": 110,
+  "shared_c2_hosts": 112,
   "sources": 3252
  },
  "window": {
