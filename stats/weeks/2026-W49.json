@@ -65,8 +65,8 @@
   "connected": 3252,
   "delivered_sample": 129,
   "fetched_payload": 202,
-  "ran_commands": 1369,
-  "returned": 1934,
+  "ran_commands": 1372,
+  "returned": 1936,
   "tried_creds": 803
  },
  "samples": [
@@ -166,7 +166,7 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   149
+   150
   ],
   [
    "ZTE CPE",
@@ -182,19 +182,19 @@
   ],
   [
    "ISP-branded DSL gateway",
-   57
-  ],
-  [
-   "IoT OEM default account",
-   52
+   56
   ],
   [
    "firmware backdoor account",
-   52
+   54
+  ],
+  [
+   "IoT OEM default account",
+   53
   ],
   [
    "SMC Networks CPE",
-   22
+   21
   ],
   [
    "WordPress",
@@ -245,6 +245,14 @@
   [
    "196.191.231.12",
    17
+  ],
+  [
+   "113.239.246.139",
+   8
+  ],
+  [
+   "123.129.135.252",
+   8
   ],
   [
    "123.4.198.159",
@@ -317,14 +325,6 @@
   [
    "221.15.91.182",
    6
-  ],
-  [
-   "42.180.10.10",
-   6
-  ],
-  [
-   "61.52.193.193",
-   6
   ]
  ],
  "top_credentials": [
@@ -334,75 +334,75 @@
   ],
   [
    "666666/666666",
-   56083
+   56071
   ],
   [
    "root/7ujMko0admin",
-   48311
+   48452
   ],
   [
    "root/",
-   32195
+   32300
   ],
   [
    "super/PhrQjGzk",
-   26910
+   26962
   ],
   [
    "root/root",
-   21054
+   22219
   ],
   [
    "guest/123456",
-   20789
+   21229
   ],
   [
    "root/Zte521",
-   19750
+   19819
   ],
   [
    "admin/admin",
-   19070
+   19467
   ],
   [
    "supervisor/supervisor",
-   17941
+   17998
   ],
   [
    "admin/ho4uku6at",
-   17203
+   17225
   ],
   [
    "tech/tech",
-   16754
+   16892
   ],
   [
    "admin/gw1admin",
-   14984
+   14990
   ],
   [
    "root/vizxv",
-   14947
+   14948
   ],
   [
    "draytek/1234",
-   13629
+   13644
   ],
   [
    "root/xc3511",
-   11634
+   11739
   ],
   [
    "root/xmhdipc",
-   10886
+   10892
   ],
   [
    "root/1111",
-   10762
+   10777
   ],
   [
    "support/support123",
-   10166
+   10393
   ],
   [
    "cuadmin/cu@Hnunicom",
@@ -410,32 +410,32 @@
   ],
   [
    "root/20080826",
-   8878
+   8888
   ],
   [
    "ftp/ftp",
-   8673
+   8674
   ],
   [
    "cunmgadmin/cunmgadmin",
-   8444
+   8338
   ],
   [
    "0/0",
-   7954
+   8017
   ],
   [
    "admin/12345678",
-   7525
+   7526
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 330,
-  "distinct_credentials": 2244,
-  "distinct_payload_urls": 483,
+  "distinct_c2_hosts": 335,
+  "distinct_credentials": 2237,
+  "distinct_payload_urls": 491,
   "events": 10013492,
   "new_sources": 2739,
-  "shared_c2_hosts": 112,
+  "shared_c2_hosts": 114,
   "sources": 3252
  },
  "window": {
