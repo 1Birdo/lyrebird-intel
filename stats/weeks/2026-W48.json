@@ -69,8 +69,8 @@
   "connected": 2536,
   "delivered_sample": 90,
   "fetched_payload": 128,
-  "ran_commands": 1128,
-  "returned": 1486,
+  "ran_commands": 1129,
+  "returned": 1487,
   "tried_creds": 561
  },
  "samples": [
@@ -322,27 +322,27 @@
   ],
   [
    "root/",
-   29204
+   29209
   ],
   [
    "root/7ujMko0admin",
-   28815
+   28821
   ],
   [
    "root/root",
-   24049
+   24404
   ],
   [
    "root/Zte521",
-   21688
+   21808
   ],
   [
    "supervisor/supervisor",
-   17238
+   17240
   ],
   [
    "admin/admin",
-   15365
+   15415
   ],
   [
    "administrator/administrator",
@@ -350,23 +350,23 @@
   ],
   [
    "admin/ho4uku6at",
-   15226
+   15229
   ],
   [
    "guest/123456",
-   14175
+   14597
   ],
   [
    "admin/smcadmin",
-   14081
+   14086
   ],
   [
    "root/xmhdipc",
-   12175
+   12176
   ],
   [
    "root/vizxv",
-   11944
+   11948
   ],
   [
    "localadmin/localadmin",
@@ -378,52 +378,52 @@
   ],
   [
    "support/support123",
-   9150
+   9271
   ],
   [
    "admin/vnpt",
-   8563
+   8569
   ],
   [
    "0/0",
-   8140
+   8204
   ],
   [
    "gdcuadmin/gdcuadmin",
-   8017
+   8018
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   7450
+   7448
   ],
   [
    "root/xc3511",
-   7250
+   7241
   ],
   [
    "admin/88888888",
-   5971
+   5986
   ],
   [
    "root/password",
-   4495
+   4496
   ],
   [
    "cht/chtsgpon",
-   4308
+   4352
   ],
   [
    "root/vertex25ektks123",
-   4069
+   4071
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 265,
-  "distinct_credentials": 1755,
-  "distinct_payload_urls": 393,
+  "distinct_c2_hosts": 269,
+  "distinct_credentials": 1767,
+  "distinct_payload_urls": 399,
   "events": 4827786,
   "new_sources": 2536,
-  "shared_c2_hosts": 90,
+  "shared_c2_hosts": 92,
   "sources": 2536
  },
  "window": {
