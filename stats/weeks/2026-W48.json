@@ -69,8 +69,8 @@
   "connected": 2536,
   "delivered_sample": 90,
   "fetched_payload": 128,
-  "ran_commands": 1129,
-  "returned": 1487,
+  "ran_commands": 1130,
+  "returned": 1490,
   "tried_creds": 561
  },
  "samples": [
@@ -146,19 +146,19 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   112
+   113
   ],
   [
    "GPON/ONT fibre terminal",
-   102
+   101
   ],
   [
    "ZTE CPE",
-   76
+   77
   ],
   [
    "DrayTek router",
-   57
+   56
   ],
   [
    "Huawei HG gateway",
@@ -166,19 +166,19 @@
   ],
   [
    "ISP-branded DSL gateway",
-   42
+   44
+  ],
+  [
+   "IoT OEM default account",
+   30
   ],
   [
    "firmware backdoor account",
    30
   ],
   [
-   "IoT OEM default account",
-   29
-  ],
-  [
    "SMC Networks CPE",
-   16
+   17
   ],
   [
    "WordPress",
@@ -322,95 +322,95 @@
   ],
   [
    "root/",
-   29209
+   29211
   ],
   [
    "root/7ujMko0admin",
-   28821
+   28818
   ],
   [
    "root/root",
-   24404
+   24789
   ],
   [
    "root/Zte521",
-   21808
+   21909
   ],
   [
    "supervisor/supervisor",
-   17240
+   17242
   ],
   [
    "admin/admin",
-   15415
+   15468
   ],
   [
    "administrator/administrator",
-   15334
+   15341
   ],
   [
    "admin/ho4uku6at",
-   15229
+   15236
   ],
   [
    "guest/123456",
-   14597
+   15034
   ],
   [
    "admin/smcadmin",
-   14086
+   14093
   ],
   [
    "root/xmhdipc",
-   12176
+   12179
   ],
   [
    "root/vizxv",
-   11948
+   11962
   ],
   [
    "localadmin/localadmin",
-   10185
+   10186
   ],
   [
    "cuadmin/cu@Hnunicom",
-   9733
+   9724
   ],
   [
    "support/support123",
-   9271
+   9401
   ],
   [
    "admin/vnpt",
-   8569
+   8559
   ],
   [
    "0/0",
-   8204
+   8266
   ],
   [
    "gdcuadmin/gdcuadmin",
-   8018
+   8016
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   7448
+   7450
   ],
   [
    "root/xc3511",
-   7241
+   7251
   ],
   [
    "admin/88888888",
-   5986
+   6002
   ],
   [
    "root/password",
-   4496
+   4497
   ],
   [
    "cht/chtsgpon",
-   4352
+   4397
   ],
   [
    "root/vertex25ektks123",
@@ -418,9 +418,9 @@
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 269,
-  "distinct_credentials": 1767,
-  "distinct_payload_urls": 399,
+  "distinct_c2_hosts": 270,
+  "distinct_credentials": 1785,
+  "distinct_payload_urls": 400,
   "events": 4827786,
   "new_sources": 2536,
   "shared_c2_hosts": 92,
