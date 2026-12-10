@@ -65,9 +65,9 @@
   "connected": 3252,
   "delivered_sample": 129,
   "fetched_payload": 202,
-  "ran_commands": 1368,
-  "returned": 1928,
-  "tried_creds": 805
+  "ran_commands": 1371,
+  "returned": 1932,
+  "tried_creds": 807
  },
  "samples": [
   "02d41e4e662507bc5e9e5490c7e80c9b860d9a75723489944556d6a0e486c854",
@@ -185,11 +185,11 @@
   ],
   [
    "ISP-branded DSL gateway",
-   56
+   58
   ],
   [
    "IoT OEM default account",
-   54
+   52
   ],
   [
    "firmware backdoor account",
@@ -337,15 +337,15 @@
   ],
   [
    "666666/666666",
-   56202
+   56233
   ],
   [
    "root/7ujMko0admin",
-   48668
+   48696
   ],
   [
    "root/",
-   32322
+   32374
   ],
   [
    "super/PhrQjGzk",
@@ -353,39 +353,39 @@
   ],
   [
    "root/root",
-   22815
+   23016
   ],
   [
    "guest/123456",
-   20867
+   20869
   ],
   [
    "root/Zte521",
-   20119
+   20221
   ],
   [
    "admin/admin",
-   18690
+   18763
   ],
   [
    "supervisor/supervisor",
-   18148
+   18187
   ],
   [
    "admin/ho4uku6at",
-   17223
+   17237
   ],
   [
    "tech/tech",
-   16948
+   16762
   ],
   [
    "root/vizxv",
-   15176
+   15184
   ],
   [
    "admin/gw1admin",
-   15038
+   15043
   ],
   [
    "draytek/1234",
@@ -393,15 +393,15 @@
   ],
   [
    "root/xc3511",
-   11745
+   11812
   ],
   [
    "root/1111",
-   10856
+   10858
   ],
   [
    "root/xmhdipc",
-   10153
+   10145
   ],
   [
    "support/support123",
@@ -409,36 +409,36 @@
   ],
   [
    "root/20080826",
-   8922
+   8937
   ],
   [
    "cunmgadmin/cunmgadmin",
-   8470
+   8476
   ],
   [
    "0/0",
-   8327
+   8391
   ],
   [
    "admin/12345678",
-   7544
+   7549
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   7416
+   7406
   ],
   [
    "root/system",
-   7127
+   7171
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 332,
-  "distinct_credentials": 2268,
-  "distinct_payload_urls": 484,
+  "distinct_c2_hosts": 334,
+  "distinct_credentials": 2285,
+  "distinct_payload_urls": 487,
   "events": 10013492,
   "new_sources": 2840,
-  "shared_c2_hosts": 109,
+  "shared_c2_hosts": 110,
   "sources": 3252
  },
  "window": {
