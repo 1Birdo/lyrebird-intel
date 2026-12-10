@@ -66,7 +66,7 @@
   "delivered_sample": 129,
   "fetched_payload": 202,
   "ran_commands": 1371,
-  "returned": 1932,
+  "returned": 1936,
   "tried_creds": 807
  },
  "samples": [
@@ -173,7 +173,7 @@
   ],
   [
    "ZTE CPE",
-   104
+   103
   ],
   [
    "DrayTek router",
@@ -181,15 +181,15 @@
   ],
   [
    "Huawei HG gateway",
-   82
+   84
   ],
   [
    "ISP-branded DSL gateway",
-   58
+   57
   ],
   [
    "IoT OEM default account",
-   52
+   53
   ],
   [
    "firmware backdoor account",
@@ -337,15 +337,15 @@
   ],
   [
    "666666/666666",
-   56233
+   56270
   ],
   [
    "root/7ujMko0admin",
-   48696
+   48652
   ],
   [
    "root/",
-   32374
+   32417
   ],
   [
    "super/PhrQjGzk",
@@ -353,75 +353,75 @@
   ],
   [
    "root/root",
-   23016
+   23165
   ],
   [
    "guest/123456",
-   20869
+   20872
   ],
   [
    "root/Zte521",
-   20221
+   20342
   ],
   [
    "admin/admin",
-   18763
+   18816
   ],
   [
    "supervisor/supervisor",
-   18187
+   18218
   ],
   [
    "admin/ho4uku6at",
-   17237
+   17247
   ],
   [
    "tech/tech",
-   16762
+   16763
   ],
   [
    "root/vizxv",
-   15184
+   15199
   ],
   [
    "admin/gw1admin",
-   15043
+   15048
   ],
   [
    "draytek/1234",
-   13564
+   13565
   ],
   [
    "root/xc3511",
-   11812
+   11864
   ],
   [
    "root/1111",
-   10858
+   10861
   ],
   [
    "root/xmhdipc",
-   10145
+   10146
   ],
   [
    "support/support123",
-   9830
+   9831
   ],
   [
    "root/20080826",
-   8937
+   8943
   ],
   [
    "cunmgadmin/cunmgadmin",
-   8476
+   8490
   ],
   [
    "0/0",
-   8391
+   8454
   ],
   [
    "admin/12345678",
-   7549
+   7557
   ],
   [
    "CMCCAdmin/CMCCAdmin",
@@ -429,12 +429,12 @@
   ],
   [
    "root/system",
-   7171
+   7174
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 334,
-  "distinct_credentials": 2285,
+  "distinct_credentials": 2280,
   "distinct_payload_urls": 487,
   "events": 10013492,
   "new_sources": 2840,
