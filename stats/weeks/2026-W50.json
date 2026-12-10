@@ -2,11 +2,11 @@
  "cves": [
   {
    "cve": "CVE-2017-0144",
-   "sources": 245
+   "sources": 262
   },
   {
    "cve": "CVE-2021-35394",
-   "sources": 35
+   "sources": 44
   },
   {
    "cve": "CVE-2016-20016",
@@ -46,12 +46,12 @@
   }
  ],
  "funnel": {
-  "connected": 1867,
-  "delivered_sample": 82,
-  "fetched_payload": 90,
-  "ran_commands": 763,
-  "returned": 1118,
-  "tried_creds": 534
+  "connected": 1968,
+  "delivered_sample": 84,
+  "fetched_payload": 93,
+  "ran_commands": 809,
+  "returned": 1186,
+  "tried_creds": 550
  },
  "samples": [
   "1e4e40fea67a8826cae66f7a3fa7a8cbd9a91c03e3d5c149765fbbd10b0c0276",
@@ -65,6 +65,7 @@
   "5afb99208f59928fbe28423ad461d92d2daeee8a624c0db84c2f69a4bb144a71",
   "6586d8f06a628474496487dc337b3babe54b6209275cc390a9d3b46921a53210",
   "79f7e841e185100040c7e17468326ae6d1045518cb52e4b78b292ce34af88a1c",
+  "7c61c47658a1b09e4551718686997cae53a930013d27e6d73aa6270000f7354c",
   "809c1109d4d1a5f80b4d4e72ccd5db06184710d866ea0d31b0661796f6d00569",
   "83db3c9fccd35780dda8f30ea780aefb24af2f3ebdeecb0692549c5e89268ff7",
   "867d2a032befc38edd8f38a67635011c586d4a21eacf29fe0ce9bc17edbee028",
@@ -72,6 +73,7 @@
   "8cb3e7ca7d29207906f3868ad099a1a2d74b67be4072e666d1e566cb126f92cf",
   "914b5ecc95f0914b7c44b18114ede2c6f08365ec37b854788ca4e421a982cdaa",
   "9406f31208858d702f9e44c4efa9807fc923a535f17185e3ffae3977bf797104",
+  "97964b43c8d05f78caf59012f9abdda0d7d7ec7deba7132822750e8c8f9daf82",
   "981c28fcd7d23759770eb64c177d48ee5dc43967478a998402f338138bb5e60c",
   "984a644ec3b56d32b0404777e1eb73390c4b0742a6a0e183f07861056b6746de",
   "a491bde0b5aff9ae04e18eee968bca3aa21fba1a438d1b1635f27d33f7340b6d",
@@ -103,47 +105,47 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   83
+   84
   ],
   [
    "GPON/ONT fibre terminal",
-   83
+   84
   ],
   [
    "ZTE CPE",
-   53
+   57
+  ],
+  [
+   "Huawei HG gateway",
+   49
   ],
   [
    "DrayTek router",
    47
   ],
   [
-   "Huawei HG gateway",
+   "embedded web server (boa/goform)",
    47
   ],
   [
-   "embedded web server (boa/goform)",
-   37
+   "IoT OEM default account",
+   34
   ],
   [
    "firmware backdoor account",
    32
   ],
   [
-   "IoT OEM default account",
-   31
+   "ISP-branded DSL gateway",
+   27
   ],
   [
-   "ISP-branded DSL gateway",
-   29
+   "SMC Networks CPE",
+   11
   ],
   [
    "WordPress",
    10
-  ],
-  [
-   "SMC Networks CPE",
-   9
   ],
   [
    "consumer router admin",
@@ -156,6 +158,10 @@
   [
    "Java middleware",
    2
+  ],
+  [
+   "Hikvision camera",
+   1
   ]
  ],
  "top_c2_hosts": [
@@ -189,7 +195,7 @@
   ],
   [
    "174.105.154.212",
-   5
+   6
   ],
   [
    "123.5.179.218",
@@ -208,6 +214,10 @@
    3
   ],
   [
+   "112.240.173.168",
+   3
+  ],
+  [
    "118.232.137.101",
    3
   ],
@@ -217,6 +227,10 @@
   ],
   [
    "210.208.111.26",
+   3
+  ],
+  [
+   "27.14.215.22",
    3
   ],
   [
@@ -236,10 +250,6 @@
    2
   ],
   [
-   "112.240.173.168",
-   2
-  ],
-  [
    "112.246.112.100",
    2
   ],
@@ -254,32 +264,28 @@
   [
    "115.56.114.40",
    2
-  ],
-  [
-   "115.63.201.225",
-   2
   ]
  ],
  "top_credentials": [
   [
    "root/Zte521",
-   30281
+   32460
   ],
   [
    "root/7ujMko0admin",
-   24403
+   24366
   ],
   [
    "root/e2008jl",
-   22465
+   22494
   ],
   [
    "root/root",
-   20572
+   20785
   ],
   [
    "guest/123456",
-   19897
+   19895
   ],
   [
    "administrator/",
@@ -287,89 +293,89 @@
   ],
   [
    "admin/gw1admin",
-   14673
-  ],
-  [
-   "admin/smcadmin",
-   14018
+   14680
   ],
   [
    "admin/admin",
-   13579
+   14254
+  ],
+  [
+   "admin/smcadmin",
+   14027
   ],
   [
    "admin/qwerty",
-   12601
+   12609
   ],
   [
    "root/password",
-   10868
+   10886
   ],
   [
    "root/kopp",
-   10220
+   10231
   ],
   [
    "root/hi3518",
-   9795
+   10191
   ],
   [
    "0/0",
-   8390
+   8453
   ],
   [
    "root/1111",
-   8339
+   8403
   ],
   [
    "support/support123",
-   8251
+   8389
   ],
   [
    "root/system",
-   7838
+   7851
   ],
   [
    "admin/1234",
-   6965
-  ],
-  [
-   "root/xc3511",
-   5600
+   7570
   ],
   [
    "8ehomeasb/8ehomeasb",
-   5540
+   5760
+  ],
+  [
+   "root/xc3511",
+   5744
+  ],
+  [
+   "admin/GeNeXiS@19",
+   5593
   ],
   [
    "ubnt/ubnt",
-   4629
+   4637
   ],
   [
    "cht/chtsgpon",
-   4526
+   4550
   ],
   [
    "root/admin",
-   4420
-  ],
-  [
-   "root/",
-   4128
+   4505
   ],
   [
    "support/support",
-   4098
+   4270
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 232,
-  "distinct_credentials": 1562,
-  "distinct_payload_urls": 320,
-  "events": 3835960,
-  "new_sources": 1453,
-  "shared_c2_hosts": 50,
-  "sources": 1867
+  "distinct_c2_hosts": 235,
+  "distinct_credentials": 1652,
+  "distinct_payload_urls": 326,
+  "events": 4086156,
+  "new_sources": 1534,
+  "shared_c2_hosts": 51,
+  "sources": 1968
  },
  "window": {
   "days": 4,

@@ -57,8 +57,8 @@
   "connected": 2094,
   "delivered_sample": 75,
   "fetched_payload": 113,
-  "ran_commands": 933,
-  "returned": 1236,
+  "ran_commands": 935,
+  "returned": 1240,
   "tried_creds": 465
  },
  "samples": [
@@ -137,7 +137,7 @@
   ],
   [
    "ZTE CPE",
-   65
+   62
   ],
   [
    "DrayTek router",
@@ -145,7 +145,7 @@
   ],
   [
    "Huawei HG gateway",
-   48
+   47
   ],
   [
    "ISP-branded DSL gateway",
@@ -153,11 +153,11 @@
   ],
   [
    "IoT OEM default account",
-   28
+   29
   ],
   [
    "firmware backdoor account",
-   26
+   25
   ],
   [
    "SMC Networks CPE",
@@ -297,43 +297,43 @@
   ],
   [
    "root/",
-   29044
+   29049
   ],
   [
    "root/7ujMko0admin",
-   28809
+   28810
   ],
   [
    "root/root",
-   24592
+   24659
   ],
   [
    "supervisor/supervisor",
-   17183
+   17189
   ],
   [
    "root/Zte521",
-   16555
+   16660
   ],
   [
    "admin/ho4uku6at",
-   15168
+   15169
   ],
   [
    "guest/123456",
-   14815
+   14817
   ],
   [
    "admin/smcadmin",
-   14077
+   14084
   ],
   [
    "admin/admin",
-   13736
+   13769
   ],
   [
    "administrator/administrator",
-   12137
+   12130
   ],
   [
    "root/xmhdipc",
@@ -341,35 +341,35 @@
   ],
   [
    "support/support123",
-   8678
+   8679
   ],
   [
    "admin/vnpt",
-   8545
+   8544
   ],
   [
    "0/0",
-   8390
+   8453
   ],
   [
    "gdcuadmin/gdcuadmin",
-   7461
+   7462
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   7399
+   7406
   ],
   [
    "root/xc3511",
-   6760
+   6763
   ],
   [
    "cuadmin/cu@Hnunicom",
-   6551
+   6550
   ],
   [
    "admin/88888888",
-   5942
+   5959
   ],
   [
    "localadmin/localadmin",
@@ -377,24 +377,24 @@
   ],
   [
    "cht/chtsgpon",
-   4439
+   4462
   ],
   [
    "666666/666666",
-   3896
+   3934
   ],
   [
    "support/support",
-   3896
+   3911
   ],
   [
    "root/vertex25ektks123",
-   3871
+   3874
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 251,
-  "distinct_credentials": 1666,
+  "distinct_credentials": 1697,
   "distinct_payload_urls": 375,
   "events": 3865803,
   "new_sources": 2094,
