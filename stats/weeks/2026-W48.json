@@ -54,7 +54,7 @@
   "delivered_sample": 58,
   "fetched_payload": 93,
   "ran_commands": 700,
-  "returned": 957,
+  "returned": 958,
   "tried_creds": 353
  },
  "samples": [
@@ -112,7 +112,7 @@
   ],
   [
    "ZTE CPE",
-   55
+   53
   ],
   [
    "DrayTek router",
@@ -120,11 +120,11 @@
   ],
   [
    "Huawei HG gateway",
-   36
+   37
   ],
   [
    "ISP-branded DSL gateway",
-   31
+   33
   ],
   [
    "IoT OEM default account",
@@ -136,7 +136,7 @@
   ],
   [
    "SMC Networks CPE",
-   20
+   19
   ],
   [
    "WordPress",
@@ -272,7 +272,7 @@
   ],
   [
    "root/",
-   28766
+   28767
   ],
   [
    "root/7ujMko0admin",
@@ -280,11 +280,11 @@
   ],
   [
    "root/root",
-   17415
+   17669
   ],
   [
    "supervisor/supervisor",
-   17134
+   17135
   ],
   [
    "admin/ho4uku6at",
@@ -292,27 +292,27 @@
   ],
   [
    "root/Zte521",
-   14823
+   14837
   ],
   [
    "admin/smcadmin",
-   14070
+   14056
   ],
   [
    "guest/123456",
-   11917
+   12167
   ],
   [
    "admin/admin",
-   11724
+   11754
   ],
   [
    "0/0",
-   8641
+   8706
   ],
   [
    "support/support123",
-   7141
+   7221
   ],
   [
    "cuadmin/cu@Hnunicom",
@@ -320,7 +320,7 @@
   ],
   [
    "root/xc3511",
-   5610
+   5606
   ],
   [
    "localadmin/localadmin",
@@ -328,23 +328,23 @@
   ],
   [
    "admin/88888888",
-   5080
+   5086
   ],
   [
    "cht/chtsgpon",
-   4535
+   4569
   ],
   [
    "666666/666666",
-   3917
+   3921
   ],
   [
    "support/support",
-   3870
+   3886
   ],
   [
    "root/hi3518",
-   3192
+   3201
   ],
   [
    "Administrator/",
@@ -352,11 +352,11 @@
   ],
   [
    "guest/guest",
-   2757
+   2758
   ],
   [
    "root/adminpass",
-   2696
+   2699
   ],
   [
    "\\\\/",
@@ -368,12 +368,12 @@
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 224,
-  "distinct_credentials": 1317,
-  "distinct_payload_urls": 336,
+  "distinct_c2_hosts": 226,
+  "distinct_credentials": 1331,
+  "distinct_payload_urls": 340,
   "events": 2262943,
   "new_sources": 1565,
-  "shared_c2_hosts": 71,
+  "shared_c2_hosts": 73,
   "sources": 1565
  },
  "window": {
