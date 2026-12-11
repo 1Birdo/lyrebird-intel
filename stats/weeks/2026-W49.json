@@ -65,9 +65,9 @@
   "connected": 3252,
   "delivered_sample": 127,
   "fetched_payload": 202,
-  "ran_commands": 1367,
-  "returned": 1931,
-  "tried_creds": 807
+  "ran_commands": 1368,
+  "returned": 1934,
+  "tried_creds": 809
  },
  "samples": [
   "02d41e4e662507bc5e9e5490c7e80c9b860d9a75723489944556d6a0e486c854",
@@ -165,11 +165,11 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   145
+   146
   ],
   [
    "ZTE CPE",
-   105
+   104
   ],
   [
    "DrayTek router",
@@ -181,7 +181,7 @@
   ],
   [
    "ISP-branded DSL gateway",
-   58
+   57
   ],
   [
    "IoT OEM default account",
@@ -193,7 +193,7 @@
   ],
   [
    "SMC Networks CPE",
-   24
+   23
   ],
   [
    "WordPress",
@@ -333,39 +333,39 @@
   ],
   [
    "666666/666666",
-   56289
+   56293
   ],
   [
    "root/7ujMko0admin",
-   48685
+   48688
   ],
   [
    "root/",
-   32415
+   32424
   ],
   [
    "super/PhrQjGzk",
-   26902
+   26904
   ],
   [
    "root/root",
-   22053
+   22312
   ],
   [
    "root/Zte521",
-   20214
-  ],
-  [
-   "supervisor/supervisor",
-   18249
-  ],
-  [
-   "admin/admin",
-   18199
+   20254
   ],
   [
    "guest/123456",
-   18029
+   18279
+  ],
+  [
+   "supervisor/supervisor",
+   18253
+  ],
+  [
+   "admin/admin",
+   18242
   ],
   [
    "admin/ho4uku6at",
@@ -373,43 +373,43 @@
   ],
   [
    "tech/tech",
-   16763
+   16767
   ],
   [
    "root/vizxv",
-   15193
+   15197
   ],
   [
    "admin/gw1admin",
-   15041
+   15045
   ],
   [
    "draytek/1234",
-   13537
+   13545
   ],
   [
    "root/xc3511",
-   11818
+   11815
   ],
   [
    "root/1111",
-   10830
+   10831
   ],
   [
    "root/20080826",
-   8941
+   8934
   ],
   [
    "0/0",
-   8642
+   8707
   ],
   [
    "cunmgadmin/cunmgadmin",
-   8498
+   8515
   ],
   [
    "support/support123",
-   8320
+   8399
   ],
   [
    "admin/12345678",
@@ -417,24 +417,24 @@
   ],
   [
    "root/system",
-   7360
+   7441
   ],
   [
    "localadmin/localadmin",
-   7132
+   7135
   ],
   [
    "1234/1234",
-   7041
+   7042
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 317,
-  "distinct_credentials": 2255,
-  "distinct_payload_urls": 460,
+  "distinct_c2_hosts": 319,
+  "distinct_credentials": 2270,
+  "distinct_payload_urls": 464,
   "events": 10013492,
   "new_sources": 2909,
-  "shared_c2_hosts": 100,
+  "shared_c2_hosts": 102,
   "sources": 3252
  },
  "window": {
