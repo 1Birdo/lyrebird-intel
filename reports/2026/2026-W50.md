@@ -6,23 +6,23 @@
 
 ## Summary
 
-2,178 addresses reached the sensor this week, 1,727 of them for the first time. 38% got as far as running a command. Event volume fell sharply against last week (4,444,250 against 10,013,492). 9 separate addresses fetched payloads from the same host, `123[.]129[.]135[.]252`. Shared delivery infrastructure across unrelated addresses is the difference between a campaign and a coincidence, though one sensor cannot tell whether that is one operator or several using the same loader.
+2,275 addresses reached the sensor this week, 1,814 of them for the first time. 39% got as far as running a command. Event volume fell sharply against last week (4,734,839 against 10,013,492). 9 separate addresses fetched payloads from the same host, `123[.]129[.]135[.]252`. Shared delivery infrastructure across unrelated addresses is the difference between a campaign and a coincidence, though one sensor cannot tell whether that is one operator or several using the same loader.
 
 ## Key figures
 
 | | this week | last week | | |
 |---|---|---|---|---|
-| source addresses | 2,178 | 3,252 | -1,074 | ▼ -33% |
-| first seen this week | 1,727 | 2,909 | -1,182 | ▼ -41% |
-| events | 4,444,250 | 10,013,492 | -5,569,242 | ▼ -56% |
-| distinct credential pairs | 1,676 | 2,273 | -597 | ▼ -26% |
-| payload hosts | 240 | 317 | -77 | ▼ -24% |
+| source addresses | 2,275 | 3,252 | -977 | ▼ -30% |
+| first seen this week | 1,814 | 2,909 | -1,095 | ▼ -38% |
+| events | 4,734,839 | 10,013,492 | -5,278,653 | ▼ -53% |
+| distinct credential pairs | 1,706 | 2,255 | -549 | ▼ -24% |
+| payload hosts | 246 | 317 | -71 | ▼ -22% |
 
 > Credential attempts, sessions and payload fetches are **lifetime totals for addresses active this week**, not totals for the week — a per-address rollup covers the whole retention window. They are reported below without a delta, because subtracting two of them would produce a number that is not about this week.
 
-- 530,644 credential attempts
-- 540,325 sessions
-- 475,171 payload fetch attempts
+- 551,777 credential attempts
+- 561,815 sessions
+- 491,669 payload fetch attempts
 - 45 distinct samples captured
 
 ## How far they got
@@ -31,11 +31,11 @@ Counting only the addresses that found this sensor for the first time this week,
 
 | stage | addresses | share |
 |---|---|---|
-| connected | 1,727 | 100% |
-| tried credentials | 433 | 25% |
-| ran commands | 660 | 38% |
-| fetched a payload | 51 | 3% |
-| delivered a sample | 44 | 3% |
+| connected | 1,814 | 100% |
+| tried credentials | 448 | 25% |
+| ran commands | 701 | 39% |
+| fetched a payload | 59 | 3% |
+| delivered a sample | 46 | 3% |
 
 A previously unseen address found this machine every 2 minutes on average. It has never been linked, announced or indexed.
 
@@ -45,7 +45,7 @@ Comparing this week's top 25 of each against last week's. An entry can appear he
 
 **Payload hosts** — `219[.]157[.]235[.]251`, `82[.]48[.]0[.]193`, `100[.]10[.]2[.]201`, `112[.]240[.]173[.]168`, `118[.]232[.]137[.]101`, `27[.]14[.]215[.]22`, `78[.]25[.]143[.]77`, `98[.]36[.]141[.]73`
 
-**Credential pairs** — `root/e2008jl`, `admin/smcadmin`, `admin/qwerty`, `root/password`, `root/hi3518`, `root/kopp`, `admin/1234`, `admin/GeNeXiS@19`
+**Credential pairs** — `root/e2008jl`, `admin/smcadmin`, `admin/qwerty`, `root/password`, `root/hi3518`, `root/kopp`, `admin/1234`, `root/admin`
 
 **Apparent targets** — `Hikvision camera`
 
@@ -59,50 +59,50 @@ Two reasons an entry lands here, and this sensor cannot always tell them apart: 
 
 | cve | | addresses | age | description |
 |---|---|---|---|---|
-| `CVE-2017-0144` |  | 295 | 9y |  |
-| `CVE-2021-35394` |  | 48 | 5y |  |
+| `CVE-2017-0144` |  | 313 | 9y |  |
+| `CVE-2021-35394` |  | 50 | 5y |  |
 | `CVE-2016-20016` |  | 8 | 10y |  |
-| `CVE-2016-6277` |  | 5 | 10y |  |
+| `CVE-2016-6277` |  | 6 | 10y |  |
 | `CVE-2022-0543` |  | 5 | 4y |  |
+| `CVE-2017-17215` |  | 3 | 9y |  |
 | `CVE-2015-2051` |  | 2 | 11y |  |
 | `CVE-2018-10561` | **KEV** | 2 | 8y | Dasan GPON authentication bypass |
 | `CVE-2018-10562` |  | 2 | 8y |  |
 | `CVE-2014-8361` |  | 1 | 12y |  |
-| `CVE-2017-17215` |  | 1 | 9y |  |
 | `CVE-2017-9841` |  | 1 | 9y |  |
 
 The median attempted vulnerability, weighted by how many addresses tried it, is 9 years old.
 
 ## Credentials
 
-1,676 distinct pairs across 453,612 recorded attempts. The ten most common account for 43% of those — a small dictionary applied relentlessly.
+1,706 distinct pairs across 471,133 recorded attempts. The ten most common account for 42% of those — a small dictionary applied relentlessly.
 
 | username | password | attempts |
 |---|---|---|
-| `root` | `Zte521` | 34,976 |
-| `root` | `7ujMko0admin` | 24,503 |
-| `root` | `e2008jl` | 22,532 |
-| `root` | `root` | 19,886 |
-| `administrator` | `` | 18,669 |
-| `guest` | `123456` | 16,859 |
-| `admin` | `admin` | 15,338 |
+| `root` | `Zte521` | 35,301 |
+| `root` | `7ujMko0admin` | 24,563 |
+| `root` | `e2008jl` | 22,550 |
+| `administrator` | `` | 21,771 |
+| `root` | `root` | 20,311 |
+| `guest` | `123456` | 17,081 |
+| `admin` | `admin` | 15,737 |
 | `admin` | `gw1admin` | 14,698 |
-| `admin` | `smcadmin` | 14,033 |
-| `admin` | `qwerty` | 12,641 |
-| `root` | `password` | 10,892 |
-| `root` | `hi3518` | 10,530 |
+| `admin` | `smcadmin` | 14,031 |
+| `admin` | `qwerty` | 12,640 |
+| `root` | `password` | 10,966 |
+| `root` | `hi3518` | 10,621 |
 
 Only pairs tried at least three times by two or more independent addresses are listed. A pair guessed by several unrelated bots is a botnet dictionary entry; a single sighting might be a real person's password typed at the wrong host.
 
 ## What they thought this was
 
-- DVR / IP camera (OEM default) — 91 addresses
-- GPON/ONT fibre terminal — 89 addresses
-- ZTE CPE — 62 addresses
-- DrayTek router — 51 addresses
-- embedded web server (boa/goform) — 51 addresses
-- Huawei HG gateway — 50 addresses
-- IoT OEM default account — 39 addresses
+- DVR / IP camera (OEM default) — 94 addresses
+- GPON/ONT fibre terminal — 93 addresses
+- ZTE CPE — 65 addresses
+- DrayTek router — 54 addresses
+- embedded web server (boa/goform) — 54 addresses
+- Huawei HG gateway — 53 addresses
+- IoT OEM default account — 40 addresses
 - firmware backdoor account — 37 addresses
 
 Inferred from the credentials and request paths chosen, which only make sense against those device families. It describes what the attacker was hunting, not anything about this machine.
@@ -118,4 +118,4 @@ Inferred from the credentials and request paths chosen, which only make sense ag
 
 Indicators, samples and per-address write-ups: https://github.com/1Birdo/lyrebird-intel
 
-*Generated 2026-12-11 06:08 UTC.*
+*Generated 2026-12-11 12:09 UTC.*
