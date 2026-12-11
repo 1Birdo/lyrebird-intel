@@ -57,8 +57,8 @@
   "connected": 2094,
   "delivered_sample": 75,
   "fetched_payload": 113,
-  "ran_commands": 935,
-  "returned": 1240,
+  "ran_commands": 937,
+  "returned": 1242,
   "tried_creds": 465
  },
  "samples": [
@@ -137,7 +137,7 @@
   ],
   [
    "ZTE CPE",
-   62
+   65
   ],
   [
    "DrayTek router",
@@ -145,7 +145,7 @@
   ],
   [
    "Huawei HG gateway",
-   47
+   48
   ],
   [
    "ISP-branded DSL gateway",
@@ -161,7 +161,7 @@
   ],
   [
    "SMC Networks CPE",
-   14
+   13
   ],
   [
    "WordPress",
@@ -297,39 +297,39 @@
   ],
   [
    "root/",
-   29049
+   29055
   ],
   [
    "root/7ujMko0admin",
-   28810
+   28787
   ],
   [
    "root/root",
-   24659
+   24661
   ],
   [
    "supervisor/supervisor",
-   17189
+   17190
   ],
   [
    "root/Zte521",
-   16660
+   16732
   ],
   [
    "admin/ho4uku6at",
-   15169
+   15168
   ],
   [
    "guest/123456",
-   14817
+   14819
   ],
   [
    "admin/smcadmin",
-   14084
+   14074
   ],
   [
    "admin/admin",
-   13769
+   13806
   ],
   [
    "administrator/administrator",
@@ -341,15 +341,15 @@
   ],
   [
    "support/support123",
-   8679
+   8680
   ],
   [
    "admin/vnpt",
-   8544
+   8545
   ],
   [
    "0/0",
-   8453
+   8514
   ],
   [
    "gdcuadmin/gdcuadmin",
@@ -357,19 +357,19 @@
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   7406
+   7399
   ],
   [
    "root/xc3511",
-   6763
+   6762
   ],
   [
    "cuadmin/cu@Hnunicom",
-   6550
+   6551
   ],
   [
    "admin/88888888",
-   5959
+   5974
   ],
   [
    "localadmin/localadmin",
@@ -377,28 +377,28 @@
   ],
   [
    "cht/chtsgpon",
-   4462
+   4496
   ],
   [
    "666666/666666",
-   3934
+   3956
   ],
   [
    "support/support",
-   3911
+   3919
   ],
   [
    "root/vertex25ektks123",
-   3874
+   3875
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 251,
-  "distinct_credentials": 1697,
-  "distinct_payload_urls": 375,
+  "distinct_c2_hosts": 252,
+  "distinct_credentials": 1688,
+  "distinct_payload_urls": 377,
   "events": 3865803,
   "new_sources": 2094,
-  "shared_c2_hosts": 86,
+  "shared_c2_hosts": 87,
   "sources": 2094
  },
  "window": {
