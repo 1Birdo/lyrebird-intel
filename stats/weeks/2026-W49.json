@@ -66,7 +66,7 @@
   "delivered_sample": 127,
   "fetched_payload": 202,
   "ran_commands": 1367,
-  "returned": 1929,
+  "returned": 1931,
   "tried_creds": 807
  },
  "samples": [
@@ -181,7 +181,7 @@
   ],
   [
    "ISP-branded DSL gateway",
-   57
+   58
   ],
   [
    "IoT OEM default account",
@@ -189,11 +189,11 @@
   ],
   [
    "firmware backdoor account",
-   51
+   52
   ],
   [
    "SMC Networks CPE",
-   25
+   24
   ],
   [
    "WordPress",
@@ -333,59 +333,59 @@
   ],
   [
    "666666/666666",
-   56293
+   56289
   ],
   [
    "root/7ujMko0admin",
-   48677
+   48685
   ],
   [
    "root/",
-   32392
+   32415
   ],
   [
    "super/PhrQjGzk",
-   26895
+   26902
   ],
   [
    "root/root",
-   21802
+   22053
   ],
   [
    "root/Zte521",
-   20157
+   20214
   ],
   [
    "supervisor/supervisor",
-   18241
+   18249
   ],
   [
    "admin/admin",
-   18163
+   18199
   ],
   [
    "guest/123456",
-   17811
+   18029
   ],
   [
    "admin/ho4uku6at",
-   17239
+   17240
   ],
   [
    "tech/tech",
-   16755
+   16763
   ],
   [
    "root/vizxv",
-   15190
+   15193
   ],
   [
    "admin/gw1admin",
-   15037
+   15041
   ],
   [
    "draytek/1234",
-   13550
+   13537
   ],
   [
    "root/xc3511",
@@ -393,44 +393,44 @@
   ],
   [
    "root/1111",
-   10833
+   10830
   ],
   [
    "root/20080826",
-   8942
+   8941
   ],
   [
    "0/0",
-   8578
+   8642
   ],
   [
    "cunmgadmin/cunmgadmin",
-   8507
+   8498
   ],
   [
    "support/support123",
-   8259
+   8320
   ],
   [
    "admin/12345678",
-   7536
+   7537
   ],
   [
    "root/system",
-   7259
+   7360
   ],
   [
    "localadmin/localadmin",
-   7127
+   7132
   ],
   [
    "1234/1234",
-   7032
+   7041
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 317,
-  "distinct_credentials": 2273,
+  "distinct_credentials": 2255,
   "distinct_payload_urls": 460,
   "events": 10013492,
   "new_sources": 2909,
