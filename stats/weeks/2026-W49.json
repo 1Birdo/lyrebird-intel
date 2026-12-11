@@ -65,8 +65,8 @@
   "connected": 3252,
   "delivered_sample": 129,
   "fetched_payload": 202,
-  "ran_commands": 1371,
-  "returned": 1936,
+  "ran_commands": 1373,
+  "returned": 1938,
   "tried_creds": 807
  },
  "samples": [
@@ -185,7 +185,7 @@
   ],
   [
    "ISP-branded DSL gateway",
-   57
+   55
   ],
   [
    "IoT OEM default account",
@@ -197,7 +197,7 @@
   ],
   [
    "SMC Networks CPE",
-   23
+   22
   ],
   [
    "WordPress",
@@ -337,15 +337,15 @@
   ],
   [
    "666666/666666",
-   56270
+   56300
   ],
   [
    "root/7ujMko0admin",
-   48652
+   48677
   ],
   [
    "root/",
-   32417
+   32463
   ],
   [
    "super/PhrQjGzk",
@@ -353,92 +353,92 @@
   ],
   [
    "root/root",
-   23165
+   23248
   ],
   [
    "guest/123456",
-   20872
+   20874
   ],
   [
    "root/Zte521",
-   20342
+   20427
   ],
   [
    "admin/admin",
-   18816
+   18873
   ],
   [
    "supervisor/supervisor",
-   18218
+   18241
   ],
   [
    "admin/ho4uku6at",
-   17247
+   17258
   ],
   [
    "tech/tech",
-   16763
+   16766
   ],
   [
    "root/vizxv",
-   15199
+   15206
   ],
   [
    "admin/gw1admin",
-   15048
+   15052
   ],
   [
    "draytek/1234",
-   13565
+   13560
   ],
   [
    "root/xc3511",
-   11864
+   11904
   ],
   [
    "root/1111",
-   10861
+   10862
   ],
   [
    "root/xmhdipc",
-   10146
+   10149
   ],
   [
    "support/support123",
-   9831
+   9832
   ],
   [
    "root/20080826",
-   8943
-  ],
-  [
-   "cunmgadmin/cunmgadmin",
-   8490
+   8939
   ],
   [
    "0/0",
-   8454
+   8515
+  ],
+  [
+   "cunmgadmin/cunmgadmin",
+   8500
   ],
   [
    "admin/12345678",
-   7557
+   7564
   ],
   [
    "CMCCAdmin/CMCCAdmin",
-   7406
+   7409
   ],
   [
    "root/system",
-   7174
+   7176
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 334,
-  "distinct_credentials": 2280,
-  "distinct_payload_urls": 487,
+  "distinct_c2_hosts": 335,
+  "distinct_credentials": 2291,
+  "distinct_payload_urls": 489,
   "events": 10013492,
   "new_sources": 2840,
-  "shared_c2_hosts": 110,
+  "shared_c2_hosts": 111,
   "sources": 3252
  },
  "window": {
