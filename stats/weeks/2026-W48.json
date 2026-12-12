@@ -82,11 +82,11 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   61
+   62
   ],
   [
    "ZTE CPE",
-   47
+   46
   ],
   [
    "DrayTek router",
@@ -98,7 +98,7 @@
   ],
   [
    "ISP-branded DSL gateway",
-   29
+   28
   ],
   [
    "IoT OEM default account",
@@ -110,7 +110,7 @@
   ],
   [
    "SMC Networks CPE",
-   14
+   13
   ],
   [
    "WordPress",
@@ -246,23 +246,23 @@
   ],
   [
    "root/root",
-   16891
+   16890
   ],
   [
    "admin/smcadmin",
-   14021
+   14019
   ],
   [
    "guest/123456",
-   12383
+   12384
   ],
   [
    "admin/admin",
-   10533
+   10551
   ],
   [
    "root/Zte521",
-   10346
+   10356
   ],
   [
    "supervisor/supervisor",
@@ -282,7 +282,7 @@
   ],
   [
    "cht/chtsgpon",
-   4503
+   4535
   ],
   [
    "support/support",
@@ -290,7 +290,7 @@
   ],
   [
    "root/hi3518",
-   3037
+   3053
   ],
   [
    "localadmin/localadmin",
@@ -310,7 +310,7 @@
   ],
   [
    "guest/guest",
-   2448
+   2449
   ],
   [
    "\\\\/",
@@ -322,7 +322,7 @@
   ],
   [
    "admin/123456789",
-   2176
+   2177
   ],
   [
    "root/anko",
@@ -330,17 +330,17 @@
   ],
   [
    "ftp_test/ftp_test",
-   1956
+   2019
   ],
   [
    "root/12345",
-   1876
+   1881
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 203,
-  "distinct_credentials": 1034,
-  "distinct_payload_urls": 293,
+  "distinct_c2_hosts": 204,
+  "distinct_credentials": 1036,
+  "distinct_payload_urls": 294,
   "events": 1127588,
   "new_sources": 1074,
   "shared_c2_hosts": 65,

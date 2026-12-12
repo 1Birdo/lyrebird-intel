@@ -65,8 +65,8 @@
   "connected": 3252,
   "delivered_sample": 124,
   "fetched_payload": 202,
-  "ran_commands": 1361,
-  "returned": 1919,
+  "ran_commands": 1363,
+  "returned": 1921,
   "tried_creds": 807
  },
  "samples": [
@@ -163,11 +163,11 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   146
+   147
   ],
   [
    "ZTE CPE",
-   106
+   105
   ],
   [
    "DrayTek router",
@@ -179,7 +179,7 @@
   ],
   [
    "ISP-branded DSL gateway",
-   56
+   58
   ],
   [
    "IoT OEM default account",
@@ -331,39 +331,39 @@
   ],
   [
    "666666/666666",
-   54957
+   54959
   ],
   [
    "root/7ujMko0admin",
-   48691
+   48704
   ],
   [
    "root/",
-   32406
+   32420
   ],
   [
    "super/PhrQjGzk",
-   26903
+   26909
   ],
   [
    "root/root",
-   22438
+   22453
   ],
   [
    "root/Zte521",
-   18664
+   18711
   ],
   [
    "guest/123456",
-   18533
+   18534
   ],
   [
    "admin/admin",
-   17694
+   17720
   ],
   [
    "tech/tech",
-   16819
+   16836
   ],
   [
    "admin/gw1admin",
@@ -371,27 +371,27 @@
   ],
   [
    "root/vizxv",
-   14549
+   14542
   ],
   [
    "draytek/1234",
-   13561
+   13567
   ],
   [
    "root/xc3511",
-   11688
+   11691
   ],
   [
    "supervisor/supervisor",
-   11251
+   11253
   ],
   [
    "root/1111",
-   10704
+   10710
   ],
   [
    "root/20080826",
-   8930
+   8944
   ],
   [
    "0/0",
@@ -399,7 +399,7 @@
   ],
   [
    "cunmgadmin/cunmgadmin",
-   8504
+   8512
   ],
   [
    "support/support123",
@@ -407,29 +407,29 @@
   ],
   [
    "admin/12345678",
-   7418
+   7416
   ],
   [
    "root/system",
-   7389
+   7396
   ],
   [
    "1234/1234",
-   6998
+   7006
   ],
   [
    "user/1234",
-   6733
+   6736
   ],
   [
    "localadmin/localadmin",
-   6677
+   6678
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 308,
-  "distinct_credentials": 2274,
-  "distinct_payload_urls": 446,
+  "distinct_c2_hosts": 311,
+  "distinct_credentials": 2284,
+  "distinct_payload_urls": 451,
   "events": 10013492,
   "new_sources": 2983,
   "shared_c2_hosts": 98,
