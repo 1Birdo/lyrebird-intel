@@ -2,7 +2,7 @@
  "cves": [
   {
    "cve": "CVE-2017-0144",
-   "sources": 325
+   "sources": 337
   },
   {
    "cve": "CVE-2021-35394",
@@ -13,11 +13,11 @@
    "sources": 8
   },
   {
-   "cve": "CVE-2016-6277",
-   "sources": 6
+   "cve": "CVE-2022-0543",
+   "sources": 7
   },
   {
-   "cve": "CVE-2022-0543",
+   "cve": "CVE-2016-6277",
    "sources": 6
   },
   {
@@ -46,12 +46,12 @@
   }
  ],
  "funnel": {
-  "connected": 2361,
-  "delivered_sample": 95,
-  "fetched_payload": 111,
-  "ran_commands": 976,
-  "returned": 1424,
-  "tried_creds": 625
+  "connected": 2455,
+  "delivered_sample": 101,
+  "fetched_payload": 119,
+  "ran_commands": 1020,
+  "returned": 1476,
+  "tried_creds": 641
  },
  "samples": [
   "1e4e40fea67a8826cae66f7a3fa7a8cbd9a91c03e3d5c149765fbbd10b0c0276",
@@ -64,6 +64,7 @@
   "58d4e4437a2b1c908996e0c48cfcaf4f85932891238b53e214dcf68551182e7c",
   "5afb99208f59928fbe28423ad461d92d2daeee8a624c0db84c2f69a4bb144a71",
   "6586d8f06a628474496487dc337b3babe54b6209275cc390a9d3b46921a53210",
+  "6b0bda29199b512da1b01e6f641aa732de999f65ecc655057f2b0b683c24b44f",
   "7c61c47658a1b09e4551718686997cae53a930013d27e6d73aa6270000f7354c",
   "809c1109d4d1a5f80b4d4e72ccd5db06184710d866ea0d31b0661796f6d00569",
   "83db3c9fccd35780dda8f30ea780aefb24af2f3ebdeecb0692549c5e89268ff7",
@@ -83,6 +84,7 @@
   "b53253f81ba4500df560b99a65e9fb1b081f14bb311705b029264c07b2675a50",
   "bc23ee7926d48e32b366c2168a339c7748fc893db2fd355c93afa6fce12d4e32",
   "bc36e729c6463e7120677c0d59b9d793401b320520201043048577d4d94cee28",
+  "beaed1fe5a4c3a6089cc4a4a02e87ebcfd7b0ffe4338cbf1302e9184ba82f1c5",
   "c4283306a7b20aa6a32ba39c8246653aac5f4ff0fb536ec9471c35f277ee8b00",
   "c852d599322d3abf8e5f211e9b429f0a7f174833ad521109deec41cf16b4cdfd",
   "cced8465af40a07d04bc91ab8368e3764bfa8413db4ea698b6ee654c228f1ef5",
@@ -103,39 +105,39 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   97
+   106
   ],
   [
    "GPON/ONT fibre terminal",
-   95
+   103
   ],
   [
    "ZTE CPE",
-   66
+   70
+  ],
+  [
+   "DrayTek router",
+   62
+  ],
+  [
+   "Huawei HG gateway",
+   60
   ],
   [
    "embedded web server (boa/goform)",
    59
   ],
   [
-   "DrayTek router",
-   56
-  ],
-  [
-   "Huawei HG gateway",
-   56
-  ],
-  [
    "IoT OEM default account",
-   41
+   44
   ],
   [
    "firmware backdoor account",
-   40
+   39
   ],
   [
    "ISP-branded DSL gateway",
-   33
+   35
   ],
   [
    "SMC Networks CPE",
@@ -267,15 +269,15 @@
  "top_credentials": [
   [
    "root/Zte521",
-   35505
+   35809
   ],
   [
    "root/7ujMko0admin",
-   24636
+   24707
   ],
   [
    "root/e2008jl",
-   22565
+   22626
   ],
   [
    "administrator/",
@@ -283,102 +285,102 @@
   ],
   [
    "root/root",
-   20740
+   21211
   ],
   [
    "guest/123456",
-   17332
+   17646
+  ],
+  [
+   "888888/888888",
+   17331
   ],
   [
    "admin/admin",
-   16140
+   16697
   ],
   [
    "admin/gw1admin",
-   14716
+   14721
   ],
   [
    "admin/smcadmin",
-   14033
+   14044
   ],
   [
    "admin/qwerty",
-   12646
+   12731
   ],
   [
-   "root/password",
-   11010
-  ],
-  [
-   "root/hi3518",
-   10729
-  ],
-  [
-   "root/kopp",
-   10303
-  ],
-  [
-   "0/0",
-   8706
-  ],
-  [
-   "root/1111",
-   8457
-  ],
-  [
-   "admin/1234",
-   8417
+   "root/anko",
+   12484
   ],
   [
    "root/12341234",
-   8400
+   11650
   ],
   [
-   "root/system",
-   8220
+   "root/password",
+   10992
+  ],
+  [
+   "root/hi3518",
+   10930
+  ],
+  [
+   "root/kopp",
+   10287
   ],
   [
    "root/admin",
-   7656
+   8785
+  ],
+  [
+   "0/0",
+   8769
+  ],
+  [
+   "admin/1234",
+   8592
+  ],
+  [
+   "root/1111",
+   8460
+  ],
+  [
+   "root/system",
+   8304
+  ],
+  [
+   "admin/password",
+   7843
   ],
   [
    "support/support123",
-   7089
-  ],
-  [
-   "admin/GeNeXiS@19",
-   6435
-  ],
-  [
-   "root/xc3511",
-   6370
-  ],
-  [
-   "8ehomeasb/8ehomeasb",
-   6016
+   7200
   ],
   [
    "admin1/password",
-   5822
+   6754
   ],
   [
-   "TMAR#DLKT20060205/DLKT20060205",
-   5389
+   "root/xc3511",
+   6538
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 252,
-  "distinct_credentials": 1755,
-  "distinct_payload_urls": 347,
-  "events": 5127671,
-  "new_sources": 1887,
-  "shared_c2_hosts": 58,
-  "sources": 2361
+  "distinct_c2_hosts": 260,
+  "distinct_credentials": 1835,
+  "distinct_payload_urls": 355,
+  "events": 6087682,
+  "new_sources": 1968,
+  "shared_c2_hosts": 60,
+  "sources": 2455
  },
  "window": {
-  "days": 5,
+  "days": 6,
   "first_day": "2026-12-07",
-  "last_day": "2026-12-11",
+  "last_day": "2026-12-12",
   "week": "2026-W50"
  }
 }

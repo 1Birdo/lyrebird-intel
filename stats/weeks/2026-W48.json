@@ -54,7 +54,7 @@
   "delivered_sample": 58,
   "fetched_payload": 93,
   "ran_commands": 700,
-  "returned": 958,
+  "returned": 960,
   "tried_creds": 353
  },
  "samples": [
@@ -108,7 +108,7 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   72
+   73
   ],
   [
    "ZTE CPE",
@@ -120,11 +120,11 @@
   ],
   [
    "Huawei HG gateway",
-   37
+   36
   ],
   [
    "ISP-branded DSL gateway",
-   33
+   31
   ],
   [
    "IoT OEM default account",
@@ -136,7 +136,7 @@
   ],
   [
    "SMC Networks CPE",
-   19
+   20
   ],
   [
    "WordPress",
@@ -272,7 +272,7 @@
   ],
   [
    "root/",
-   28767
+   28768
   ],
   [
    "root/7ujMko0admin",
@@ -280,43 +280,43 @@
   ],
   [
    "root/root",
-   17669
+   17929
   ],
   [
    "supervisor/supervisor",
-   17135
+   17138
   ],
   [
    "admin/ho4uku6at",
-   15060
+   15062
   ],
   [
    "root/Zte521",
-   14837
+   14848
   ],
   [
    "admin/smcadmin",
-   14056
+   14070
   ],
   [
    "guest/123456",
-   12167
+   12455
   ],
   [
    "admin/admin",
-   11754
+   11780
   ],
   [
    "0/0",
-   8706
+   8769
   ],
   [
    "support/support123",
-   7221
+   7295
   ],
   [
    "cuadmin/cu@Hnunicom",
-   6499
+   6497
   ],
   [
    "root/xc3511",
@@ -328,23 +328,23 @@
   ],
   [
    "admin/88888888",
-   5086
+   5099
   ],
   [
    "cht/chtsgpon",
-   4569
+   4598
   ],
   [
    "666666/666666",
-   3921
+   3922
   ],
   [
    "support/support",
-   3886
+   3892
   ],
   [
    "root/hi3518",
-   3201
+   3226
   ],
   [
    "Administrator/",
@@ -352,11 +352,11 @@
   ],
   [
    "guest/guest",
-   2758
+   2757
   ],
   [
    "root/adminpass",
-   2699
+   2697
   ],
   [
    "\\\\/",
@@ -369,7 +369,7 @@
  ],
  "totals": {
   "distinct_c2_hosts": 226,
-  "distinct_credentials": 1331,
+  "distinct_credentials": 1326,
   "distinct_payload_urls": 340,
   "events": 2262943,
   "new_sources": 1565,
