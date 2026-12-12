@@ -63,16 +63,17 @@
  ],
  "funnel": {
   "connected": 3252,
-  "delivered_sample": 123,
+  "delivered_sample": 124,
   "fetched_payload": 202,
   "ran_commands": 1361,
-  "returned": 1918,
+  "returned": 1919,
   "tried_creds": 807
  },
  "samples": [
   "02d41e4e662507bc5e9e5490c7e80c9b860d9a75723489944556d6a0e486c854",
   "031443f0c0d7c9aaf10b55ca2efdeb5b6d3790d6985bc0a3e23cb95c564df6a9",
   "047a8afc6f0bd6d81fa0c1c86076b0c3d68c35371e38d2eec8d5dde3dc7f6f24",
+  "05d006d46449ad8cf4bdf483a954380eaee14b988a1e9095b936f63d4a01c63d",
   "0a57c6be6bcc2b873f0279f9c80c3858ea877daeb5e616e92b61b2f979c04886",
   "13d48b1211fccf32107561db348408061239d14354da871d51d50652e5f21cd6",
   "1b2cc35c0bab6a4dd03748f6a1c23ae6297ed13690df04653a4c96d22b7823fb",
@@ -166,7 +167,7 @@
   ],
   [
    "ZTE CPE",
-   104
+   106
   ],
   [
    "DrayTek router",
@@ -178,7 +179,7 @@
   ],
   [
    "ISP-branded DSL gateway",
-   59
+   56
   ],
   [
    "IoT OEM default account",
@@ -186,7 +187,7 @@
   ],
   [
    "firmware backdoor account",
-   50
+   49
   ],
   [
    "SMC Networks CPE",
@@ -330,67 +331,67 @@
   ],
   [
    "666666/666666",
-   54954
+   54957
   ],
   [
    "root/7ujMko0admin",
-   48616
+   48691
   ],
   [
    "root/",
-   32391
+   32406
   ],
   [
    "super/PhrQjGzk",
-   26899
+   26903
   ],
   [
    "root/root",
-   22422
+   22438
   ],
   [
    "root/Zte521",
-   18623
+   18664
   ],
   [
    "guest/123456",
-   18540
+   18533
   ],
   [
    "admin/admin",
-   17661
+   17694
   ],
   [
    "tech/tech",
-   16766
+   16819
   ],
   [
    "admin/gw1admin",
-   15041
+   15049
   ],
   [
    "root/vizxv",
-   14534
+   14549
   ],
   [
    "draytek/1234",
-   13571
+   13561
   ],
   [
    "root/xc3511",
-   11658
+   11688
   ],
   [
    "supervisor/supervisor",
-   11248
+   11251
   ],
   [
    "root/1111",
-   10697
+   10704
   ],
   [
    "root/20080826",
-   8940
+   8930
   ],
   [
    "0/0",
@@ -398,7 +399,7 @@
   ],
   [
    "cunmgadmin/cunmgadmin",
-   8495
+   8504
   ],
   [
    "support/support123",
@@ -406,29 +407,29 @@
   ],
   [
    "admin/12345678",
-   7415
+   7418
   ],
   [
    "root/system",
-   7386
+   7389
   ],
   [
    "1234/1234",
-   6999
+   6998
   ],
   [
    "user/1234",
-   6735
+   6733
   ],
   [
    "localadmin/localadmin",
-   6676
+   6677
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 307,
-  "distinct_credentials": 2278,
-  "distinct_payload_urls": 445,
+  "distinct_c2_hosts": 308,
+  "distinct_credentials": 2274,
+  "distinct_payload_urls": 446,
   "events": 10013492,
   "new_sources": 2983,
   "shared_c2_hosts": 98,
