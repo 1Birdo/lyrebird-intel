@@ -82,11 +82,11 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   62
+   61
   ],
   [
    "ZTE CPE",
-   46
+   47
   ],
   [
    "DrayTek router",
@@ -238,7 +238,7 @@
  "top_credentials": [
   [
    "root/7ujMko0admin",
-   28586
+   28587
   ],
   [
    "administrator/",
@@ -246,7 +246,7 @@
   ],
   [
    "root/root",
-   16890
+   16891
   ],
   [
    "admin/smcadmin",
@@ -254,15 +254,15 @@
   ],
   [
    "guest/123456",
-   12390
+   12383
   ],
   [
    "admin/admin",
-   10515
+   10533
   ],
   [
    "root/Zte521",
-   10335
+   10346
   ],
   [
    "supervisor/supervisor",
@@ -278,19 +278,19 @@
   ],
   [
    "root/xc3511",
-   4879
+   4880
   ],
   [
    "cht/chtsgpon",
-   4473
+   4503
   ],
   [
    "support/support",
-   3837
+   3844
   ],
   [
    "root/hi3518",
-   3014
+   3037
   ],
   [
    "localadmin/localadmin",
@@ -306,11 +306,11 @@
   ],
   [
    "666666/666666",
-   2552
+   2554
   ],
   [
    "guest/guest",
-   2447
+   2448
   ],
   [
    "\\\\/",
@@ -330,7 +330,7 @@
   ],
   [
    "ftp_test/ftp_test",
-   1895
+   1956
   ],
   [
    "root/12345",
@@ -339,7 +339,7 @@
  ],
  "totals": {
   "distinct_c2_hosts": 203,
-  "distinct_credentials": 1030,
+  "distinct_credentials": 1034,
   "distinct_payload_urls": 293,
   "events": 1127588,
   "new_sources": 1074,
