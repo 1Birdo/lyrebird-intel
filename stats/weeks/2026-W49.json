@@ -66,7 +66,7 @@
   "delivered_sample": 125,
   "fetched_payload": 201,
   "ran_commands": 1359,
-  "returned": 1908,
+  "returned": 1909,
   "tried_creds": 809
  },
  "samples": [
@@ -173,20 +173,20 @@
    80
   ],
   [
-   "ISP-branded DSL gateway",
-   55
-  ],
-  [
    "IoT OEM default account",
    55
   ],
   [
+   "ISP-branded DSL gateway",
+   54
+  ],
+  [
    "firmware backdoor account",
-   48
+   49
   ],
   [
    "SMC Networks CPE",
-   24
+   23
   ],
   [
    "WordPress",
@@ -326,108 +326,108 @@
   ],
   [
    "666666/666666",
-   54937
+   54941
   ],
   [
    "root/7ujMko0admin",
-   48705
+   48714
   ],
   [
    "root/",
-   32435
+   32455
   ],
   [
    "super/PhrQjGzk",
-   26932
+   26939
   ],
   [
    "root/root",
-   23214
+   23306
   ],
   [
    "root/Zte521",
-   18551
+   18612
   ],
   [
    "guest/123456",
-   17474
+   17557
   ],
   [
    "tech/tech",
-   16859
+   16865
   ],
   [
    "admin/admin",
-   16378
+   16405
   ],
   [
    "admin/gw1admin",
-   15055
+   15059
   ],
   [
    "root/vizxv",
-   14465
+   14466
   ],
   [
    "draytek/1234",
-   13525
+   13531
   ],
   [
    "supervisor/supervisor",
-   11163
+   11167
   ],
   [
    "root/xc3511",
-   11154
+   11159
   ],
   [
    "root/1111",
-   10679
+   10685
   ],
   [
    "root/20080826",
-   8940
+   8943
   ],
   [
    "0/0",
-   8796
+   8859
   ],
   [
    "cunmgadmin/cunmgadmin",
-   8495
+   8505
   ],
   [
    "support/support123",
-   7879
+   7899
   ],
   [
    "root/system",
-   7517
+   7549
   ],
   [
    "admin/12345678",
-   7398
+   7400
   ],
   [
    "1234/1234",
-   7008
+   7011
   ],
   [
    "user/1234",
-   6703
+   6704
   ],
   [
    "ubnt/ubnt",
-   6673
+   6694
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 306,
-  "distinct_credentials": 2230,
-  "distinct_payload_urls": 441,
+  "distinct_c2_hosts": 308,
+  "distinct_credentials": 2238,
+  "distinct_payload_urls": 443,
   "events": 10013492,
   "new_sources": 3075,
-  "shared_c2_hosts": 95,
+  "shared_c2_hosts": 96,
   "sources": 3252
  },
  "window": {
