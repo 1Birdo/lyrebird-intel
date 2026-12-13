@@ -46,7 +46,7 @@
   "delivered_sample": 35,
   "fetched_payload": 82,
   "ran_commands": 494,
-  "returned": 683,
+  "returned": 684,
   "tried_creds": 264
  },
  "samples": [
@@ -82,7 +82,7 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   62
+   61
   ],
   [
    "ZTE CPE",
@@ -246,7 +246,7 @@
   ],
   [
    "root/root",
-   16890
+   16892
   ],
   [
    "admin/smcadmin",
@@ -258,11 +258,11 @@
   ],
   [
    "admin/admin",
-   10551
+   10578
   ],
   [
    "root/Zte521",
-   10356
+   10367
   ],
   [
    "supervisor/supervisor",
@@ -270,7 +270,7 @@
   ],
   [
    "0/0",
-   8742
+   8774
   ],
   [
    "support/support123",
@@ -282,15 +282,15 @@
   ],
   [
    "cht/chtsgpon",
-   4535
+   4568
   ],
   [
    "support/support",
-   3844
+   3852
   ],
   [
    "root/hi3518",
-   3053
+   3074
   ],
   [
    "localadmin/localadmin",
@@ -322,7 +322,7 @@
   ],
   [
    "admin/123456789",
-   2177
+   2176
   ],
   [
    "root/anko",
@@ -330,20 +330,20 @@
   ],
   [
    "ftp_test/ftp_test",
-   2019
+   2052
   ],
   [
    "root/12345",
-   1881
+   1883
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 204,
-  "distinct_credentials": 1036,
-  "distinct_payload_urls": 294,
+  "distinct_c2_hosts": 205,
+  "distinct_credentials": 1033,
+  "distinct_payload_urls": 296,
   "events": 1127588,
   "new_sources": 1074,
-  "shared_c2_hosts": 65,
+  "shared_c2_hosts": 66,
   "sources": 1074
  },
  "window": {
