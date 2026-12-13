@@ -22,7 +22,7 @@
   "delivered_sample": 20,
   "fetched_payload": 64,
   "ran_commands": 283,
-  "returned": 394,
+  "returned": 395,
   "tried_creds": 158
  },
  "samples": [
@@ -42,11 +42,11 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   52
+   53
   ],
   [
    "GPON/ONT fibre terminal",
-   48
+   47
   ],
   [
    "ZTE CPE",
@@ -62,11 +62,11 @@
   ],
   [
    "IoT OEM default account",
-   19
+   20
   ],
   [
    "ISP-branded DSL gateway",
-   17
+   19
   ],
   [
    "SMC Networks CPE",
@@ -194,11 +194,11 @@
  "top_credentials": [
   [
    "root/7ujMko0admin",
-   24645
+   24646
   ],
   [
    "root/root",
-   16272
+   16290
   ],
   [
    "admin/smcadmin",
@@ -206,47 +206,47 @@
   ],
   [
    "guest/123456",
-   11268
+   11302
   ],
   [
    "supervisor/supervisor",
-   9755
+   9749
   ],
   [
    "0/0",
-   8733
+   8795
   ],
   [
    "admin/admin",
-   8293
+   8316
   ],
   [
    "support/support123",
-   6655
+   6667
   ],
   [
    "root/Zte521",
-   6102
+   6114
   ],
   [
    "cht/chtsgpon",
-   4567
+   4607
   ],
   [
    "root/xc3511",
-   4296
+   4298
   ],
   [
    "support/support",
-   3657
+   3663
   ],
   [
    "root/hi3518",
-   2918
+   2938
   ],
   [
    "666666/666666",
-   2489
+   2490
   ],
   [
    "admin/123456789",
@@ -258,15 +258,15 @@
   ],
   [
    "guest/guest",
-   1838
+   1840
+  ],
+  [
+   "root/123456",
+   1756
   ],
   [
    "root/anko",
    1754
-  ],
-  [
-   "root/123456",
-   1739
   ],
   [
    "cuadmin/cu@Hnunicom",
@@ -274,19 +274,19 @@
   ],
   [
    "admin/88888888",
-   1445
+   1458
   ],
   [
    "root/system",
-   1376
+   1388
   ],
   [
    "e8ehome/e8ehome",
-   1360
+   1374
   ],
   [
    "support/1234",
-   1340
+   1346
   ],
   [
    "root/888888",
@@ -295,7 +295,7 @@
  ],
  "totals": {
   "distinct_c2_hosts": 179,
-  "distinct_credentials": 797,
+  "distinct_credentials": 804,
   "distinct_payload_urls": 257,
   "events": 473674,
   "new_sources": 592,
