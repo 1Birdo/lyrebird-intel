@@ -63,10 +63,10 @@
  ],
  "funnel": {
   "connected": 3252,
-  "delivered_sample": 124,
+  "delivered_sample": 125,
   "fetched_payload": 202,
   "ran_commands": 1363,
-  "returned": 1921,
+  "returned": 1924,
   "tried_creds": 807
  },
  "samples": [
@@ -91,6 +91,7 @@
   "53dbdaebe0ae6b5009a32ab854fc82c8bbe53f742c2d3a318315d1cddd4f6f9c",
   "54e82510d59a5187d53b8e4e9b508377e7ebab0477b4503f717365c81a4214a5",
   "5cbf4143204a5290ccf0abbd65ac8b36f8bba1204f364aff7a7ff0fd99c313a2",
+  "5d0cf1a6aa74e6990ded53578098b62184d17ad0d1b74c9af92fb9740c74374f",
   "64b15ef05ec799cdc5e77eab3d5946119af5cdcc7660d52432fa81143eaba50f",
   "6586d8f06a628474496487dc337b3babe54b6209275cc390a9d3b46921a53210",
   "65a154b5c494bc7ea01447edb6da517aa79767b32443af79f8f12b1d796049a8",
@@ -175,11 +176,11 @@
   ],
   [
    "Huawei HG gateway",
-   82
+   83
   ],
   [
    "ISP-branded DSL gateway",
-   58
+   59
   ],
   [
    "IoT OEM default account",
@@ -191,7 +192,7 @@
   ],
   [
    "SMC Networks CPE",
-   24
+   22
   ],
   [
    "WordPress",
@@ -264,6 +265,10 @@
    8
   ],
   [
+   "196.190.69.149",
+   8
+  ],
+  [
    "203.101.186.52",
    8
   ],
@@ -318,10 +323,6 @@
   [
    "27.44.145.107",
    5
-  ],
-  [
-   "42.229.80.85",
-   5
   ]
  ],
  "top_credentials": [
@@ -331,27 +332,27 @@
   ],
   [
    "666666/666666",
-   54959
+   54944
   ],
   [
    "root/7ujMko0admin",
-   48704
+   48709
   ],
   [
    "root/",
-   32420
+   32440
   ],
   [
    "super/PhrQjGzk",
-   26909
+   26923
   ],
   [
    "root/root",
-   22453
+   23689
   ],
   [
    "root/Zte521",
-   18711
+   18738
   ],
   [
    "guest/123456",
@@ -359,63 +360,63 @@
   ],
   [
    "admin/admin",
-   17720
+   17767
   ],
   [
    "tech/tech",
-   16836
+   16845
   ],
   [
    "admin/gw1admin",
-   15049
+   15061
   ],
   [
    "root/vizxv",
-   14542
+   14533
   ],
   [
    "draytek/1234",
-   13567
+   13568
   ],
   [
    "root/xc3511",
-   11691
+   11697
   ],
   [
    "supervisor/supervisor",
-   11253
+   11254
   ],
   [
    "root/1111",
-   10710
+   10711
   ],
   [
    "root/20080826",
-   8944
+   8937
   ],
   [
    "0/0",
-   8743
+   8775
   ],
   [
    "cunmgadmin/cunmgadmin",
-   8512
+   8496
   ],
   [
    "support/support123",
-   8430
-  ],
-  [
-   "admin/12345678",
-   7416
+   8433
   ],
   [
    "root/system",
-   7396
+   7458
+  ],
+  [
+   "admin/12345678",
+   7420
   ],
   [
    "1234/1234",
-   7006
+   7007
   ],
   [
    "user/1234",
@@ -423,16 +424,16 @@
   ],
   [
    "localadmin/localadmin",
-   6678
+   6681
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 311,
-  "distinct_credentials": 2284,
-  "distinct_payload_urls": 451,
+  "distinct_c2_hosts": 319,
+  "distinct_credentials": 2274,
+  "distinct_payload_urls": 463,
   "events": 10013492,
   "new_sources": 2983,
-  "shared_c2_hosts": 98,
+  "shared_c2_hosts": 101,
   "sources": 3252
  },
  "window": {
