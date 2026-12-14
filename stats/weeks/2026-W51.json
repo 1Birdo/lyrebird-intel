@@ -1,0 +1,271 @@
+{
+ "cves": [],
+ "funnel": {
+  "connected": 38,
+  "delivered_sample": 1,
+  "fetched_payload": 26,
+  "ran_commands": 28,
+  "returned": 37,
+  "tried_creds": 31
+ },
+ "samples": [
+  "6deebde48165ec4f0d28569df0a077ac5644b8f23f690352ab6615f1b3becbf8"
+ ],
+ "targets": [
+  [
+   "DVR / IP camera (OEM default)",
+   25
+  ],
+  [
+   "GPON/ONT fibre terminal",
+   24
+  ],
+  [
+   "Huawei HG gateway",
+   18
+  ],
+  [
+   "ZTE CPE",
+   17
+  ],
+  [
+   "DrayTek router",
+   14
+  ],
+  [
+   "IoT OEM default account",
+   11
+  ],
+  [
+   "firmware backdoor account",
+   10
+  ],
+  [
+   "ISP-branded DSL gateway",
+   5
+  ],
+  [
+   "SMC Networks CPE",
+   4
+  ]
+ ],
+ "top_c2_hosts": [
+  [
+   "180.157.47.122",
+   3
+  ],
+  [
+   "210.208.110.172",
+   3
+  ],
+  [
+   "102.53.46.234",
+   2
+  ],
+  [
+   "105.224.33.129",
+   2
+  ],
+  [
+   "112.240.173.168",
+   2
+  ],
+  [
+   "115.46.230.80",
+   2
+  ],
+  [
+   "115.49.208.130",
+   2
+  ],
+  [
+   "115.56.114.40",
+   2
+  ],
+  [
+   "115.57.13.189",
+   2
+  ],
+  [
+   "115.63.201.225",
+   2
+  ],
+  [
+   "119.180.63.124",
+   2
+  ],
+  [
+   "123.13.24.22",
+   2
+  ],
+  [
+   "123.8.81.51",
+   2
+  ],
+  [
+   "140.255.227.0",
+   2
+  ],
+  [
+   "176.74.107.155",
+   2
+  ],
+  [
+   "180.190.189.204",
+   2
+  ],
+  [
+   "182.127.160.196",
+   2
+  ],
+  [
+   "182.127.85.160",
+   2
+  ],
+  [
+   "196.189.132.118",
+   2
+  ],
+  [
+   "221.15.20.107",
+   2
+  ],
+  [
+   "27.219.116.130",
+   2
+  ],
+  [
+   "39.71.162.202",
+   2
+  ],
+  [
+   "42.177.239.203",
+   2
+  ],
+  [
+   "91.240.165.44",
+   2
+  ],
+  [
+   "103.68.95.197",
+   1
+  ]
+ ],
+ "top_credentials": [
+  [
+   "guest/123456",
+   11437
+  ],
+  [
+   "root/root",
+   11347
+  ],
+  [
+   "root/Zte521",
+   9200
+  ],
+  [
+   "admin/1234",
+   8206
+  ],
+  [
+   "root/hi3518",
+   8110
+  ],
+  [
+   "admin/admin",
+   7339
+  ],
+  [
+   "support/support123",
+   4872
+  ],
+  [
+   "cht/chtsgpon",
+   4231
+  ],
+  [
+   "root/admin",
+   3686
+  ],
+  [
+   "root/666666",
+   3045
+  ],
+  [
+   "root/",
+   2891
+  ],
+  [
+   "root/xc3511",
+   2693
+  ],
+  [
+   "root/system",
+   2265
+  ],
+  [
+   "admin1/password",
+   2242
+  ],
+  [
+   "0/0",
+   2049
+  ],
+  [
+   "admin/1111",
+   1943
+  ],
+  [
+   "guest/guest",
+   1764
+  ],
+  [
+   "root/7ujMko0admin",
+   1706
+  ],
+  [
+   "root/123456",
+   1667
+  ],
+  [
+   "root/vertex25ektks123",
+   1346
+  ],
+  [
+   "8ehomeasb/8ehomeasb",
+   1318
+  ],
+  [
+   "root/TeleCom_1234",
+   1150
+  ],
+  [
+   "admin/88888888",
+   1148
+  ],
+  [
+   "support/support",
+   1063
+  ],
+  [
+   "root/2010vesta",
+   1016
+  ]
+ ],
+ "totals": {
+  "distinct_c2_hosts": 108,
+  "distinct_credentials": 255,
+  "distinct_payload_urls": 163,
+  "events": 5116,
+  "new_sources": 1,
+  "shared_c2_hosts": 24,
+  "sources": 38
+ },
+ "window": {
+  "days": 1,
+  "first_day": "2026-12-14",
+  "last_day": "2026-12-14",
+  "week": "2026-W51"
+ }
+}
