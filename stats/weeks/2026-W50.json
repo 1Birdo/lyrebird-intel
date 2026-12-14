@@ -60,10 +60,10 @@
  "funnel": {
   "connected": 3266,
   "delivered_sample": 125,
-  "fetched_payload": 145,
-  "ran_commands": 1284,
-  "returned": 1935,
-  "tried_creds": 774
+  "fetched_payload": 146,
+  "ran_commands": 1287,
+  "returned": 1940,
+  "tried_creds": 775
  },
  "samples": [
   "03020da191e12bf57efdf02b0b4e59f2c2ce47342768057b424149bdb7ba654d",
@@ -81,6 +81,7 @@
   "4ececd3dbb1d445788f3b859da9a5e61ee183413fdb005ffd4d38270f4282252",
   "58d4e4437a2b1c908996e0c48cfcaf4f85932891238b53e214dcf68551182e7c",
   "5d0cf1a6aa74e6990ded53578098b62184d17ad0d1b74c9af92fb9740c74374f",
+  "606c2d9019f86d0efd22766fe7cd3c1e3702be5d886283d7514ef4939c7cff4d",
   "6586d8f06a628474496487dc337b3babe54b6209275cc390a9d3b46921a53210",
   "6b0bda29199b512da1b01e6f641aa732de999f65ecc655057f2b0b683c24b44f",
   "6deebde48165ec4f0d28569df0a077ac5644b8f23f690352ab6615f1b3becbf8",
@@ -160,7 +161,7 @@
   ],
   [
    "ZTE CPE",
-   81
+   82
   ],
   [
    "Huawei HG gateway",
@@ -172,11 +173,11 @@
   ],
   [
    "firmware backdoor account",
-   51
+   50
   ],
   [
    "ISP-branded DSL gateway",
-   44
+   43
   ],
   [
    "SMC Networks CPE",
@@ -324,95 +325,95 @@
   ],
   [
    "root/Zte521",
-   39285
+   39507
   ],
   [
    "root/7ujMko0admin",
-   25304
+   25360
   ],
   [
    "root/e2008jl",
-   23178
+   23202
   ],
   [
    "root/root",
-   22870
+   23200
   ],
   [
    "888888/888888",
-   19049
+   19154
   ],
   [
    "admin/admin",
-   18420
+   18683
   ],
   [
    "guest/123456",
-   17262
+   17571
   ],
   [
    "admin/gw1admin",
-   14813
+   14820
   ],
   [
    "admin/smcadmin",
-   14304
-  ],
-  [
-   "admin/qwerty",
-   13565
+   14310
   ],
   [
    "root/admin",
-   13174
+   13637
+  ],
+  [
+   "admin/qwerty",
+   13623
   ],
   [
    "root/anko",
-   12701
+   12727
   ],
   [
    "root/12341234",
-   12259
+   12289
   ],
   [
    "root/hi3518",
-   12169
+   12226
   ],
   [
    "root/password",
-   11539
+   11633
   ],
   [
    "root/",
-   11149
+   11463
   ],
   [
    "guest/guest",
-   10923
+   10991
   ],
   [
    "root/54321",
-   10870
+   10915
   ],
   [
    "admin/1234",
-   10694
+   10720
   ],
   [
    "root/kopp",
-   10390
+   10397
   ],
   [
    "root/system",
-   9777
+   9929
   ],
   [
    "admin1/password",
-   9416
+   9674
   ],
   [
    "0/0",
-   8893
+   8957
   ],
   [
    "root/1111",
@@ -420,12 +421,12 @@
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 320,
-  "distinct_credentials": 2202,
-  "distinct_payload_urls": 461,
+  "distinct_c2_hosts": 326,
+  "distinct_credentials": 2217,
+  "distinct_payload_urls": 474,
   "events": 8370790,
   "new_sources": 2779,
-  "shared_c2_hosts": 75,
+  "shared_c2_hosts": 76,
   "sources": 3266
  },
  "window": {

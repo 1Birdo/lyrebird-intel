@@ -66,7 +66,7 @@
   "delivered_sample": 125,
   "fetched_payload": 200,
   "ran_commands": 1352,
-  "returned": 1896,
+  "returned": 1902,
   "tried_creds": 806
  },
  "samples": [
@@ -155,31 +155,31 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   147
+   148
   ],
   [
    "GPON/ONT fibre terminal",
-   143
+   144
   ],
   [
    "ZTE CPE",
-   98
+   97
+  ],
+  [
+   "DrayTek router",
+   81
   ],
   [
    "Huawei HG gateway",
    81
   ],
   [
-   "DrayTek router",
-   80
-  ],
-  [
    "IoT OEM default account",
-   54
+   56
   ],
   [
    "ISP-branded DSL gateway",
-   53
+   51
   ],
   [
    "firmware backdoor account",
@@ -327,47 +327,47 @@
   ],
   [
    "666666/666666",
-   54078
+   54088
   ],
   [
    "root/7ujMko0admin",
-   48645
+   48678
   ],
   [
    "root/",
-   32414
+   32420
   ],
   [
    "super/PhrQjGzk",
-   26952
+   26955
   ],
   [
    "root/root",
-   23084
+   23408
   ],
   [
    "guest/123456",
-   18150
+   18458
   ],
   [
    "root/Zte521",
-   17100
+   17115
   ],
   [
    "tech/tech",
-   16860
+   16875
   ],
   [
    "admin/admin",
-   15546
+   15569
   ],
   [
    "admin/gw1admin",
-   15055
+   15058
   ],
   [
    "root/vizxv",
-   14243
+   14249
   ],
   [
    "draytek/1234",
@@ -375,23 +375,23 @@
   ],
   [
    "root/xc3511",
-   10757
+   10763
   ],
   [
    "root/1111",
-   10493
+   10494
   ],
   [
    "supervisor/supervisor",
    9660
   ],
   [
-   "root/20080826",
-   8950
+   "0/0",
+   8958
   ],
   [
-   "0/0",
-   8894
+   "root/20080826",
+   8955
   ],
   [
    "cunmgadmin/cunmgadmin",
@@ -399,33 +399,33 @@
   ],
   [
    "support/support123",
-   8059
+   8155
   ],
   [
    "root/system",
-   7691
+   7812
   ],
   [
    "admin/12345678",
-   7132
+   7134
   ],
   [
    "1234/1234",
-   7016
+   7017
   ],
   [
    "user/1234",
-   6683
+   6686
   ],
   [
    "ubnt/ubnt",
-   6615
+   6617
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 300,
-  "distinct_credentials": 2213,
-  "distinct_payload_urls": 430,
+  "distinct_c2_hosts": 301,
+  "distinct_credentials": 2225,
+  "distinct_payload_urls": 431,
   "events": 10013492,
   "new_sources": 3252,
   "shared_c2_hosts": 91,
