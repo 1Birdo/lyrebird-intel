@@ -59,11 +59,11 @@
  ],
  "funnel": {
   "connected": 3266,
-  "delivered_sample": 128,
-  "fetched_payload": 146,
-  "ran_commands": 1289,
-  "returned": 1937,
-  "tried_creds": 778
+  "delivered_sample": 125,
+  "fetched_payload": 145,
+  "ran_commands": 1284,
+  "returned": 1931,
+  "tried_creds": 774
  },
  "samples": [
   "03020da191e12bf57efdf02b0b4e59f2c2ce47342768057b424149bdb7ba654d",
@@ -146,27 +146,27 @@
   ],
   [
    "DVR / IP camera (OEM default)",
-   129
+   130
   ],
   [
    "GPON/ONT fibre terminal",
-   125
+   126
   ],
   [
    "ZTE CPE",
-   84
+   81
   ],
   [
    "DrayTek router",
-   79
+   80
   ],
   [
    "Huawei HG gateway",
-   75
+   78
   ],
   [
    "IoT OEM default account",
-   54
+   53
   ],
   [
    "firmware backdoor account",
@@ -174,11 +174,11 @@
   ],
   [
    "ISP-branded DSL gateway",
-   41
+   43
   ],
   [
    "SMC Networks CPE",
-   20
+   18
   ],
   [
    "WordPress",
@@ -322,107 +322,107 @@
   ],
   [
    "root/Zte521",
-   40513
+   39094
   ],
   [
    "root/7ujMko0admin",
-   25324
-  ],
-  [
-   "root/root",
-   23183
+   25265
   ],
   [
    "root/e2008jl",
-   23165
+   23161
+  ],
+  [
+   "root/root",
+   22613
   ],
   [
    "888888/888888",
-   18640
+   18860
   ],
   [
    "admin/admin",
-   18482
+   18116
   ],
   [
    "guest/123456",
-   16815
+   16971
   ],
   [
    "admin/gw1admin",
-   14808
+   14805
   ],
   [
    "admin/smcadmin",
-   14306
+   14290
   ],
   [
    "admin/qwerty",
-   13363
-  ],
-  [
-   "root/anko",
-   12599
+   13461
   ],
   [
    "root/admin",
-   12265
+   12716
   ],
   [
-   "root/hi3518",
-   12226
+   "root/anko",
+   12647
   ],
   [
    "root/12341234",
-   12041
+   12216
+  ],
+  [
+   "root/hi3518",
+   12104
   ],
   [
    "root/password",
-   11367
+   11420
   ],
   [
    "guest/guest",
-   10794
-  ],
-  [
-   "root/54321",
-   10769
+   10860
   ],
   [
    "root/",
-   10503
+   10845
+  ],
+  [
+   "root/54321",
+   10842
   ],
   [
    "admin/1234",
-   10445
+   10652
   ],
   [
    "root/kopp",
-   10381
+   10388
   ],
   [
    "root/system",
-   9591
-  ],
-  [
-   "0/0",
-   8924
+   9671
   ],
   [
    "admin1/password",
-   8868
+   9179
+  ],
+  [
+   "0/0",
+   8829
   ],
   [
    "root/1111",
-   8473
+   8471
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 321,
-  "distinct_credentials": 2226,
-  "distinct_payload_urls": 458,
+  "distinct_c2_hosts": 318,
+  "distinct_credentials": 2202,
+  "distinct_payload_urls": 457,
   "events": 8370790,
-  "new_sources": 2732,
+  "new_sources": 2779,
   "shared_c2_hosts": 75,
   "sources": 3266
  },
