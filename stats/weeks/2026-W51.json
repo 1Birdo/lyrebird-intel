@@ -2,18 +2,26 @@
  "cves": [
   {
    "cve": "CVE-2021-35394",
-   "sources": 52
+   "sources": 70
   },
   {
    "cve": "CVE-2017-0144",
-   "sources": 28
+   "sources": 42
   },
   {
    "cve": "CVE-2022-0543",
    "sources": 3
   },
   {
+   "cve": "CVE-2016-20016",
+   "sources": 1
+  },
+  {
    "cve": "CVE-2016-6277",
+   "sources": 1
+  },
+  {
+   "cve": "CVE-2017-17215",
    "sources": 1
   },
   {
@@ -22,19 +30,21 @@
   }
  ],
  "funnel": {
-  "connected": 341,
-  "delivered_sample": 12,
-  "fetched_payload": 38,
-  "ran_commands": 137,
-  "returned": 241,
-  "tried_creds": 105
+  "connected": 510,
+  "delivered_sample": 16,
+  "fetched_payload": 45,
+  "ran_commands": 192,
+  "returned": 341,
+  "tried_creds": 150
  },
  "samples": [
   "03020da191e12bf57efdf02b0b4e59f2c2ce47342768057b424149bdb7ba654d",
   "3486effc960acb21bff812e7c31c49e0fdc825c442de43693dacd73286305cc5",
+  "3938bbc8f295620a4af18c31749f61545fdb70a03d0f7748d2275b8b5326fefc",
   "3d46c32c22fb7e45d03f5b84bc17a15a930ee6cc1983a23166769cc10de4b277",
   "486d9affb60dbb0063b03d8e23a6ccf6364ce203dc3a9f56f20e750eb41ecade",
   "4ececd3dbb1d445788f3b859da9a5e61ee183413fdb005ffd4d38270f4282252",
+  "606c2d9019f86d0efd22766fe7cd3c1e3702be5d886283d7514ef4939c7cff4d",
   "6deebde48165ec4f0d28569df0a077ac5644b8f23f690352ab6615f1b3becbf8",
   "7b915f96d672a265ef0ec0a8f8ab971815611142152d26d959fb7f546b46e4bf",
   "83db3c9fccd35780dda8f30ea780aefb24af2f3ebdeecb0692549c5e89268ff7",
@@ -45,24 +55,25 @@
   "a9fac398a8bc220f1ae88cbf80c130cbb279e51ee9378b7c5326dcc7008b5f5a",
   "bc36e729c6463e7120677c0d59b9d793401b320520201043048577d4d94cee28",
   "d515b78dcc76a0345a7d56b68e147baa62cd25c8a08413c3d3d9d9f33f643e25",
+  "d844abcf0aeac0ca9bf79e8a504ea97f22d9c2e4c010e2da6a46a4c2743c5bb9",
   "e34396228024a94990d5a41ed7ab0f8e60972b7186fecf594eede40b7b4ff1f5",
   "ea66986c22b11851d150829053c4b9d8d62c55a8c68d3d2aaff3b45526527579"
  ],
  "targets": [
   [
    "embedded web server (boa/goform)",
-   52
+   71
   ],
   [
    "DVR / IP camera (OEM default)",
-   36
+   37
   ],
   [
    "GPON/ONT fibre terminal",
-   34
+   35
   ],
   [
-   "Huawei HG gateway",
+   "ZTE CPE",
    25
   ],
   [
@@ -70,24 +81,28 @@
    24
   ],
   [
-   "ZTE CPE",
+   "Huawei HG gateway",
    24
   ],
   [
    "IoT OEM default account",
-   17
+   16
   ],
   [
    "firmware backdoor account",
-   14
+   13
   ],
   [
    "ISP-branded DSL gateway",
-   11
+   10
   ],
   [
    "SMC Networks CPE",
-   4
+   3
+  ],
+  [
+   "WordPress",
+   2
   ],
   [
    "Hikvision / ONVIF camera",
@@ -97,6 +112,10 @@
  "top_c2_hosts": [
   [
    "112.240.173.168",
+   3
+  ],
+  [
+   "115.56.5.175",
    3
   ],
   [
@@ -129,10 +148,6 @@
   ],
   [
    "115.56.114.40",
-   2
-  ],
-  [
-   "115.56.5.175",
    2
   ],
   [
@@ -176,6 +191,10 @@
    2
   ],
   [
+   "182.127.36.217",
+   2
+  ],
+  [
    "182.127.85.160",
    2
   ],
@@ -190,122 +209,118 @@
   [
    "210.208.111.234",
    2
-  ],
-  [
-   "221.15.20.107",
-   2
   ]
  ],
  "top_credentials": [
   [
    "administrator/",
-   14090
+   20340
   ],
   [
    "root/root",
-   12221
+   12570
   ],
   [
    "guest/123456",
-   11894
+   12207
   ],
   [
    "root/Zte521",
-   10877
+   11161
   ],
   [
    "0/0",
-   8893
+   8957
   ],
   [
    "admin/1234",
-   8535
-  ],
-  [
-   "root/hi3518",
-   8229
+   8561
   ],
   [
    "admin/admin",
-   8203
+   8556
   ],
   [
-   "support/support123",
-   5081
+   "root/hi3518",
+   8286
   ],
   [
    "root/admin",
-   4979
+   5451
+  ],
+  [
+   "support/support123",
+   5182
   ],
   [
    "root/",
-   4680
+   5011
   ],
   [
    "cht/chtsgpon",
-   3758
+   3806
   ],
   [
    "root/666666",
-   3052
-  ],
-  [
-   "root/xc3511",
-   2913
+   3059
   ],
   [
    "admin1/password",
-   2795
+   3053
+  ],
+  [
+   "root/xc3511",
+   3013
   ],
   [
    "root/system",
-   2528
+   2678
   ],
   [
    "root/7ujMko0admin",
-   2272
+   2330
+  ],
+  [
+   "root/vertex25ektks123",
+   2131
+  ],
+  [
+   "support/support",
+   2086
   ],
   [
    "ftp_test/ftp_test",
    2001
   ],
   [
-   "admin/1111",
-   1961
-  ],
-  [
-   "support/support",
-   1951
-  ],
-  [
    "guest/guest",
-   1929
+   1997
   ],
   [
-   "root/vertex25ektks123",
-   1822
+   "admin/1111",
+   1964
   ],
   [
    "8ehomeasb/8ehomeasb",
-   1598
+   1659
   ],
   [
    "root/123456",
-   1549
+   1568
   ],
   [
    "root/TeleCom_1234",
-   1288
+   1285
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 146,
-  "distinct_credentials": 527,
-  "distinct_payload_urls": 216,
-  "events": 351681,
-  "new_sources": 200,
-  "shared_c2_hosts": 28,
-  "sources": 341
+  "distinct_c2_hosts": 157,
+  "distinct_credentials": 640,
+  "distinct_payload_urls": 234,
+  "events": 509894,
+  "new_sources": 323,
+  "shared_c2_hosts": 30,
+  "sources": 510
  },
  "window": {
   "days": 1,
