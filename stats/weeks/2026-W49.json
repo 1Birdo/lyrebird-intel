@@ -65,8 +65,8 @@
   "connected": 2809,
   "delivered_sample": 106,
   "fetched_payload": 184,
-  "ran_commands": 1175,
-  "returned": 1644,
+  "ran_commands": 1176,
+  "returned": 1650,
   "tried_creds": 720
  },
  "samples": [
@@ -144,15 +144,15 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   136
+   135
   ],
   [
    "GPON/ONT fibre terminal",
-   128
+   129
   ],
   [
    "ZTE CPE",
-   87
+   86
   ],
   [
    "DrayTek router",
@@ -163,20 +163,20 @@
    73
   ],
   [
-   "ISP-branded DSL gateway",
-   46
+   "firmware backdoor account",
+   47
   ],
   [
    "IoT OEM default account",
-   46
+   45
   ],
   [
-   "firmware backdoor account",
-   46
+   "ISP-branded DSL gateway",
+   44
   ],
   [
    "SMC Networks CPE",
-   21
+   19
   ],
   [
    "WordPress",
@@ -316,35 +316,35 @@
   ],
   [
    "root/7ujMko0admin",
-   48503
+   48423
   ],
   [
    "root/",
-   32305
+   32326
   ],
   [
    "super/PhrQjGzk",
-   26958
+   26955
   ],
   [
    "root/root",
-   21691
+   21712
   ],
   [
    "guest/123456",
-   16969
+   16965
   ],
   [
    "tech/tech",
-   16874
+   16877
   ],
   [
    "root/Zte521",
-   16009
+   16056
   ],
   [
    "admin/admin",
-   14737
+   14766
   ],
   [
    "root/vizxv",
@@ -352,27 +352,27 @@
   ],
   [
    "admin/gw1admin",
-   13605
+   13610
   ],
   [
    "draytek/1234",
-   13528
+   13529
   ],
   [
    "666666/666666",
-   13127
+   13132
   ],
   [
    "root/1111",
-   10453
+   10460
   ],
   [
    "supervisor/supervisor",
-   9631
+   9629
   ],
   [
    "0/0",
-   9042
+   9108
   ],
   [
    "root/20080826",
@@ -380,15 +380,15 @@
   ],
   [
    "root/xc3511",
-   8492
+   8496
   ],
   [
    "cunmgadmin/cunmgadmin",
-   8448
+   8426
   ],
   [
    "root/system",
-   7809
+   7816
   ],
   [
    "support/support123",
@@ -396,28 +396,28 @@
   ],
   [
    "admin/12345678",
-   7076
+   7078
   ],
   [
    "1234/1234",
-   6960
+   6962
   ],
   [
    "user/1234",
-   6645
+   6644
   ],
   [
    "admin/54321",
-   6426
+   6416
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 275,
-  "distinct_credentials": 2028,
-  "distinct_payload_urls": 397,
+  "distinct_c2_hosts": 278,
+  "distinct_credentials": 2000,
+  "distinct_payload_urls": 402,
   "events": 8735997,
   "new_sources": 2809,
-  "shared_c2_hosts": 86,
+  "shared_c2_hosts": 87,
   "sources": 2809
  },
  "window": {
