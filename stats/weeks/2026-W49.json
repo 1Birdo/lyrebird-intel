@@ -65,8 +65,8 @@
   "connected": 3252,
   "delivered_sample": 125,
   "fetched_payload": 200,
-  "ran_commands": 1352,
-  "returned": 1902,
+  "ran_commands": 1354,
+  "returned": 1903,
   "tried_creds": 806
  },
  "samples": [
@@ -166,20 +166,20 @@
    97
   ],
   [
-   "DrayTek router",
-   81
-  ],
-  [
    "Huawei HG gateway",
    81
   ],
   [
+   "DrayTek router",
+   80
+  ],
+  [
    "IoT OEM default account",
-   56
+   54
   ],
   [
    "ISP-branded DSL gateway",
-   51
+   52
   ],
   [
    "firmware backdoor account",
@@ -187,7 +187,7 @@
   ],
   [
    "SMC Networks CPE",
-   21
+   20
   ],
   [
    "WordPress",
@@ -327,83 +327,83 @@
   ],
   [
    "666666/666666",
-   54088
+   54086
   ],
   [
    "root/7ujMko0admin",
-   48678
+   48604
   ],
   [
    "root/",
-   32420
+   32434
   ],
   [
    "super/PhrQjGzk",
-   26955
+   26956
   ],
   [
    "root/root",
-   23408
+   23753
   ],
   [
    "guest/123456",
-   18458
+   18781
   ],
   [
    "root/Zte521",
-   17115
+   17127
   ],
   [
    "tech/tech",
-   16875
+   16884
   ],
   [
    "admin/admin",
-   15569
+   15584
   ],
   [
    "admin/gw1admin",
-   15058
+   15059
   ],
   [
    "root/vizxv",
-   14249
+   14254
   ],
   [
    "draytek/1234",
-   13536
+   13537
   ],
   [
    "root/xc3511",
-   10763
+   10767
   ],
   [
    "root/1111",
-   10494
+   10492
   ],
   [
    "supervisor/supervisor",
-   9660
+   9661
   ],
   [
    "0/0",
-   8958
+   9024
   ],
   [
    "root/20080826",
-   8955
+   8959
   ],
   [
    "cunmgadmin/cunmgadmin",
-   8479
+   8470
   ],
   [
    "support/support123",
-   8155
+   8272
   ],
   [
    "root/system",
-   7812
+   7938
   ],
   [
    "admin/12345678",
@@ -415,20 +415,20 @@
   ],
   [
    "user/1234",
-   6686
+   6688
   ],
   [
    "ubnt/ubnt",
-   6617
+   6618
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 301,
-  "distinct_credentials": 2225,
-  "distinct_payload_urls": 431,
+  "distinct_c2_hosts": 303,
+  "distinct_credentials": 2231,
+  "distinct_payload_urls": 435,
   "events": 10013492,
   "new_sources": 3252,
-  "shared_c2_hosts": 91,
+  "shared_c2_hosts": 92,
   "sources": 3252
  },
  "window": {
