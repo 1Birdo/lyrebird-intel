@@ -59,10 +59,10 @@
  ],
  "funnel": {
   "connected": 3266,
-  "delivered_sample": 123,
+  "delivered_sample": 124,
   "fetched_payload": 147,
-  "ran_commands": 1284,
-  "returned": 1938,
+  "ran_commands": 1286,
+  "returned": 1943,
   "tried_creds": 775
  },
  "samples": [
@@ -152,7 +152,7 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   127
+   126
   ],
   [
    "DrayTek router",
@@ -172,15 +172,15 @@
   ],
   [
    "firmware backdoor account",
-   51
+   52
   ],
   [
    "ISP-branded DSL gateway",
-   41
+   43
   ],
   [
    "SMC Networks CPE",
-   18
+   17
   ],
   [
    "WordPress",
@@ -324,31 +324,31 @@
   ],
   [
    "root/Zte521",
-   43156
+   44170
   ],
   [
    "root/7ujMko0admin",
-   25327
+   25450
   ],
   [
    "root/e2008jl",
-   23346
+   23393
   ],
   [
    "root/root",
-   21759
-  ],
-  [
-   "888888/888888",
-   19185
+   21803
   ],
   [
    "admin/admin",
-   18951
+   19324
+  ],
+  [
+   "888888/888888",
+   19194
   ],
   [
    "guest/123456",
-   16094
+   16183
   ],
   [
    "admin/smcadmin",
@@ -356,55 +356,59 @@
   ],
   [
    "root/admin",
-   13895
+   13919
   ],
   [
    "admin/gw1admin",
-   13602
+   13614
   ],
   [
    "admin/qwerty",
-   13600
+   13611
   ],
   [
    "root/anko",
-   12811
+   12850
   ],
   [
    "root/hi3518",
-   12365
+   12412
   ],
   [
    "root/12341234",
-   12319
+   12320
   ],
   [
    "root/",
-   11817
+   11830
   ],
   [
    "root/password",
-   11682
+   11687
   ],
   [
    "guest/guest",
-   11068
+   11081
   ],
   [
    "root/54321",
-   10935
+   10946
   ],
   [
    "admin/1234",
-   10813
+   10854
+  ],
+  [
+   "8ehomeasb/8ehomeasb",
+   10475
   ],
   [
    "root/kopp",
-   10418
+   10425
   ],
   [
    "root/system",
-   10032
+   10040
   ],
   [
    "admin1/password",
@@ -412,17 +416,13 @@
   ],
   [
    "0/0",
-   9107
-  ],
-  [
-   "8ehomeasb/8ehomeasb",
-   8707
+   9172
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 334,
-  "distinct_credentials": 2222,
-  "distinct_payload_urls": 489,
+  "distinct_c2_hosts": 337,
+  "distinct_credentials": 2250,
+  "distinct_payload_urls": 495,
   "events": 8370790,
   "new_sources": 2830,
   "shared_c2_hosts": 77,
