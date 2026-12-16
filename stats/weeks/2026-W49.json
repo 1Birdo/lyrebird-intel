@@ -63,16 +63,17 @@
  ],
  "funnel": {
   "connected": 2349,
-  "delivered_sample": 89,
+  "delivered_sample": 90,
   "fetched_payload": 176,
-  "ran_commands": 986,
-  "returned": 1411,
+  "ran_commands": 988,
+  "returned": 1415,
   "tried_creds": 651
  },
  "samples": [
   "02d41e4e662507bc5e9e5490c7e80c9b860d9a75723489944556d6a0e486c854",
   "031443f0c0d7c9aaf10b55ca2efdeb5b6d3790d6985bc0a3e23cb95c564df6a9",
   "05d006d46449ad8cf4bdf483a954380eaee14b988a1e9095b936f63d4a01c63d",
+  "11e1795301b52524c322d93f542f1e4dcecb549981fc13c598052e19ba14c860",
   "13d48b1211fccf32107561db348408061239d14354da871d51d50652e5f21cd6",
   "235832c23e5eb85674e8df15c8fd71b7931754976a2dfa036b2c1ac1d0e42ac3",
   "33590bfa25407540aa0f12d562d238a3982d1447da2ca6784897e16ccd869549",
@@ -126,6 +127,7 @@
   "e374a7ad447d2cf791ecae122894a51ba723901ea132e7fa16cd47c44e4a1769",
   "e4c02de23273a6709461c431e6a79c75a35b246db8588d0cddf1d255fa023a78",
   "ed968e840d10d2d313a870bc131a4e2c311d7ad09bdf32b3418147221f51a6e2",
+  "edd69eb439858b98d6da6fe1204c411700a9e5b438a627896b60b845a38bccdd",
   "ef1f5de3f7a4116d6e52d3a363f6b22963931acf48f9d2f579e3a3e159cdd83d",
   "f4a5d38e25957759e6ab23e72bc0f3b8d4873a12bebbdd08c52347ab9cd8026f",
   "f576e979d669eb651a41d62c64d350a88dfab128411a83c1d25e8b206ba43496",
@@ -151,7 +153,7 @@
   ],
   [
    "Huawei HG gateway",
-   68
+   69
   ],
   [
    "firmware backdoor account",
@@ -307,39 +309,39 @@
   ],
   [
    "root/7ujMko0admin",
-   48285
+   48293
   ],
   [
    "root/",
-   32131
+   32140
   ],
   [
    "super/PhrQjGzk",
-   26780
+   26784
   ],
   [
    "root/root",
-   19898
+   20099
   ],
   [
    "guest/123456",
-   17190
+   17396
   ],
   [
    "tech/tech",
-   16842
+   16844
   ],
   [
    "root/Zte521",
-   14827
+   14847
   ],
   [
    "admin/admin",
-   14074
+   14096
   ],
   [
    "root/vizxv",
-   13992
+   13994
   ],
   [
    "draytek/1234",
@@ -347,19 +349,19 @@
   ],
   [
    "0/0",
-   9080
+   9142
   ],
   [
    "root/20080826",
-   8885
+   8889
   ],
   [
    "cunmgadmin/cunmgadmin",
-   8445
+   8446
   ],
   [
    "support/support123",
-   7343
+   7398
   ],
   [
    "admin/12345678",
@@ -367,35 +369,35 @@
   ],
   [
    "1234/1234",
-   6937
+   6938
   ],
   [
    "user/1234",
-   6638
+   6639
   ],
   [
    "8ehomeasb/8ehomeasb",
-   6554
+   6553
   ],
   [
    "admin/54321",
-   6426
+   6431
   ],
   [
    "supervisor/supervisor",
-   6105
+   6107
   ],
   [
    "telnet/telnet",
-   5558
+   5553
   ],
   [
    "root/xmhdipc",
-   5308
+   5309
   ],
   [
    "root/xc3511",
-   5283
+   5277
   ],
   [
    "support/support",
@@ -404,8 +406,8 @@
  ],
  "totals": {
   "distinct_c2_hosts": 248,
-  "distinct_credentials": 1913,
-  "distinct_payload_urls": 347,
+  "distinct_credentials": 1923,
+  "distinct_payload_urls": 348,
   "events": 7453420,
   "new_sources": 2349,
   "shared_c2_hosts": 72,
