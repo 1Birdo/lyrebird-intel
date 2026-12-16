@@ -62,8 +62,8 @@
   "delivered_sample": 120,
   "fetched_payload": 147,
   "ran_commands": 1282,
-  "returned": 1942,
-  "tried_creds": 775
+  "returned": 1944,
+  "tried_creds": 776
  },
  "samples": [
   "03020da191e12bf57efdf02b0b4e59f2c2ce47342768057b424149bdb7ba654d",
@@ -143,11 +143,11 @@
  "targets": [
   [
    "embedded web server (boa/goform)",
-   162
+   163
   ],
   [
    "DVR / IP camera (OEM default)",
-   130
+   132
   ],
   [
    "GPON/ONT fibre terminal",
@@ -167,7 +167,7 @@
   ],
   [
    "IoT OEM default account",
-   53
+   52
   ],
   [
    "firmware backdoor account",
@@ -175,11 +175,11 @@
   ],
   [
    "ISP-branded DSL gateway",
-   43
+   44
   ],
   [
    "SMC Networks CPE",
-   17
+   18
   ],
   [
    "WordPress",
@@ -323,75 +323,75 @@
   ],
   [
    "root/Zte521",
-   43471
+   43741
   ],
   [
    "root/7ujMko0admin",
-   25435
+   25458
   ],
   [
    "root/e2008jl",
-   23420
+   23455
   ],
   [
    "root/root",
-   21484
+   21595
   ],
   [
    "admin/admin",
-   19329
+   19601
   ],
   [
    "888888/888888",
-   19104
+   19115
   ],
   [
    "guest/123456",
-   16542
+   16633
   ],
   [
    "admin/smcadmin",
-   14325
+   14330
   ],
   [
    "admin/qwerty",
-   13535
+   13529
   ],
   [
    "root/admin",
-   13173
+   13240
   ],
   [
    "root/anko",
-   12901
+   12949
   ],
   [
    "root/12341234",
-   12337
+   12340
   ],
   [
    "root/hi3518",
-   12166
+   12192
   ],
   [
    "root/password",
-   11813
+   11897
   ],
   [
    "root/",
-   11806
+   11849
   ],
   [
    "guest/guest",
-   11129
+   11165
+  ],
+  [
+   "admin/1234",
+   10908
   ],
   [
    "root/54321",
    10900
-  ],
-  [
-   "admin/1234",
-   10858
   ],
   [
    "8ehomeasb/8ehomeasb",
@@ -399,7 +399,7 @@
   ],
   [
    "root/kopp",
-   10423
+   10422
   ],
   [
    "admin1/password",
@@ -407,20 +407,20 @@
   ],
   [
    "0/0",
-   9141
+   9189
   ],
   [
    "admin/password",
-   8297
+   8300
   ],
   [
    "root/zyad1234",
-   8166
+   8208
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 332,
-  "distinct_credentials": 2204,
+  "distinct_credentials": 2200,
   "distinct_payload_urls": 485,
   "events": 8370790,
   "new_sources": 2872,
