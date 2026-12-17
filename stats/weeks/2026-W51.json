@@ -2,11 +2,11 @@
  "cves": [
   {
    "cve": "CVE-2017-0144",
-   "sources": 154
+   "sources": 168
   },
   {
    "cve": "CVE-2021-35394",
-   "sources": 146
+   "sources": 152
   },
   {
    "cve": "CVE-2022-0543",
@@ -50,12 +50,12 @@
   }
  ],
  "funnel": {
-  "connected": 1536,
-  "delivered_sample": 61,
-  "fetched_payload": 92,
-  "ran_commands": 568,
-  "returned": 934,
-  "tried_creds": 359
+  "connected": 1631,
+  "delivered_sample": 64,
+  "fetched_payload": 97,
+  "ran_commands": 615,
+  "returned": 1000,
+  "tried_creds": 373
  },
  "samples": [
   "03020da191e12bf57efdf02b0b4e59f2c2ce47342768057b424149bdb7ba654d",
@@ -89,6 +89,7 @@
   "7b915f96d672a265ef0ec0a8f8ab971815611142152d26d959fb7f546b46e4bf",
   "834c994cd6a3ced2a46617a3f4a6d5fbebd309b77cef515585673840363ae503",
   "83db3c9fccd35780dda8f30ea780aefb24af2f3ebdeecb0692549c5e89268ff7",
+  "87e0f20087e7abb2b5146b2cd2fd1633103e3532f243cfcecac9aadceb8437b8",
   "8cb3e7ca7d29207906f3868ad099a1a2d74b67be4072e666d1e566cb126f92cf",
   "915689c4e1e160b46c6b6c1d450a2e30cda27622f862c7ce0600ae0669cacc9c",
   "943b3745282a3b4b84e646030bf1108e1c03f20e528cc58d683e4eb0e515eaf3",
@@ -131,43 +132,51 @@
  "targets": [
   [
    "embedded web server (boa/goform)",
-   151
+   158
   ],
   [
    "DVR / IP camera (OEM default)",
-   77
+   81
   ],
   [
    "GPON/ONT fibre terminal",
-   76
+   79
   ],
   [
    "DrayTek router",
-   43
+   47
   ],
   [
    "Huawei HG gateway",
-   42
+   46
   ],
   [
    "ZTE CPE",
-   41
+   44
   ],
   [
    "IoT OEM default account",
-   31
+   37
   ],
   [
    "firmware backdoor account",
-   29
+   31
   ],
   [
    "ISP-branded DSL gateway",
-   25
+   24
   ],
   [
    "SMC Networks CPE",
-   10
+   11
+  ],
+  [
+   "Apache Tomcat / Struts",
+   4
+  ],
+  [
+   "WordPress",
+   4
   ],
   [
    "Java middleware",
@@ -176,14 +185,6 @@
   [
    "consumer router admin",
    3
-  ],
-  [
-   "Apache Tomcat / Struts",
-   2
-  ],
-  [
-   "WordPress",
-   2
   ],
   [
    "Hikvision / ONVIF camera",
@@ -264,6 +265,10 @@
    3
   ],
   [
+   "115.55.8.131",
+   3
+  ],
+  [
    "115.56.5.175",
    3
   ],
@@ -288,129 +293,125 @@
    2
   ],
   [
-   "102.53.46.234",
-   2
-  ],
-  [
-   "105.224.33.129",
+   "102.135.110.39",
    2
   ]
  ],
  "top_credentials": [
   [
    "administrator/",
-   51658
+   54790
   ],
   [
    "guest/123456",
-   40221
+   40450
   ],
   [
    "root/Zte521",
-   21918
+   28106
   ],
   [
    "root/root",
-   14873
+   15249
   ],
   [
    "telnet/telnet",
-   14282
+   14334
   ],
   [
    "admin/1234",
-   13499
+   13588
   ],
   [
    "admin/admin",
-   12829
+   13115
+  ],
+  [
+   "ubnt/ubnt",
+   9442
   ],
   [
    "0/0",
-   9189
+   9234
   ],
   [
    "root/xmhdipc",
-   8895
+   8932
   ],
   [
    "root/hi3518",
-   8713
-  ],
-  [
-   "root/admin",
-   7799
+   8808
   ],
   [
    "root/",
-   6852
+   8173
+  ],
+  [
+   "root/admin",
+   7859
   ],
   [
    "admin/qwerty",
-   6591
+   6594
+  ],
+  [
+   "root/e2008jl",
+   5983
   ],
   [
    "admin/123456",
-   5953
+   5975
   ],
   [
    "admin/888888",
-   4929
+   5754
   ],
   [
    "8ehomeasb/8ehomeasb",
-   4858
-  ],
-  [
-   "!!Huawei/@HuaweiHgw",
-   4608
+   4929
   ],
   [
    "support/support123",
-   4567
+   4655
+  ],
+  [
+   "!!Huawei/@HuaweiHgw",
+   4620
   ],
   [
    "admin1/password",
-   4287
+   4284
   ],
   [
    "root/xc3511",
-   4118
+   4194
   ],
   [
    "cht/chtsgpon",
-   3933
+   3976
   ],
   [
    "guest/guest",
-   3730
+   3956
   ],
   [
    "root/TeleCom_1234",
-   3663
-  ],
-  [
-   "cunmgadmin/cunmgadmin",
-   3535
-  ],
-  [
-   "admin/1111",
-   3439
+   3682
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 244,
-  "distinct_credentials": 1063,
-  "distinct_payload_urls": 370,
-  "events": 3040125,
-  "new_sources": 1168,
-  "shared_c2_hosts": 53,
-  "sources": 1536
+  "distinct_c2_hosts": 259,
+  "distinct_credentials": 1108,
+  "distinct_payload_urls": 393,
+  "events": 3558214,
+  "new_sources": 1248,
+  "shared_c2_hosts": 56,
+  "sources": 1631
  },
  "window": {
-  "days": 3,
+  "days": 4,
   "first_day": "2026-12-14",
-  "last_day": "2026-12-16",
+  "last_day": "2026-12-17",
   "week": "2026-W51"
  }
 }
