@@ -63,10 +63,10 @@
  ],
  "funnel": {
   "connected": 1895,
-  "delivered_sample": 81,
+  "delivered_sample": 83,
   "fetched_payload": 137,
   "ran_commands": 812,
-  "returned": 1162,
+  "returned": 1163,
   "tried_creds": 518
  },
  "samples": [
@@ -126,6 +126,7 @@
   "edd69eb439858b98d6da6fe1204c411700a9e5b438a627896b60b845a38bccdd",
   "ef1f5de3f7a4116d6e52d3a363f6b22963931acf48f9d2f579e3a3e159cdd83d",
   "f74a8b06db4f8f48f4a19ea5c01bade2a0dfb9290c4ed04a3f1a3eaa298a843d",
+  "f90845b2fdc2f8066723352a3486ee9835775847a3d660abb3528ae387ce6299",
   "f9a1842956e668183187e72f5ec4869704d091543f6b70965273173f019b037d"
  ],
  "targets": [
@@ -135,7 +136,7 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   94
+   95
   ],
   [
    "ZTE CPE",
@@ -143,11 +144,11 @@
   ],
   [
    "DrayTek router",
-   57
+   58
   ],
   [
    "Huawei HG gateway",
-   56
+   55
   ],
   [
    "firmware backdoor account",
@@ -159,7 +160,7 @@
   ],
   [
    "IoT OEM default account",
-   29
+   30
   ],
   [
    "SMC Networks CPE",
@@ -299,7 +300,7 @@
  "top_credentials": [
   [
    "root/7ujMko0admin",
-   48164
+   48170
   ],
   [
    "administrator/",
@@ -307,15 +308,15 @@
   ],
   [
    "super/PhrQjGzk",
-   26743
+   26746
   ],
   [
    "root/root",
-   16775
+   16964
   ],
   [
    "guest/123456",
-   15822
+   15985
   ],
   [
    "draytek/1234",
@@ -323,19 +324,19 @@
   ],
   [
    "admin/admin",
-   12590
+   12607
   ],
   [
    "root/Zte521",
-   12327
+   12335
   ],
   [
    "0/0",
-   9035
+   9078
   ],
   [
    "root/20080826",
-   8815
+   8817
   ],
   [
    "admin/12345678",
@@ -343,15 +344,15 @@
   ],
   [
    "1234/1234",
-   6897
-  ],
-  [
-   "user/1234",
-   6595
+   6898
   ],
   [
    "support/support123",
-   6561
+   6622
+  ],
+  [
+   "user/1234",
+   6597
   ],
   [
    "admin/54321",
@@ -359,39 +360,39 @@
   ],
   [
    "supervisor/supervisor",
-   5997
+   6003
   ],
   [
    "telnet/telnet",
-   5585
+   5489
   ],
   [
    "ubnt/ubnt",
-   4835
+   4838
   ],
   [
    "support/support",
-   4758
+   4770
   ],
   [
    "root/hi3518",
-   4712
+   4730
   ],
   [
    "admin/1234567890",
-   4701
+   4690
   ],
   [
    "cht/chtsgpon",
-   4586
+   4635
   ],
   [
    "root/samsung",
-   4286
+   4290
   ],
   [
    "root/",
-   4043
+   4050
   ],
   [
    "8ehomeasb/8ehomeasb",
@@ -400,7 +401,7 @@
  ],
  "totals": {
   "distinct_c2_hosts": 224,
-  "distinct_credentials": 1811,
+  "distinct_credentials": 1784,
   "distinct_payload_urls": 321,
   "events": 5677024,
   "new_sources": 1895,
