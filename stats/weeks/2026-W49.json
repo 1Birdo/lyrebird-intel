@@ -65,8 +65,8 @@
   "connected": 1895,
   "delivered_sample": 83,
   "fetched_payload": 137,
-  "ran_commands": 812,
-  "returned": 1163,
+  "ran_commands": 814,
+  "returned": 1165,
   "tried_creds": 518
  },
  "samples": [
@@ -144,7 +144,7 @@
   ],
   [
    "DrayTek router",
-   58
+   57
   ],
   [
    "Huawei HG gateway",
@@ -156,7 +156,7 @@
   ],
   [
    "ISP-branded DSL gateway",
-   32
+   31
   ],
   [
    "IoT OEM default account",
@@ -164,7 +164,7 @@
   ],
   [
    "SMC Networks CPE",
-   16
+   15
   ],
   [
    "embedded web server (boa/goform)",
@@ -300,7 +300,7 @@
  "top_credentials": [
   [
    "root/7ujMko0admin",
-   48170
+   48172
   ],
   [
    "administrator/",
@@ -312,11 +312,11 @@
   ],
   [
    "root/root",
-   16964
+   17101
   ],
   [
    "guest/123456",
-   15985
+   16129
   ],
   [
    "draytek/1234",
@@ -324,88 +324,88 @@
   ],
   [
    "admin/admin",
-   12607
+   12631
   ],
   [
    "root/Zte521",
-   12335
+   12345
   ],
   [
    "0/0",
-   9078
+   9115
   ],
   [
    "root/20080826",
-   8817
+   8821
   ],
   [
    "admin/12345678",
-   6939
+   6948
   ],
   [
    "1234/1234",
-   6898
+   6900
   ],
   [
    "support/support123",
-   6622
+   6657
   ],
   [
    "user/1234",
-   6597
+   6594
   ],
   [
    "admin/54321",
-   6372
+   6371
   ],
   [
    "supervisor/supervisor",
-   6003
+   6002
   ],
   [
    "telnet/telnet",
-   5489
+   5490
   ],
   [
    "ubnt/ubnt",
-   4838
+   4841
   ],
   [
    "support/support",
-   4770
+   4767
   ],
   [
    "root/hi3518",
-   4730
+   4746
   ],
   [
    "admin/1234567890",
-   4690
+   4689
   ],
   [
    "cht/chtsgpon",
-   4635
+   4660
   ],
   [
    "root/samsung",
-   4290
+   4294
   ],
   [
    "root/",
-   4050
+   4053
   ],
   [
    "8ehomeasb/8ehomeasb",
-   3790
+   3792
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 224,
-  "distinct_credentials": 1784,
-  "distinct_payload_urls": 321,
+  "distinct_c2_hosts": 228,
+  "distinct_credentials": 1814,
+  "distinct_payload_urls": 327,
   "events": 5677024,
   "new_sources": 1895,
-  "shared_c2_hosts": 58,
+  "shared_c2_hosts": 59,
   "sources": 1895
  },
  "window": {
