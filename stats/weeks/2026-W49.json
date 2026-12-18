@@ -136,7 +136,7 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   95
+   94
   ],
   [
    "ZTE CPE",
@@ -300,7 +300,7 @@
  "top_credentials": [
   [
    "root/7ujMko0admin",
-   48172
+   48173
   ],
   [
    "administrator/",
@@ -312,43 +312,43 @@
   ],
   [
    "root/root",
-   17101
+   17277
   ],
   [
    "guest/123456",
-   16129
+   16293
   ],
   [
    "draytek/1234",
-   13537
+   13531
   ],
   [
    "admin/admin",
-   12631
+   12672
   ],
   [
    "root/Zte521",
-   12345
+   12349
   ],
   [
    "0/0",
-   9115
+   9153
   ],
   [
    "root/20080826",
-   8821
+   8824
   ],
   [
    "admin/12345678",
-   6948
+   6938
   ],
   [
    "1234/1234",
-   6900
+   6899
   ],
   [
    "support/support123",
-   6657
+   6706
   ],
   [
    "user/1234",
@@ -356,27 +356,27 @@
   ],
   [
    "admin/54321",
-   6371
+   6360
   ],
   [
    "supervisor/supervisor",
-   6002
+   6003
   ],
   [
    "telnet/telnet",
-   5490
+   5494
   ],
   [
    "ubnt/ubnt",
    4841
   ],
   [
-   "support/support",
-   4767
+   "root/hi3518",
+   4769
   ],
   [
-   "root/hi3518",
-   4746
+   "support/support",
+   4769
   ],
   [
    "admin/1234567890",
@@ -384,28 +384,28 @@
   ],
   [
    "cht/chtsgpon",
-   4660
+   4679
   ],
   [
    "root/samsung",
-   4294
+   4299
   ],
   [
    "root/",
-   4053
+   4055
   ],
   [
    "8ehomeasb/8ehomeasb",
-   3792
+   3789
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 228,
-  "distinct_credentials": 1814,
-  "distinct_payload_urls": 327,
+  "distinct_c2_hosts": 230,
+  "distinct_credentials": 1821,
+  "distinct_payload_urls": 331,
   "events": 5677024,
   "new_sources": 1895,
-  "shared_c2_hosts": 59,
+  "shared_c2_hosts": 60,
   "sources": 1895
  },
  "window": {
