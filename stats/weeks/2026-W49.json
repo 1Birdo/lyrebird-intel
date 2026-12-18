@@ -53,7 +53,7 @@
   "connected": 1476,
   "delivered_sample": 68,
   "fetched_payload": 113,
-  "ran_commands": 640,
+  "ran_commands": 641,
   "returned": 929,
   "tried_creds": 430
  },
@@ -105,7 +105,7 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   77
+   76
   ],
   [
    "GPON/ONT fibre terminal",
@@ -117,15 +117,15 @@
   ],
   [
    "DrayTek router",
-   46
+   45
   ],
   [
    "Huawei HG gateway",
-   41
+   42
   ],
   [
    "firmware backdoor account",
-   30
+   29
   ],
   [
    "IoT OEM default account",
@@ -133,11 +133,11 @@
   ],
   [
    "ISP-branded DSL gateway",
-   26
+   25
   ],
   [
    "SMC Networks CPE",
-   11
+   12
   ],
   [
    "consumer router admin",
@@ -269,7 +269,7 @@
  "top_credentials": [
   [
    "super/PhrQjGzk",
-   26726
+   26727
   ],
   [
    "root/7ujMko0admin",
@@ -281,27 +281,27 @@
   ],
   [
    "guest/123456",
-   16272
+   16275
   ],
   [
    "root/root",
-   16184
+   16186
   ],
   [
    "0/0",
-   8984
+   9022
   ],
   [
    "root/Zte521",
-   8954
+   8981
   ],
   [
    "root/20080826",
-   8754
+   8758
   ],
   [
    "admin/admin",
-   7676
+   7684
   ],
   [
    "1234/1234",
@@ -309,7 +309,7 @@
   ],
   [
    "draytek/1234",
-   6459
+   6454
   ],
   [
    "support/support123",
@@ -317,23 +317,27 @@
   ],
   [
    "ubnt/ubnt",
-   4723
+   4739
   ],
   [
    "admin/1234567890",
-   4590
+   4600
   ],
   [
    "root/hi3518",
-   4406
+   4427
   ],
   [
    "cht/chtsgpon",
-   4337
+   4367
   ],
   [
    "root/samsung",
-   4239
+   4244
+  ],
+  [
+   "admin/1111",
+   3801
   ],
   [
    "supervisor/supervisor",
@@ -344,20 +348,16 @@
    3777
   ],
   [
-   "admin/1111",
-   3725
-  ],
-  [
    "root/",
-   3615
+   3619
   ],
   [
    "root/xc3511",
-   3137
+   3139
   ],
   [
    "support/support",
-   3036
+   3035
   ],
   [
    "root/1111",
@@ -369,9 +369,9 @@
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 201,
-  "distinct_credentials": 1692,
-  "distinct_payload_urls": 279,
+  "distinct_c2_hosts": 202,
+  "distinct_credentials": 1683,
+  "distinct_payload_urls": 281,
   "events": 3925291,
   "new_sources": 1476,
   "shared_c2_hosts": 50,
