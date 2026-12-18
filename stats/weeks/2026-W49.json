@@ -54,7 +54,7 @@
   "delivered_sample": 68,
   "fetched_payload": 113,
   "ran_commands": 640,
-  "returned": 928,
+  "returned": 929,
   "tried_creds": 430
  },
  "samples": [
@@ -125,11 +125,11 @@
   ],
   [
    "firmware backdoor account",
-   29
+   30
   ],
   [
    "IoT OEM default account",
-   27
+   28
   ],
   [
    "ISP-branded DSL gateway",
@@ -137,7 +137,7 @@
   ],
   [
    "SMC Networks CPE",
-   15
+   11
   ],
   [
    "consumer router admin",
@@ -269,11 +269,11 @@
  "top_credentials": [
   [
    "super/PhrQjGzk",
-   26727
+   26726
   ],
   [
    "root/7ujMko0admin",
-   24125
+   24024
   ],
   [
    "administrator/",
@@ -281,27 +281,27 @@
   ],
   [
    "guest/123456",
-   16265
+   16272
   ],
   [
    "root/root",
-   16176
-  ],
-  [
-   "root/Zte521",
-   8946
+   16184
   ],
   [
    "0/0",
-   8945
+   8984
+  ],
+  [
+   "root/Zte521",
+   8954
   ],
   [
    "root/20080826",
-   8748
+   8754
   ],
   [
    "admin/admin",
-   7654
+   7676
   ],
   [
    "1234/1234",
@@ -309,15 +309,15 @@
   ],
   [
    "draytek/1234",
-   6454
+   6459
   ],
   [
    "support/support123",
-   4910
+   4909
   ],
   [
    "ubnt/ubnt",
-   4711
+   4723
   ],
   [
    "admin/1234567890",
@@ -325,19 +325,19 @@
   ],
   [
    "root/hi3518",
-   4382
+   4406
   ],
   [
    "cht/chtsgpon",
-   4298
+   4337
   ],
   [
    "root/samsung",
-   4230
+   4239
   ],
   [
    "supervisor/supervisor",
-   3791
+   3792
   ],
   [
    "8ehomeasb/8ehomeasb",
@@ -345,19 +345,19 @@
   ],
   [
    "admin/1111",
-   3687
+   3725
   ],
   [
    "root/",
-   3612
+   3615
   ],
   [
    "root/xc3511",
-   3136
+   3137
   ],
   [
    "support/support",
-   3035
+   3036
   ],
   [
    "root/1111",
@@ -365,12 +365,12 @@
   ],
   [
    "root/admin",
-   2681
+   2684
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 201,
-  "distinct_credentials": 1683,
+  "distinct_credentials": 1692,
   "distinct_payload_urls": 279,
   "events": 3925291,
   "new_sources": 1476,
