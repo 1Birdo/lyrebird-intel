@@ -49,8 +49,8 @@
   "connected": 978,
   "delivered_sample": 50,
   "fetched_payload": 97,
-  "ran_commands": 438,
-  "returned": 640,
+  "ran_commands": 439,
+  "returned": 642,
   "tried_creds": 312
  },
  "samples": [
@@ -97,7 +97,7 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   62
+   61
   ],
   [
    "ZTE CPE",
@@ -109,11 +109,11 @@
   ],
   [
    "Huawei HG gateway",
-   30
+   31
   ],
   [
    "firmware backdoor account",
-   25
+   26
   ],
   [
    "IoT OEM default account",
@@ -125,7 +125,7 @@
   ],
   [
    "SMC Networks CPE",
-   8
+   10
   ],
   [
    "consumer router admin",
@@ -253,7 +253,7 @@
  "top_credentials": [
   [
    "root/7ujMko0admin",
-   23860
+   23972
   ],
   [
    "administrator/",
@@ -261,31 +261,31 @@
   ],
   [
    "guest/123456",
-   14820
+   15013
   ],
   [
    "root/root",
-   12988
+   13181
   ],
   [
    "0/0",
-   7049
+   7090
   ],
   [
    "admin/admin",
-   6851
+   6848
   ],
   [
    "root/Zte521",
-   6665
+   6678
   ],
   [
    "draytek/1234",
-   5784
+   5790
   ],
   [
    "ubnt/ubnt",
-   4660
+   4665
   ],
   [
    "admin/1234567890",
@@ -293,59 +293,59 @@
   ],
   [
    "root/samsung",
-   4205
+   4210
   ],
   [
    "support/support123",
-   4102
+   4145
   ],
   [
    "cht/chtsgpon",
-   3956
+   3990
   ],
   [
    "root/hi3518",
-   3890
+   3918
   ],
   [
    "8ehomeasb/8ehomeasb",
-   3746
+   3747
   ],
   [
    "admin/1111",
-   3428
+   3497
   ],
   [
    "root/1111",
-   2752
+   2751
   ],
   [
    "root/",
-   2517
+   2519
   ],
   [
    "Administrator/admin",
-   2484
-  ],
-  [
-   "admin/gpon",
-   2421
+   2495
   ],
   [
    "root/system",
-   2373
+   2437
+  ],
+  [
+   "admin/gpon",
+   2431
   ],
   [
    "root/2011vesta",
-   2307
+   2351
   ],
   [
    "root/xc3511",
-   2295
+   2301
   ],
   [
    "root/admin",
-   2048
+   2037
   ],
   [
    "supervisor/supervisor",
@@ -353,9 +353,9 @@
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 183,
+  "distinct_c2_hosts": 184,
   "distinct_credentials": 1275,
-  "distinct_payload_urls": 256,
+  "distinct_payload_urls": 257,
   "events": 2373068,
   "new_sources": 978,
   "shared_c2_hosts": 41,
