@@ -59,10 +59,10 @@
  ],
  "funnel": {
   "connected": 3266,
-  "delivered_sample": 125,
+  "delivered_sample": 126,
   "fetched_payload": 146,
-  "ran_commands": 1278,
-  "returned": 1946,
+  "ran_commands": 1279,
+  "returned": 1947,
   "tried_creds": 776
  },
  "samples": [
@@ -72,6 +72,7 @@
   "19b33ecbcc8d4c2da2689c4796309107515d8e8d29cc1a5a3b3a2b46778e8746",
   "1e4e40fea67a8826cae66f7a3fa7a8cbd9a91c03e3d5c149765fbbd10b0c0276",
   "28dc1ee52638a40bc0e2c54f1aa1162e7f443805b21ad338116e39201345477c",
+  "2dbe66e2c60dc21874d9260e8d53e2a5e7011982af2e32ba75421f4c485298fd",
   "381b0255fab72feb258eec5b0efb22554e739d1018a2ee8f01039a81793e0532",
   "3938bbc8f295620a4af18c31749f61545fdb70a03d0f7748d2275b8b5326fefc",
   "39fb1ae987e5b03e4e0c6e98fdb53f1257735acf23808833c7017830731ddde0",
@@ -147,7 +148,7 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   121
+   122
   ],
   [
    "DrayTek router",
@@ -159,19 +160,19 @@
   ],
   [
    "Huawei HG gateway",
-   73
+   74
+  ],
+  [
+   "IoT OEM default account",
+   52
   ],
   [
    "firmware backdoor account",
    52
   ],
   [
-   "IoT OEM default account",
-   51
-  ],
-  [
    "ISP-branded DSL gateway",
-   45
+   46
   ],
   [
    "SMC Networks CPE",
@@ -249,7 +250,7 @@
   ],
   [
    "100.20.0.109",
-   5
+   6
   ],
   [
    "78.25.143.77",
@@ -319,95 +320,95 @@
   ],
   [
    "root/Zte521",
-   44134
+   44278
   ],
   [
    "root/",
-   30421
+   33288
   ],
   [
    "root/7ujMko0admin",
-   25340
+   25352
   ],
   [
    "root/e2008jl",
-   23560
+   23590
   ],
   [
    "admin/admin",
-   19675
+   19875
   ],
   [
    "root/root",
-   19267
+   19297
   ],
   [
    "888888/888888",
-   19090
+   19108
   ],
   [
    "guest/123456",
-   15506
+   15508
   ],
   [
    "admin/smcadmin",
-   14298
+   14295
   ],
   [
    "admin/qwerty",
-   13453
+   13445
   ],
   [
    "root/anko",
-   13255
+   13320
   ],
   [
    "root/admin",
-   12924
+   12965
   ],
   [
    "root/12341234",
-   12345
+   12346
   ],
   [
    "root/password",
-   12160
+   12220
   ],
   [
    "root/hi3518",
-   11947
+   11993
   ],
   [
    "guest/guest",
-   11450
+   11286
   ],
   [
    "admin/1234",
-   11083
+   11112
   ],
   [
    "root/54321",
-   10914
+   10917
   ],
   [
    "8ehomeasb/8ehomeasb",
-   10482
+   10484
   ],
   [
    "root/kopp",
-   10421
+   10425
   ],
   [
    "admin1/password",
-   9578
+   9759
   ],
   [
    "0/0",
-   9021
+   9060
   ],
   [
    "root/zyad1234",
-   8240
+   8258
   ],
   [
    "admin/password",
@@ -415,9 +416,9 @@
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 336,
-  "distinct_credentials": 2205,
-  "distinct_payload_urls": 495,
+  "distinct_c2_hosts": 337,
+  "distinct_credentials": 2211,
+  "distinct_payload_urls": 496,
   "events": 8370790,
   "new_sources": 2966,
   "shared_c2_hosts": 77,

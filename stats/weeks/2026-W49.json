@@ -53,9 +53,9 @@
   "connected": 1476,
   "delivered_sample": 68,
   "fetched_payload": 113,
-  "ran_commands": 641,
-  "returned": 929,
-  "tried_creds": 430
+  "ran_commands": 642,
+  "returned": 932,
+  "tried_creds": 431
  },
  "samples": [
   "02d41e4e662507bc5e9e5490c7e80c9b860d9a75723489944556d6a0e486c854",
@@ -117,11 +117,11 @@
   ],
   [
    "DrayTek router",
-   45
+   46
   ],
   [
    "Huawei HG gateway",
-   42
+   41
   ],
   [
    "firmware backdoor account",
@@ -137,7 +137,7 @@
   ],
   [
    "SMC Networks CPE",
-   12
+   13
   ],
   [
    "consumer router admin",
@@ -273,7 +273,7 @@
   ],
   [
    "root/7ujMko0admin",
-   24024
+   24022
   ],
   [
    "administrator/",
@@ -281,27 +281,27 @@
   ],
   [
    "guest/123456",
-   16275
+   16274
   ],
   [
    "root/root",
-   16186
+   16196
   ],
   [
    "0/0",
-   9022
+   9061
   ],
   [
    "root/Zte521",
-   8981
+   9000
   ],
   [
    "root/20080826",
-   8758
+   8760
   ],
   [
    "admin/admin",
-   7684
+   7693
   ],
   [
    "1234/1234",
@@ -309,35 +309,35 @@
   ],
   [
    "draytek/1234",
-   6454
+   6459
   ],
   [
    "support/support123",
-   4909
+   4910
   ],
   [
    "ubnt/ubnt",
-   4739
+   4757
   ],
   [
    "admin/1234567890",
-   4600
+   4590
   ],
   [
    "root/hi3518",
-   4427
+   4450
   ],
   [
    "cht/chtsgpon",
-   4367
+   4394
   ],
   [
    "root/samsung",
-   4244
+   4245
   ],
   [
    "admin/1111",
-   3801
+   3858
   ],
   [
    "supervisor/supervisor",
@@ -349,29 +349,29 @@
   ],
   [
    "root/",
-   3619
+   3620
   ],
   [
    "root/xc3511",
-   3139
+   3143
   ],
   [
    "support/support",
-   3035
+   3036
   ],
   [
    "root/1111",
-   2825
+   2843
   ],
   [
    "root/admin",
-   2684
+   2689
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 202,
-  "distinct_credentials": 1683,
-  "distinct_payload_urls": 281,
+  "distinct_c2_hosts": 203,
+  "distinct_credentials": 1688,
+  "distinct_payload_urls": 282,
   "events": 3925291,
   "new_sources": 1476,
   "shared_c2_hosts": 50,

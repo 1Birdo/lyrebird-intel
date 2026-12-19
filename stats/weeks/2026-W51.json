@@ -2,7 +2,7 @@
  "cves": [
   {
    "cve": "CVE-2017-0144",
-   "sources": 254
+   "sources": 264
   },
   {
    "cve": "CVE-2021-35394",
@@ -50,12 +50,12 @@
   }
  ],
  "funnel": {
-  "connected": 2333,
-  "delivered_sample": 93,
+  "connected": 2475,
+  "delivered_sample": 97,
   "fetched_payload": 116,
-  "ran_commands": 862,
-  "returned": 1399,
-  "tried_creds": 465
+  "ran_commands": 905,
+  "returned": 1507,
+  "tried_creds": 536
  },
  "samples": [
   "03020da191e12bf57efdf02b0b4e59f2c2ce47342768057b424149bdb7ba654d",
@@ -68,12 +68,14 @@
   "1c4e99608609b5d66ba1920c4623529d567fda5f326a4f145c3d33dbe5105f6c",
   "1d7f7e4718519e3741469be7814207d4d4d898da883be4548c0073ed8419483e",
   "239ac9b0ba981f07efdcb596b229626b71f62ae09a265500330bd3dd44899e0f",
+  "2dbe66e2c60dc21874d9260e8d53e2a5e7011982af2e32ba75421f4c485298fd",
   "3486effc960acb21bff812e7c31c49e0fdc825c442de43693dacd73286305cc5",
   "357404a1bed7437826fe2b516a8b6bab071c99fc1c687957aa00130f62c5248e",
   "35c3517e2f7dd8af5ed5f2a12c00fa377d5324042bad1165bb88c4162c047bff",
   "374937d947d96f73cdd0f2a81dc9f12e0304c6dcb46664c9f57223e2dfc85f5d",
   "381b0255fab72feb258eec5b0efb22554e739d1018a2ee8f01039a81793e0532",
   "3938bbc8f295620a4af18c31749f61545fdb70a03d0f7748d2275b8b5326fefc",
+  "3c66d352ee2e1b70722c154d99d43fa57682e292c15bf3edce8c682cf6b0b1ac",
   "3d46c32c22fb7e45d03f5b84bc17a15a930ee6cc1983a23166769cc10de4b277",
   "3fa97f06be3231a1f92db7d40fdaf487c79d515f48c3c14a3a3bf204ea6bff7e",
   "44ea69f92c6cfd540aae61378d5214929075c171bc7915c81dccd3fd1b8b18cf",
@@ -150,31 +152,31 @@
  "targets": [
   [
    "embedded web server (boa/goform)",
-   188
+   189
   ],
   [
    "DVR / IP camera (OEM default)",
-   97
+   99
   ],
   [
    "GPON/ONT fibre terminal",
-   92
+   94
   ],
   [
    "DrayTek router",
+   56
+  ],
+  [
+   "Huawei HG gateway",
    55
   ],
   [
    "ZTE CPE",
-   54
-  ],
-  [
-   "Huawei HG gateway",
    53
   ],
   [
    "IoT OEM default account",
-   43
+   41
   ],
   [
    "firmware backdoor account",
@@ -182,7 +184,7 @@
   ],
   [
    "ISP-branded DSL gateway",
-   30
+   31
   ],
   [
    "SMC Networks CPE",
@@ -252,7 +254,7 @@
   ],
   [
    "100.20.0.109",
-   5
+   6
   ],
   [
    "100.10.7.223",
@@ -322,114 +324,114 @@
   ],
   [
    "guest/123456",
-   39140
+   39141
   ],
   [
    "root/Zte521",
-   31069
+   31249
   ],
   [
    "root/",
-   28145
+   31202
   ],
   [
    "admin/admin",
-   14802
+   15015
   ],
   [
    "root/root",
-   14697
+   14743
   ],
   [
    "telnet/telnet",
-   14504
+   14553
   ],
   [
    "admin/1234",
-   14033
+   14075
   ],
   [
    "admin/123456789",
-   10198
+   10325
   ],
   [
    "root/admin",
-   9910
+   10184
   ],
   [
    "ubnt/ubnt",
-   9617
+   9648
   ],
   [
    "root/xmhdipc",
-   9154
-  ],
-  [
-   "0/0",
-   9021
+   9174
   ],
   [
    "root/hi3518",
-   8998
+   9073
+  ],
+  [
+   "0/0",
+   9060
   ],
   [
    "root/e2008jl",
-   7118
+   7154
+  ],
+  [
+   "guest/guest",
+   6699
   ],
   [
    "admin/qwerty",
    6595
   ],
   [
-   "guest/guest",
-   6579
-  ],
-  [
    "admin/888888",
-   6076
+   6148
   ],
   [
    "admin/123456",
-   5935
+   5948
   ],
   [
    "888888/888888",
-   5690
+   5695
   ],
   [
    "admin1/password",
-   5577
+   5578
   ],
   [
    "8ehomeasb/8ehomeasb",
-   5233
+   5258
   ],
   [
    "root/xc3511",
-   4896
+   4951
   ],
   [
    "!!Huawei/@HuaweiHgw",
-   4640
+   4630
   ],
   [
    "admin/adminpass",
-   4153
+   4156
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 296,
-  "distinct_credentials": 1422,
-  "distinct_payload_urls": 449,
-  "events": 5098481,
-  "new_sources": 1854,
+  "distinct_c2_hosts": 301,
+  "distinct_credentials": 1440,
+  "distinct_payload_urls": 455,
+  "events": 5266115,
+  "new_sources": 1981,
   "shared_c2_hosts": 65,
-  "sources": 2333
+  "sources": 2475
  },
  "window": {
-  "days": 5,
+  "days": 6,
   "first_day": "2026-12-14",
-  "last_day": "2026-12-18",
+  "last_day": "2026-12-19",
   "week": "2026-W51"
  }
 }
