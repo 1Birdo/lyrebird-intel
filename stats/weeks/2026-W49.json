@@ -93,11 +93,11 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   70
+   69
   ],
   [
    "GPON/ONT fibre terminal",
-   61
+   62
   ],
   [
    "ZTE CPE",
@@ -109,23 +109,23 @@
   ],
   [
    "Huawei HG gateway",
-   31
+   30
   ],
   [
    "firmware backdoor account",
-   26
+   25
   ],
   [
    "IoT OEM default account",
-   20
+   22
   ],
   [
    "ISP-branded DSL gateway",
-   19
+   20
   ],
   [
    "SMC Networks CPE",
-   10
+   8
   ],
   [
    "consumer router admin",
@@ -214,6 +214,10 @@
    2
   ],
   [
+   "115.55.236.197",
+   2
+  ],
+  [
    "115.55.8.131",
    2
   ],
@@ -244,10 +248,6 @@
   [
    "151.244.234.24",
    2
-  ],
-  [
-   "176.74.107.155",
-   2
   ]
  ],
  "top_credentials": [
@@ -261,31 +261,31 @@
   ],
   [
    "guest/123456",
-   14660
+   14820
   ],
   [
    "root/root",
-   12788
+   12988
   ],
   [
    "0/0",
-   7010
+   7049
   ],
   [
    "admin/admin",
-   6839
+   6851
   ],
   [
    "root/Zte521",
-   6639
+   6665
   ],
   [
    "draytek/1234",
-   5790
+   5784
   ],
   [
    "ubnt/ubnt",
-   4644
+   4660
   ],
   [
    "admin/1234567890",
@@ -293,59 +293,59 @@
   ],
   [
    "root/samsung",
-   4204
+   4205
   ],
   [
    "support/support123",
-   4055
+   4102
   ],
   [
    "cht/chtsgpon",
-   3945
+   3956
   ],
   [
    "root/hi3518",
-   3880
+   3890
   ],
   [
    "8ehomeasb/8ehomeasb",
-   3747
+   3746
   ],
   [
    "admin/1111",
-   3329
+   3428
   ],
   [
    "root/1111",
-   2749
+   2752
   ],
   [
    "root/",
-   2515
+   2517
   ],
   [
    "Administrator/admin",
-   2495
+   2484
   ],
   [
    "admin/gpon",
-   2405
+   2421
   ],
   [
    "root/system",
-   2316
-  ],
-  [
-   "root/xc3511",
-   2294
+   2373
   ],
   [
    "root/2011vesta",
-   2264
+   2307
+  ],
+  [
+   "root/xc3511",
+   2295
   ],
   [
    "root/admin",
-   2034
+   2048
   ],
   [
    "supervisor/supervisor",
@@ -353,12 +353,12 @@
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 180,
-  "distinct_credentials": 1279,
-  "distinct_payload_urls": 250,
+  "distinct_c2_hosts": 183,
+  "distinct_credentials": 1275,
+  "distinct_payload_urls": 256,
   "events": 2373068,
   "new_sources": 978,
-  "shared_c2_hosts": 39,
+  "shared_c2_hosts": 41,
   "sources": 978
  },
  "window": {
