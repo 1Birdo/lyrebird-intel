@@ -6,24 +6,24 @@
 
 ## Summary
 
-2,333 addresses reached the sensor this week, 1,854 of them for the first time. 34% got as far as running a command. Event volume fell sharply against last week (5,098,481 against 8,370,790). 1 vulnerability appeared that this sensor had not previously recorded: `CVE-2018-13379`. 10 separate addresses fetched payloads from the same host, `91[.]240[.]165[.]44`. Shared delivery infrastructure across unrelated addresses is the difference between a campaign and a coincidence, though one sensor cannot tell whether that is one operator or several using the same loader.
+2,475 addresses reached the sensor this week, 1,981 of them for the first time. 33% got as far as running a command. Event volume fell sharply against last week (5,266,115 against 8,370,790). 1 vulnerability appeared that this sensor had not previously recorded: `CVE-2018-13379`. 10 separate addresses fetched payloads from the same host, `91[.]240[.]165[.]44`. Shared delivery infrastructure across unrelated addresses is the difference between a campaign and a coincidence, though one sensor cannot tell whether that is one operator or several using the same loader.
 
 ## Key figures
 
 | | this week | last week | | |
 |---|---|---|---|---|
-| source addresses | 2,333 | 3,266 | -933 | ▼ -29% |
-| first seen this week | 1,854 | 2,966 | -1,112 | ▼ -37% |
-| events | 5,098,481 | 8,370,790 | -3,272,309 | ▼ -39% |
-| distinct credential pairs | 1,422 | 2,205 | -783 | ▼ -36% |
-| payload hosts | 296 | 336 | -40 | ▼ -12% |
+| source addresses | 2,475 | 3,266 | -791 | ▼ -24% |
+| first seen this week | 1,981 | 2,966 | -985 | ▼ -33% |
+| events | 5,266,115 | 8,370,790 | -3,104,675 | ▼ -37% |
+| distinct credential pairs | 1,440 | 2,211 | -771 | ▼ -35% |
+| payload hosts | 301 | 337 | -36 | ▼ -11% |
 
 > Credential attempts, sessions and payload fetches are **lifetime totals for addresses active this week**, not totals for the week — a per-address rollup covers the whole retention window. They are reported below without a delta, because subtracting two of them would produce a number that is not about this week.
 
-- 544,715 credential attempts
-- 552,854 sessions
-- 446,866 payload fetch attempts
-- 88 distinct samples captured
+- 556,365 credential attempts
+- 565,605 sessions
+- 455,290 payload fetch attempts
+- 90 distinct samples captured
 
 ## How far they got
 
@@ -31,11 +31,11 @@ Counting only the addresses that found this sensor for the first time this week,
 
 | stage | addresses | share |
 |---|---|---|
-| connected | 1,854 | 100% |
-| tried credentials | 307 | 17% |
-| ran commands | 625 | 34% |
-| fetched a payload | 65 | 4% |
-| delivered a sample | 54 | 3% |
+| connected | 1,981 | 100% |
+| tried credentials | 372 | 19% |
+| ran commands | 657 | 33% |
+| fetched a payload | 65 | 3% |
+| delivered a sample | 55 | 3% |
 
 A previously unseen address found this machine every 2 minutes on average. It has never been linked, announced or indexed.
 
@@ -59,7 +59,7 @@ Two reasons an entry lands here, and this sensor cannot always tell them apart: 
 
 | cve | | addresses | age | description |
 |---|---|---|---|---|
-| `CVE-2017-0144` |  | 254 | 9y |  |
+| `CVE-2017-0144` |  | 264 | 9y |  |
 | `CVE-2021-35394` |  | 177 | 5y |  |
 | `CVE-2022-0543` |  | 15 | 4y |  |
 | `CVE-2016-6277` |  | 7 | 10y |  |
@@ -76,34 +76,34 @@ The median attempted vulnerability, weighted by how many addresses tried it, is 
 
 ## Credentials
 
-1,422 distinct pairs across 490,068 recorded attempts. The ten most common account for 47% of those — a small dictionary applied relentlessly.
+1,440 distinct pairs across 500,674 recorded attempts. The ten most common account for 47% of those — a small dictionary applied relentlessly.
 
 | username | password | attempts |
 |---|---|---|
 | `administrator` | `` | 54,812 |
-| `guest` | `123456` | 39,140 |
-| `root` | `Zte521` | 31,069 |
-| `root` | `` | 28,145 |
-| `admin` | `admin` | 14,802 |
-| `root` | `root` | 14,697 |
-| `telnet` | `telnet` | 14,504 |
-| `admin` | `1234` | 14,033 |
-| `admin` | `123456789` | 10,198 |
-| `root` | `admin` | 9,910 |
-| `ubnt` | `ubnt` | 9,617 |
-| `root` | `xmhdipc` | 9,154 |
+| `guest` | `123456` | 39,141 |
+| `root` | `Zte521` | 31,249 |
+| `root` | `` | 31,202 |
+| `admin` | `admin` | 15,015 |
+| `root` | `root` | 14,743 |
+| `telnet` | `telnet` | 14,553 |
+| `admin` | `1234` | 14,075 |
+| `admin` | `123456789` | 10,325 |
+| `root` | `admin` | 10,184 |
+| `ubnt` | `ubnt` | 9,648 |
+| `root` | `xmhdipc` | 9,174 |
 
 Only pairs tried at least three times by two or more independent addresses are listed. A pair guessed by several unrelated bots is a botnet dictionary entry; a single sighting might be a real person's password typed at the wrong host.
 
 ## What they thought this was
 
-- embedded web server (boa/goform) — 188 addresses
-- DVR / IP camera (OEM default) — 97 addresses
-- GPON/ONT fibre terminal — 92 addresses
-- DrayTek router — 55 addresses
-- ZTE CPE — 54 addresses
-- Huawei HG gateway — 53 addresses
-- IoT OEM default account — 43 addresses
+- embedded web server (boa/goform) — 189 addresses
+- DVR / IP camera (OEM default) — 99 addresses
+- GPON/ONT fibre terminal — 94 addresses
+- DrayTek router — 56 addresses
+- Huawei HG gateway — 55 addresses
+- ZTE CPE — 53 addresses
+- IoT OEM default account — 41 addresses
 - firmware backdoor account — 37 addresses
 
 Inferred from the credentials and request paths chosen, which only make sense against those device families. It describes what the attacker was hunting, not anything about this machine.
@@ -119,4 +119,4 @@ Inferred from the credentials and request paths chosen, which only make sense ag
 
 Indicators, samples and per-address write-ups: https://github.com/1Birdo/lyrebird-intel
 
-*Generated 2026-12-18 18:13 UTC.*
+*Generated 2026-12-19 00:11 UTC.*
