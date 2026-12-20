@@ -59,10 +59,10 @@
  ],
  "funnel": {
   "connected": 3266,
-  "delivered_sample": 123,
+  "delivered_sample": 121,
   "fetched_payload": 146,
   "ran_commands": 1272,
-  "returned": 1935,
+  "returned": 1937,
   "tried_creds": 776
  },
  "samples": [
@@ -144,23 +144,23 @@
   ],
   [
    "DVR / IP camera (OEM default)",
-   132
+   131
   ],
   [
    "GPON/ONT fibre terminal",
    123
   ],
   [
-   "ZTE CPE",
-   83
+   "DrayTek router",
+   84
   ],
   [
-   "DrayTek router",
+   "ZTE CPE",
    82
   ],
   [
    "Huawei HG gateway",
-   73
+   71
   ],
   [
    "IoT OEM default account",
@@ -168,7 +168,7 @@
   ],
   [
    "firmware backdoor account",
-   50
+   48
   ],
   [
    "ISP-branded DSL gateway",
@@ -176,7 +176,7 @@
   ],
   [
    "SMC Networks CPE",
-   20
+   17
   ],
   [
    "WordPress",
@@ -320,108 +320,108 @@
   ],
   [
    "root/Zte521",
-   43347
+   42702
   ],
   [
    "root/",
-   32756
+   33209
   ],
   [
    "root/7ujMko0admin",
-   25435
+   25173
   ],
   [
    "root/e2008jl",
-   23703
+   23688
   ],
   [
    "admin/admin",
-   19407
+   19045
   ],
   [
    "888888/888888",
-   19074
+   18952
   ],
   [
    "root/root",
-   17356
-  ],
-  [
-   "guest/123456",
-   14495
+   16702
   ],
   [
    "admin/smcadmin",
-   14287
-  ],
-  [
-   "admin/qwerty",
-   13421
+   14244
   ],
   [
    "root/anko",
-   13018
+   12973
+  ],
+  [
+   "admin/qwerty",
+   12920
   ],
   [
    "root/admin",
-   12691
+   12542
   ],
   [
    "root/12341234",
-   12359
+   12342
   ],
   [
    "root/password",
-   12207
+   12273
   ],
   [
-   "root/hi3518",
-   11767
+   "guest/123456",
+   11530
   ],
   [
    "guest/guest",
-   11302
+   11403
+  ],
+  [
+   "root/hi3518",
+   11317
   ],
   [
    "admin/1234",
-   11120
+   11099
   ],
   [
    "root/54321",
-   10917
-  ],
-  [
-   "root/xc3511",
-   10466
+   10910
   ],
   [
    "8ehomeasb/8ehomeasb",
-   10460
+   10458
   ],
   [
    "root/kopp",
-   10385
+   10291
+  ],
+  [
+   "root/xc3511",
+   10120
   ],
   [
    "admin1/password",
-   9727
+   9496
   ],
   [
    "root/zyad1234",
-   8207
+   8188
   ],
   [
    "admin/password",
-   8168
+   8089
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 334,
-  "distinct_credentials": 2220,
-  "distinct_payload_urls": 496,
+  "distinct_c2_hosts": 329,
+  "distinct_credentials": 2174,
+  "distinct_payload_urls": 485,
   "events": 8370790,
-  "new_sources": 3036,
-  "shared_c2_hosts": 79,
+  "new_sources": 3102,
+  "shared_c2_hosts": 75,
   "sources": 3266
  },
  "window": {

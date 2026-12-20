@@ -2,15 +2,15 @@
  "cves": [
   {
    "cve": "CVE-2017-0144",
-   "sources": 309
+   "sources": 320
   },
   {
    "cve": "CVE-2021-35394",
-   "sources": 193
+   "sources": 194
   },
   {
    "cve": "CVE-2022-0543",
-   "sources": 16
+   "sources": 17
   },
   {
    "cve": "CVE-2016-6277",
@@ -50,12 +50,12 @@
   }
  ],
  "funnel": {
-  "connected": 2839,
+  "connected": 2952,
   "delivered_sample": 114,
-  "fetched_payload": 129,
-  "ran_commands": 1047,
-  "returned": 1730,
-  "tried_creds": 586
+  "fetched_payload": 130,
+  "ran_commands": 1073,
+  "returned": 1780,
+  "tried_creds": 599
  },
  "samples": [
   "03020da191e12bf57efdf02b0b4e59f2c2ce47342768057b424149bdb7ba654d",
@@ -103,7 +103,6 @@
   "83db3c9fccd35780dda8f30ea780aefb24af2f3ebdeecb0692549c5e89268ff7",
   "83ddfa1fc2f03c60538498d73de3d5f90abf92983b3a3d2137c408baf4cca2a3",
   "87e0f20087e7abb2b5146b2cd2fd1633103e3532f243cfcecac9aadceb8437b8",
-  "8cb3e7ca7d29207906f3868ad099a1a2d74b67be4072e666d1e566cb126f92cf",
   "8d43407158818d7f3e03cc0a6ae6d789e9e393467ba847a998214eb4e292b989",
   "8ee78dd29bbd2150c6fb81369141cf6d9cb7192851de4fb772780240c2d37f94",
   "915689c4e1e160b46c6b6c1d450a2e30cda27622f862c7ce0600ae0669cacc9c",
@@ -113,6 +112,7 @@
   "9b05082d1d5b6048d73a5f3c699fd219b170fff0c4c2a04ef17c50fa1af28c48",
   "9da4d0ffc06c32419c7ff25957d490ae6a95d628c4789bf9dc40da83fa01baed",
   "9df863922943954e722c6b76d04896b6b94228cc6fa8aeab0999c0ca5aea1488",
+  "a42afdb8fe3770d094d1a8fa541d2a29a681f983def89e6459ffc4021234ca2c",
   "a5465edd7d25ec455cfc82ce90cd3970420e4b4e273e516b7baf98110043489e",
   "a9cb4cdd450ec23fd5c230914c333b0ecdc2ae2bfadefc58109d1ebbe2618efc",
   "a9fac398a8bc220f1ae88cbf80c130cbb279e51ee9378b7c5326dcc7008b5f5a",
@@ -155,31 +155,31 @@
  "targets": [
   [
    "embedded web server (boa/goform)",
-   206
+   207
   ],
   [
    "DVR / IP camera (OEM default)",
-   115
+   114
   ],
   [
    "GPON/ONT fibre terminal",
-   106
+   107
   ],
   [
    "DrayTek router",
-   62
+   64
   ],
   [
    "ZTE CPE",
-   60
-  ],
-  [
-   "Huawei HG gateway",
    59
   ],
   [
+   "Huawei HG gateway",
+   58
+  ],
+  [
    "IoT OEM default account",
-   43
+   44
   ],
   [
    "firmware backdoor account",
@@ -187,19 +187,19 @@
   ],
   [
    "ISP-branded DSL gateway",
-   32
+   33
   ],
   [
    "SMC Networks CPE",
    19
   ],
   [
-   "consumer router admin",
+   "WordPress",
    7
   ],
   [
-   "WordPress",
-   6
+   "consumer router admin",
+   7
   ],
   [
    "Java middleware",
@@ -323,7 +323,7 @@
  "top_credentials": [
   [
    "root/",
-   55179
+   56958
   ],
   [
    "administrator/",
@@ -331,105 +331,105 @@
   ],
   [
    "guest/123456",
-   38125
+   38118
   ],
   [
    "root/Zte521",
-   35909
+   35923
   ],
   [
    "admin/admin",
-   15169
+   15190
   ],
   [
    "telnet/telnet",
-   14711
+   14783
   ],
   [
    "admin/1234",
-   14257
+   14500
   ],
   [
    "root/root",
-   13781
+   13981
   ],
   [
    "root/admin",
-   10848
+   12033
   ],
   [
    "admin/gpon@Vnt00",
-   10611
+   10597
   ],
   [
    "admin/123456789",
-   10357
+   10427
   ],
   [
    "ubnt/ubnt",
-   9702
+   9674
   ],
   [
    "root/hi3518",
-   9280
+   9431
   ],
   [
    "root/xmhdipc",
-   9167
-  ],
-  [
-   "root/xc3511",
-   8342
+   9309
   ],
   [
    "root/e2008jl",
-   8208
+   8452
   ],
   [
-   "0/0",
-   7130
+   "root/xc3511",
+   8412
   ],
   [
    "admin/qwerty",
-   6930
+   7053
   ],
   [
    "guest/guest",
-   6769
+   6935
+  ],
+  [
+   "support/support",
+   6722
   ],
   [
    "super/super",
-   6698
+   6648
   ],
   [
    "admin/888888",
-   6209
+   6266
   ],
   [
    "admin1/password",
-   6115
+   6232
   ],
   [
    "admin/123456",
-   5940
+   6057
   ],
   [
    "888888/888888",
-   5713
+   5691
   ],
   [
    "root/12345",
-   5495
+   5535
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 315,
-  "distinct_credentials": 1885,
-  "distinct_payload_urls": 477,
-  "events": 6667958,
-  "new_sources": 2321,
-  "shared_c2_hosts": 71,
-  "sources": 2839
+  "distinct_credentials": 1860,
+  "distinct_payload_urls": 476,
+  "events": 7120060,
+  "new_sources": 2436,
+  "shared_c2_hosts": 70,
+  "sources": 2952
  },
  "window": {
   "days": 7,
