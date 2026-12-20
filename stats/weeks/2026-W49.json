@@ -86,7 +86,7 @@
   ],
   [
    "IoT OEM default account",
-   18
+   15
   ],
   [
    "firmware backdoor account",
@@ -230,39 +230,39 @@
   ],
   [
    "root/root",
-   12183
+   12178
   ],
   [
    "guest/123456",
-   11429
-  ],
-  [
-   "root/Zte521",
-   4923
+   11424
   ],
   [
    "0/0",
-   4902
+   4941
+  ],
+  [
+   "root/Zte521",
+   4939
   ],
   [
    "admin/admin",
-   4640
+   4647
   ],
   [
    "ubnt/ubnt",
-   4544
+   4571
   ],
   [
    "support/support123",
-   3732
+   3737
   ],
   [
    "admin/1111",
-   3603
+   3666
   ],
   [
    "root/hi3518",
-   3346
+   3358
   ],
   [
    "8ehomeasb/8ehomeasb",
@@ -270,23 +270,23 @@
   ],
   [
    "cht/chtsgpon",
-   2808
-  ],
-  [
-   "root/system",
-   2453
+   2839
   ],
   [
    "Administrator/admin",
-   2450
+   2454
+  ],
+  [
+   "root/system",
+   2448
   ],
   [
    "root/2011vesta",
-   2338
+   2364
   ],
   [
    "root/",
-   2092
+   2095
   ],
   [
    "root/xc3511",
@@ -294,7 +294,7 @@
   ],
   [
    "root/admin",
-   1844
+   1857
   ],
   [
    "test1/test1",
@@ -302,33 +302,33 @@
   ],
   [
    "root/123456",
-   1420
+   1431
   ],
   [
    "root/1234567890",
-   1332
-  ],
-  [
-   "admin/1234",
-   1319
+   1321
   ],
   [
    "support/support",
-   1306
+   1321
+  ],
+  [
+   "admin/1234",
+   1311
   ],
   [
    "root/12345678",
-   1250
+   1268
   ],
   [
    "admin/aquario",
-   1245
+   1257
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 163,
-  "distinct_credentials": 732,
-  "distinct_payload_urls": 229,
+  "distinct_c2_hosts": 164,
+  "distinct_credentials": 738,
+  "distinct_payload_urls": 230,
   "events": 1341186,
   "new_sources": 557,
   "shared_c2_hosts": 33,

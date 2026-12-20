@@ -2,11 +2,11 @@
  "cves": [
   {
    "cve": "CVE-2017-0144",
-   "sources": 320
+   "sources": 334
   },
   {
    "cve": "CVE-2021-35394",
-   "sources": 194
+   "sources": 198
   },
   {
    "cve": "CVE-2022-0543",
@@ -41,6 +41,10 @@
    "sources": 2
   },
   {
+   "cve": "CVE-2016-20017",
+   "sources": 1
+  },
+  {
    "cve": "CVE-2018-13379",
    "sources": 1
   },
@@ -50,12 +54,12 @@
   }
  ],
  "funnel": {
-  "connected": 2952,
-  "delivered_sample": 114,
-  "fetched_payload": 130,
-  "ran_commands": 1073,
-  "returned": 1780,
-  "tried_creds": 599
+  "connected": 3047,
+  "delivered_sample": 116,
+  "fetched_payload": 134,
+  "ran_commands": 1115,
+  "returned": 1847,
+  "tried_creds": 608
  },
  "samples": [
   "03020da191e12bf57efdf02b0b4e59f2c2ce47342768057b424149bdb7ba654d",
@@ -143,6 +147,7 @@
   "ea66986c22b11851d150829053c4b9d8d62c55a8c68d3d2aaff3b45526527579",
   "ed57441c62aea5ffc37c9f184eef249a9e236ddd3bad9fe6ec7d5db8a794ce7c",
   "edd69eb439858b98d6da6fe1204c411700a9e5b438a627896b60b845a38bccdd",
+  "ef1f5de3f7a4116d6e52d3a363f6b22963931acf48f9d2f579e3a3e159cdd83d",
   "f4f81e8863b2a8c3b49f385768110d13dfb9d4918c0620181526bb9f2d0834d7",
   "f74a8b06db4f8f48f4a19ea5c01bade2a0dfb9290c4ed04a3f1a3eaa298a843d",
   "f7b249f16769acd6b444d3ea9e9058b6c15d69c8c05d1300ff3ed6fd567e4a97",
@@ -155,15 +160,15 @@
  "targets": [
   [
    "embedded web server (boa/goform)",
-   207
+   211
   ],
   [
    "DVR / IP camera (OEM default)",
-   114
+   118
   ],
   [
    "GPON/ONT fibre terminal",
-   107
+   109
   ],
   [
    "DrayTek router",
@@ -171,19 +176,19 @@
   ],
   [
    "ZTE CPE",
-   59
+   61
   ],
   [
    "Huawei HG gateway",
-   58
+   60
   ],
   [
    "IoT OEM default account",
-   44
+   48
   ],
   [
    "firmware backdoor account",
-   39
+   41
   ],
   [
    "ISP-branded DSL gateway",
@@ -191,7 +196,7 @@
   ],
   [
    "SMC Networks CPE",
-   19
+   21
   ],
   [
    "WordPress",
@@ -264,15 +269,15 @@
    6
   ],
   [
+   "119.187.216.31",
+   5
+  ],
+  [
    "65.99.181.12",
    5
   ],
   [
    "100.10.7.223",
-   4
-  ],
-  [
-   "119.187.216.31",
    4
   ],
   [
@@ -323,7 +328,7 @@
  "top_credentials": [
   [
    "root/",
-   56958
+   59178
   ],
   [
    "administrator/",
@@ -331,105 +336,105 @@
   ],
   [
    "guest/123456",
-   38118
+   38119
   ],
   [
    "root/Zte521",
-   35923
+   36067
   ],
   [
    "admin/admin",
-   15190
-  ],
-  [
-   "telnet/telnet",
-   14783
+   15592
   ],
   [
    "admin/1234",
-   14500
+   15002
+  ],
+  [
+   "telnet/telnet",
+   14834
   ],
   [
    "root/root",
-   13981
+   14286
   ],
   [
    "root/admin",
-   12033
+   13415
   ],
   [
    "admin/gpon@Vnt00",
-   10597
+   10835
   ],
   [
    "admin/123456789",
-   10427
-  ],
-  [
-   "ubnt/ubnt",
-   9674
+   10463
   ],
   [
    "root/hi3518",
-   9431
+   9730
+  ],
+  [
+   "ubnt/ubnt",
+   9713
   ],
   [
    "root/xmhdipc",
-   9309
+   9448
   ],
   [
    "root/e2008jl",
-   8452
-  ],
-  [
-   "root/xc3511",
-   8412
-  ],
-  [
-   "admin/qwerty",
-   7053
-  ],
-  [
-   "guest/guest",
-   6935
+   8672
   ],
   [
    "support/support",
-   6722
+   8616
+  ],
+  [
+   "root/xc3511",
+   8494
+  ],
+  [
+   "admin/qwerty",
+   7207
   ],
   [
    "super/super",
-   6648
+   6905
+  ],
+  [
+   "guest/guest",
+   6864
   ],
   [
    "admin/888888",
-   6266
+   6545
   ],
   [
    "admin1/password",
-   6232
+   6349
   ],
   [
    "admin/123456",
-   6057
+   6189
   ],
   [
    "888888/888888",
-   5691
+   5692
   ],
   [
-   "root/12345",
-   5535
+   "8ehomeasb/8ehomeasb",
+   5671
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 315,
-  "distinct_credentials": 1860,
-  "distinct_payload_urls": 476,
-  "events": 7120060,
-  "new_sources": 2436,
+  "distinct_c2_hosts": 321,
+  "distinct_credentials": 1939,
+  "distinct_payload_urls": 483,
+  "events": 7676139,
+  "new_sources": 2515,
   "shared_c2_hosts": 70,
-  "sources": 2952
+  "sources": 3047
  },
  "window": {
   "days": 7,
