@@ -93,11 +93,11 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   69
+   70
   ],
   [
    "GPON/ONT fibre terminal",
-   61
+   62
   ],
   [
    "ZTE CPE",
@@ -116,12 +116,12 @@
    26
   ],
   [
-   "IoT OEM default account",
-   22
+   "ISP-branded DSL gateway",
+   21
   ],
   [
-   "ISP-branded DSL gateway",
-   20
+   "IoT OEM default account",
+   21
   ],
   [
    "SMC Networks CPE",
@@ -253,7 +253,7 @@
  "top_credentials": [
   [
    "root/7ujMko0admin",
-   23972
+   23973
   ],
   [
    "administrator/",
@@ -261,23 +261,23 @@
   ],
   [
    "guest/123456",
-   15013
+   15232
   ],
   [
    "root/root",
-   13181
+   13406
   ],
   [
    "0/0",
-   7090
+   7130
   ],
   [
    "admin/admin",
-   6848
+   6857
   ],
   [
    "root/Zte521",
-   6678
+   6700
   ],
   [
    "draytek/1234",
@@ -285,27 +285,27 @@
   ],
   [
    "ubnt/ubnt",
-   4665
+   4683
   ],
   [
    "admin/1234567890",
    4522
   ],
   [
-   "root/samsung",
-   4210
+   "support/support123",
+   4227
   ],
   [
-   "support/support123",
-   4145
+   "root/samsung",
+   4215
   ],
   [
    "cht/chtsgpon",
-   3990
+   4022
   ],
   [
    "root/hi3518",
-   3918
+   3932
   ],
   [
    "8ehomeasb/8ehomeasb",
@@ -313,7 +313,7 @@
   ],
   [
    "admin/1111",
-   3497
+   3575
   ],
   [
    "root/1111",
@@ -321,40 +321,40 @@
   ],
   [
    "root/",
-   2519
-  ],
-  [
-   "Administrator/admin",
-   2495
+   2521
   ],
   [
    "root/system",
-   2437
+   2507
+  ],
+  [
+   "Administrator/admin",
+   2484
   ],
   [
    "admin/gpon",
-   2431
+   2422
   ],
   [
    "root/2011vesta",
-   2351
+   2397
   ],
   [
    "root/xc3511",
-   2301
+   2302
   ],
   [
    "root/admin",
-   2037
+   2038
   ],
   [
    "supervisor/supervisor",
-   2002
+   2003
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 184,
-  "distinct_credentials": 1275,
+  "distinct_credentials": 1288,
   "distinct_payload_urls": 257,
   "events": 2373068,
   "new_sources": 978,
