@@ -39,7 +39,6 @@ These fired for the sessions that delivered the file, not for the file itself.
 - Apache HTTP Server Path Traversal / RCE
 - OS Command Injection
 - PHP-CGI Argument Injection RCE
-- PHPUnit eval-stdin.php RCE
 - Path Traversal / Local File Inclusion
 - Webshell Upload / PHP Code Injection
 

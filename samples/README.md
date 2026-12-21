@@ -2,7 +2,7 @@
 
 > **Warning: live malware.** These are live malware samples, captured inert. Each archive is a ZIP encrypted with the password `infected` — the convention for distributing malware, so nothing unpacks by accident and antivirus does not quarantine a clone. It is not secrecy. Handle only in an isolated analysis environment, and never execute anything here.
 
-134 hashes in 110 families; 110 archives. 2 archive(s) carry text with this sensor's own address rewritten to `[sensor]`; 0 hash(es) are listed without their bytes.
+126 hashes in 103 families; 103 archives. 2 archive(s) carry text with this sensor's own address rewritten to `[sensor]`; 0 hash(es) are listed without their bytes.
 
 ## Opening an archive
 
@@ -19,7 +19,7 @@ One archive per variant family: near-identical samples (the same dropper staged 
 
 | family | members | type | arch | first seen | last seen | VirusTotal | archive |
 |---|---|---|---|---|---|---|---|
-| [`b158932412a1d51e`](families/b158932412a1d51e/README.md) | 15 | unknown binary | — | 2026-12-06 | 2026-12-20 | not looked up | [`19b33ecbcc8d4c2d…`](19b33ecbcc8d4c2da2689c4796309107515d8e8d29cc1a5a3b3a2b46778e8746.zip) |
+| [`b158932412a1d51e`](families/b158932412a1d51e/README.md) | 14 | unknown binary | — | 2026-12-06 | 2026-12-21 | not looked up | [`19b33ecbcc8d4c2d…`](19b33ecbcc8d4c2da2689c4796309107515d8e8d29cc1a5a3b3a2b46778e8746.zip) |
 | [`8fe96b7912660da3`](families/8fe96b7912660da3/README.md) | 7 | ASCII text, unidentified | — | 2026-12-14 | 2026-12-18 | not looked up | [`c124b9215eb1a47d…`](c124b9215eb1a47de6174521c99c834ccf284de75210d995bde9a35a118c8bc7.zip) |
 | [`640ed5deb02b0a57`](families/640ed5deb02b0a57/README.md) | 2 | ELF 64-bit executable (Linux/Unix) | x86_64 | 2026-11-25 | 2026-12-15 | not looked up | [`44ea69f92c6cfd54…`](44ea69f92c6cfd540aae61378d5214929075c171bc7915c81dccd3fd1b8b18cf.zip) |
 | [`a549a8c3165845bf`](families/a549a8c3165845bf/README.md) | 2 | ASCII text, unidentified | — | 2026-12-15 | 2026-12-15 | not looked up | [`1d7f7e4718519e37…`](1d7f7e4718519e3741469be7814207d4d4d898da883be4548c0073ed8419483e.zip) |
@@ -53,7 +53,6 @@ One archive per variant family: near-identical samples (the same dropper staged 
 | [`3cf700cfdc3af202`](families/3cf700cfdc3af202/README.md) | 1 | ASCII text, unidentified | — | 2026-12-12 | 2026-12-16 | not looked up | [`486d9affb60dbb00…`](486d9affb60dbb0063b03d8e23a6ccf6364ce203dc3a9f56f20e750eb41ecade.zip) |
 | [`3ece48bef966c026`](families/3ece48bef966c026/README.md) | 1 | unknown binary | — | 2026-12-17 | 2026-12-17 | not looked up | [`5f06080762687afb…`](5f06080762687afbac93c4751abf6af8d9d38b927c4a25d729ccca25ee556fea.zip) |
 | [`408a582153236514`](families/408a582153236514/README.md) | 1 | ASCII text, unidentified | — | 2026-12-13 | 2026-12-13 | not looked up | [`e323be79602a7bff…`](e323be79602a7bffe34aaef1b2ab024a82029dca131d58698b9f8beb3834cf1e.zip) |
-| [`4444c6e8670b4960`](families/4444c6e8670b4960/README.md) | 1 | ASCII text, unidentified | — | 2026-12-06 | 2026-12-06 | not looked up | [`ed968e840d10d2d3…`](ed968e840d10d2d313a870bc131a4e2c311d7ad09bdf32b3418147221f51a6e2.zip) |
 | [`44f690ff72c9a95f`](families/44f690ff72c9a95f/README.md) | 1 | ASCII text, unidentified | — | 2026-12-15 | 2026-12-15 | not looked up | [`d0d09ea0a2515cbd…`](d0d09ea0a2515cbdd0c18527b108e28e23edf8420f9c0d3ab303f597bec9e89e.zip) |
 | [`4a316ffc56ce967e`](families/4a316ffc56ce967e/README.md) | 1 | unknown binary | — | 2026-12-14 | 2026-12-14 | not looked up | [`5bafbeb242830560…`](5bafbeb2428305601fcfc9f28f2c61fd29f182166c2a790a2702cac37bc4038a.zip) |
 | [`4abcc64098062771`](families/4abcc64098062771/README.md) | 1 | unknown binary | — | 2026-12-20 | 2026-12-20 | not looked up | [`d8afe526ea0bde4c…`](d8afe526ea0bde4c969ba18d1788eceebe5bd3a8df91b1a84de0d19c7f0c76ae.zip) |
@@ -68,7 +67,6 @@ One archive per variant family: near-identical samples (the same dropper staged 
 | [`5bc8272df4d8c4ec`](families/5bc8272df4d8c4ec/README.md) | 1 | ASCII text, unidentified | — | 2026-12-13 | 2026-12-13 | not looked up | [`ce5c3a261863e49b…`](ce5c3a261863e49b9e195c0e8a52e1b0047026f740d621a9a712318ae7eacb62.zip) |
 | [`5dab02e7e9f06bf2`](families/5dab02e7e9f06bf2/README.md) | 1 | ELF 64-bit executable (Linux/Unix) | x86_64 | 2026-12-08 | 2026-12-18 | not looked up | [`d515b78dcc76a034…`](d515b78dcc76a0345a7d56b68e147baa62cd25c8a08413c3d3d9d9f33f643e25.zip) |
 | [`5e58ce29facc10b6`](families/5e58ce29facc10b6/README.md) | 1 | ASCII text, unidentified | — | 2026-12-09 | 2026-12-13 | not looked up | [`83db3c9fccd35780…`](83db3c9fccd35780dda8f30ea780aefb24af2f3ebdeecb0692549c5e89268ff7.zip) |
-| [`62e42acc7f884366`](families/62e42acc7f884366/README.md) | 1 | unknown binary | — | 2026-12-06 | 2026-12-06 | not looked up | [`ef1f5de3f7a4116d…`](ef1f5de3f7a4116d6e52d3a363f6b22963931acf48f9d2f579e3a3e159cdd83d.zip) |
 | [`665f0b36fb169b55`](families/665f0b36fb169b55/README.md) | 1 | ASCII text, unidentified | — | 2026-12-16 | 2026-12-16 | not looked up | [`fba75a1723dbae86…`](fba75a1723dbae8624e1ca613dd89a6aaa1e348417aa1259ca73f5e9f59992fc.zip) |
 | [`69b755b998d2c745`](families/69b755b998d2c745/README.md) | 1 | ASCII text, unidentified | — | 2026-12-16 | 2026-12-16 | not looked up | [`4d11786cb24f8d82…`](4d11786cb24f8d822dc3ba4746547d0065fc7a04d206870f5fa223fbf5d083f9.zip) |
 | [`6ba597da00c94609`](families/6ba597da00c94609/README.md) | 1 | ASCII text, unidentified | — | 2026-12-16 | 2026-12-16 | not looked up | [`1b8fc3253a0fab0e…`](1b8fc3253a0fab0ee07c926c5108776f93d7fe0e697688683c5c41d5d4258c01.zip) |
@@ -86,7 +84,7 @@ One archive per variant family: near-identical samples (the same dropper staged 
 | [`92cff0f17a76a4fb`](families/92cff0f17a76a4fb/README.md) | 1 | unknown binary | — | 2026-12-19 | 2026-12-19 | not looked up | [`2dbe66e2c60dc218…`](2dbe66e2c60dc21874d9260e8d53e2a5e7011982af2e32ba75421f4c485298fd.zip) |
 | [`93a8c8a79847f692`](families/93a8c8a79847f692/README.md) | 1 | ASCII text, unidentified | — | 2026-12-16 | 2026-12-16 | not looked up | [`1088df7265898e91…`](1088df7265898e910f475c427ae93799ce709805075dc9d2dcfdc54703ab7c89.zip) |
 | [`9a9a09d3fd0aaafb`](families/9a9a09d3fd0aaafb/README.md) | 1 | ASCII text, unidentified | — | 2026-12-15 | 2026-12-15 | not looked up | [`239ac9b0ba981f07…`](239ac9b0ba981f07efdcb596b229626b71f62ae09a265500330bd3dd44899e0f.zip) |
-| [`9d45f0b6306a87db`](families/9d45f0b6306a87db/README.md) | 1 | ASCII text, unidentified | — | 2026-12-06 | 2026-12-10 | not looked up | [`d9e25aa475f86668…`](d9e25aa475f866684551bd0d041210551bd2927249b3bc58e2247e66cb7393c2.zip) |
+| [`9d45f0b6306a87db`](families/9d45f0b6306a87db/README.md) | 1 | ASCII text, unidentified | — | 2026-12-10 | 2026-12-10 | not looked up | [`d9e25aa475f86668…`](d9e25aa475f866684551bd0d041210551bd2927249b3bc58e2247e66cb7393c2.zip) |
 | [`a09c64dc7bb093f6`](families/a09c64dc7bb093f6/README.md) | 1 | ASCII text, unidentified | — | 2026-12-15 | 2026-12-15 | not looked up | [`b876934af3a989d1…`](b876934af3a989d1c20c5512a05b95b8f19dcc6b0e7540a3be59fbd1c16f87b9.zip) |
 | [`a2dd65d277188638`](families/a2dd65d277188638/README.md) | 1 | ELF 32-bit executable (Linux/Unix) | arm | 2026-11-17 | 2026-12-09 | not looked up | [`981c28fcd7d23759…`](981c28fcd7d23759770eb64c177d48ee5dc43967478a998402f338138bb5e60c.zip) |
 | [`a7cc1c8f57fe4077`](families/a7cc1c8f57fe4077/README.md) | 1 | unknown binary | — | 2026-12-17 | 2026-12-17 | not looked up | [`35c3517e2f7dd8af…`](35c3517e2f7dd8af5ed5f2a12c00fa377d5324042bad1165bb88c4162c047bff.zip) |
@@ -111,16 +109,11 @@ One archive per variant family: near-identical samples (the same dropper staged 
 | [`cf518139f4f7ce41`](families/cf518139f4f7ce41/README.md) | 1 | ELF 32-bit executable (Linux/Unix) | x86 | 2026-12-03 | 2026-12-07 | not looked up | [`c4283306a7b20aa6…`](c4283306a7b20aa6a32ba39c8246653aac5f4ff0fb536ec9471c35f277ee8b00.zip) |
 | [`d2b63630cd0acbd5`](families/d2b63630cd0acbd5/README.md) | 1 | ASCII text, unidentified | — | 2026-12-18 | 2026-12-18 | not looked up | [`8ee78dd29bbd2150…`](8ee78dd29bbd2150c6fb81369141cf6d9cb7192851de4fb772780240c2d37f94.zip) |
 | [`d30ba02f99111ae4`](families/d30ba02f99111ae4/README.md) | 1 | ASCII text, unidentified | — | 2026-12-15 | 2026-12-15 | not looked up | [`5bd043545ae87427…`](5bd043545ae8742738386c54ce7b4221441648d7dbfa219a1da15cc065305ca1.zip) |
-| [`d51c9b6b3666d0f4`](families/d51c9b6b3666d0f4/README.md) | 1 | ASCII text, unidentified | — | 2026-12-06 | 2026-12-06 | not looked up | [`13d48b1211fccf32…`](13d48b1211fccf32107561db348408061239d14354da871d51d50652e5f21cd6.zip) |
 | [`d72b3779fcff9fa7`](families/d72b3779fcff9fa7/README.md) | 1 | unknown binary | — | 2026-12-09 | 2026-12-09 | not looked up | [`b4087ae1500e4287…`](b4087ae1500e42879399775d050e9ce0fbfbb633247b891a5fa5c880ebc416f1.zip) |
 | [`d927b606182823ba`](families/d927b606182823ba/README.md) | 1 | unknown binary | — | 2026-12-13 | 2026-12-13 | not looked up | [`6fdd5c57e36b0959…`](6fdd5c57e36b095992e5a89c240b51dcff262132f3f188740b16c598184f4a1f.zip) |
 | [`dbf87b7398ff82ff`](families/dbf87b7398ff82ff/README.md) | 1 | ASCII text, unidentified | — | 2026-12-16 | 2026-12-16 | not looked up | [`d009c2eb868808fb…`](d009c2eb868808fbb355b4aa98079fef6120b4772659e7d7a5f72ac84782e2b6.zip) |
-| [`df471f83cbb1c4e3`](families/df471f83cbb1c4e3/README.md) | 1 | ASCII text, unidentified | — | 2026-12-06 | 2026-12-06 | not looked up | [`e2ac6eeff0f03c50…`](e2ac6eeff0f03c508e9bec144bb3792c91f8bd6f93d7c2f8d0e50757f3033933.zip) |
 | [`df8355b445cfa97a`](families/df8355b445cfa97a/README.md) | 1 | PHP source (likely webshell) | — | 2026-12-09 | 2026-12-09 | not looked up | [`ee637c722293880e…`](ee637c722293880ee8fe966f8470af4c6df61bc3b026a8cc78b58b3c75e7add3.zip) |
-| [`dffd8e01f5a73674`](families/dffd8e01f5a73674/README.md) | 1 | PHP source (likely webshell) | — | 2026-12-06 | 2026-12-06 | 0/76 engines | [`39fb1ae987e5b03e…`](39fb1ae987e5b03e4e0c6e98fdb53f1257735acf23808833c7017830731ddde0.zip) |
-| [`e01ba24f963196ea`](families/e01ba24f963196ea/README.md) | 1 | unknown binary | — | 2026-12-06 | 2026-12-06 | not looked up | [`97964b43c8d05f78…`](97964b43c8d05f78caf59012f9abdda0d7d7ec7deba7132822750e8c8f9daf82.zip) |
 | [`e1dfb2fc724a16db`](families/e1dfb2fc724a16db/README.md) | 1 | ASCII text, unidentified | — | 2026-12-09 | 2026-12-09 | not looked up | [`a4be482baf718d60…`](a4be482baf718d602dae6c39c7a558fc9ce48ca2278bc9000d2311183965fbd7.zip) |
-| [`e9003a5818c3fcd2`](families/e9003a5818c3fcd2/README.md) | 1 | ASCII text, unidentified | — | 2026-12-06 | 2026-12-06 | not looked up | [`b6a9bc8049b53e73…`](b6a9bc8049b53e73d5e08839fa6d6eec0fbe49840a3d8527570f896b0ebe9f69.zip) |
 | [`ecc36e66a671b8f5`](families/ecc36e66a671b8f5/README.md) | 1 | ELF 64-bit executable (Linux/Unix) | x86_64 | 2026-12-12 | 2026-12-12 | not looked up | [`834c994cd6a3ced2…`](834c994cd6a3ced2a46617a3f4a6d5fbebd309b77cef515585673840363ae503.zip) |
 | [`ee3c2fcfbb83c984`](families/ee3c2fcfbb83c984/README.md) | 1 | unknown binary | — | 2026-12-13 | 2026-12-13 | not looked up | [`777129d2d82ad768…`](777129d2d82ad768f4f3929ba07070b279c4018ecd99b7e6f6fa2773ba89b3c8.zip) |
 | [`efe55d9e75088bc5`](families/efe55d9e75088bc5/README.md) | 1 | ASCII text, unidentified | — | 2026-12-15 | 2026-12-16 | not looked up | [`5d9851ce9a1f5ff6…`](5d9851ce9a1f5ff6a051e6aea003d8324af6e6b28752df5234560f40f920f7a8.zip) |
