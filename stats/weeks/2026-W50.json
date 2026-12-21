@@ -61,8 +61,8 @@
   "connected": 3266,
   "delivered_sample": 121,
   "fetched_payload": 146,
-  "ran_commands": 1275,
-  "returned": 1939,
+  "ran_commands": 1277,
+  "returned": 1942,
   "tried_creds": 777
  },
  "samples": [
@@ -156,7 +156,7 @@
   ],
   [
    "ZTE CPE",
-   82
+   81
   ],
   [
    "Huawei HG gateway",
@@ -164,7 +164,7 @@
   ],
   [
    "IoT OEM default account",
-   51
+   53
   ],
   [
    "firmware backdoor account",
@@ -172,11 +172,11 @@
   ],
   [
    "ISP-branded DSL gateway",
-   45
+   46
   ],
   [
    "SMC Networks CPE",
-   18
+   17
   ],
   [
    "WordPress",
@@ -320,79 +320,79 @@
   ],
   [
    "root/Zte521",
-   42830
+   42923
   ],
   [
    "root/",
-   33941
+   34384
   ],
   [
    "root/7ujMko0admin",
-   25179
+   25190
   ],
   [
    "root/e2008jl",
-   23715
+   23737
   ],
   [
    "admin/admin",
-   19198
+   19316
   ],
   [
    "888888/888888",
-   18955
+   18956
   ],
   [
    "root/root",
-   16703
+   16709
   ],
   [
    "admin/smcadmin",
-   14246
+   14133
   ],
   [
    "root/anko",
-   13015
+   13037
   ],
   [
    "admin/qwerty",
-   12942
+   12941
   ],
   [
    "root/admin",
-   12568
-  ],
-  [
-   "root/12341234",
-   12340
+   12584
   ],
   [
    "root/password",
-   12334
+   12372
+  ],
+  [
+   "root/12341234",
+   12348
   ],
   [
    "guest/123456",
-   11525
+   11507
   ],
   [
    "root/hi3518",
-   11331
+   11338
   ],
   [
    "guest/guest",
-   11235
+   11248
   ],
   [
    "admin/1234",
-   11106
+   11117
   ],
   [
    "root/54321",
-   10902
+   10909
   ],
   [
    "8ehomeasb/8ehomeasb",
-   10459
+   10464
   ],
   [
    "root/kopp",
@@ -400,28 +400,28 @@
   ],
   [
    "root/xc3511",
-   10150
+   10183
   ],
   [
    "admin1/password",
-   9670
+   9489
   ],
   [
    "root/zyad1234",
-   8210
+   8234
   ],
   [
    "admin/password",
-   8110
+   8113
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 330,
-  "distinct_credentials": 2176,
-  "distinct_payload_urls": 486,
+  "distinct_c2_hosts": 331,
+  "distinct_credentials": 2187,
+  "distinct_payload_urls": 489,
   "events": 8370790,
   "new_sources": 3102,
-  "shared_c2_hosts": 75,
+  "shared_c2_hosts": 77,
   "sources": 3266
  },
  "window": {

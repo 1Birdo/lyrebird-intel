@@ -16,12 +16,12 @@ where it runs.
 
 | path | what |
 |---|---|
-| `iocs/source-ips.csv` | 6,174 attacking addresses with evidence summary |
-| `iocs/payload-urls.csv` | 947 URLs attackers tried to fetch malware from |
-| `iocs/sample-hashes.csv` | 307 delivered samples, hashed and grouped into variant families |
-| `credentials/attempted-credentials.csv` | 3,245 distinct username/password pairs |
-| `samples/` | the captured binaries, zip-encrypted, one archive per variant family |
-| `incidents/` | 3,156 per-address write-ups of reported attacks |
+| `iocs/source-ips.csv` | 6,223 attacking addresses with evidence summary |
+| `iocs/payload-urls.csv` | 955 URLs attackers tried to fetch malware from |
+| `iocs/sample-hashes.csv` | 309 delivered samples, hashed and grouped into variant families |
+| `credentials/attempted-credentials.csv` | 3,330 distinct username/password pairs |
+| `samples/` | the captured binaries, zip-encrypted, one archive per variant family; `INDEX.csv` labels every hash and `README.md` documents it |
+| `incidents/` | 3,180 per-address write-ups of reported attacks |
 
 ## Samples
 
@@ -34,6 +34,11 @@ filenames produces 366 hashes and one specimen; every hash is listed in
 `iocs/sample-hashes.csv` and `samples/INDEX.csv`, and the `variant_of` column
 names the hash whose archive holds the family's bytes. The variants differ
 only in the parts the key normalises (filenames, addresses, ports, tokens).
+
+Every hash is labelled in `samples/INDEX.csv` (hashes, type, architecture,
+family, first and last seen, delivery, detections, ATT&CK, VirusTotal), with
+every column documented in [`samples/README.md`](samples/README.md) and one page
+per family under `samples/families/`.
 
 **Everything here is hostile.** Analyse only in an isolated environment.
 
@@ -62,4 +67,4 @@ Data is published for research and defensive use.
 
 ---
 
-*Generated 2026-12-20 17:24 UTC.*
+*Generated 2026-12-21 01:20 UTC.*

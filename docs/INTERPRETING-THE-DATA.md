@@ -61,6 +61,15 @@ system was compromised to produce this data.**
   staged under random filenames, or the same binary with another address
   compiled in); `variant_of` names the one hash whose archive carries the
   family's bytes.
+- **`samples/INDEX.csv`** — every hash with its label: type and architecture
+  from the headers, the variant family, first and last seen, how it arrived,
+  the detections and ATT&CK techniques **of the session that delivered it**
+  (not verdicts on the file), and the VirusTotal and MalwareBazaar results where
+  they were asked. A blank VirusTotal column means *never looked up*, not *zero
+  detections*. `samples/README.md` explains every column, and each family has a
+  page under `samples/families/`. A sample marked `redacted` is a script that
+  named the honeypot's own address; the archived copy has `[sensor]` in its
+  place and is otherwise byte-for-byte as captured.
 - **`incidents/`** — a readable account of one source's activity. These describe
   technique and sequence. They deliberately stop short of attribution.
 
@@ -102,4 +111,4 @@ you control, not as a set of conclusions to *import*.
 
 ---
 
-*Generated 2026-12-20 17:24 UTC.*
+*Generated 2026-12-21 01:20 UTC.*

@@ -1,0 +1,268 @@
+{
+ "cves": [],
+ "funnel": {
+  "connected": 5,
+  "fetched_payload": 4,
+  "ran_commands": 4,
+  "returned": 4,
+  "tried_creds": 4
+ },
+ "samples": [],
+ "targets": [
+  [
+   "DrayTek router",
+   4
+  ],
+  [
+   "GPON/ONT fibre terminal",
+   4
+  ],
+  [
+   "DVR / IP camera (OEM default)",
+   3
+  ],
+  [
+   "Huawei HG gateway",
+   3
+  ],
+  [
+   "ISP-branded DSL gateway",
+   2
+  ],
+  [
+   "ZTE CPE",
+   2
+  ],
+  [
+   "IoT OEM default account",
+   1
+  ],
+  [
+   "SMC Networks CPE",
+   1
+  ],
+  [
+   "firmware backdoor account",
+   1
+  ]
+ ],
+ "top_c2_hosts": [
+  [
+   "100.10.7.223",
+   1
+  ],
+  [
+   "100.20.0.109",
+   1
+  ],
+  [
+   "103.203.210.102",
+   1
+  ],
+  [
+   "105.225.34.180",
+   1
+  ],
+  [
+   "112.226.15.183",
+   1
+  ],
+  [
+   "112.248.107.46",
+   1
+  ],
+  [
+   "113.235.15.208",
+   1
+  ],
+  [
+   "113.239.246.139",
+   1
+  ],
+  [
+   "116.138.202.124",
+   1
+  ],
+  [
+   "120.28.196.250",
+   1
+  ],
+  [
+   "123.12.229.113",
+   1
+  ],
+  [
+   "123.129.135.252",
+   1
+  ],
+  [
+   "123.4.158.25",
+   1
+  ],
+  [
+   "124.6.167.121",
+   1
+  ],
+  [
+   "171.114.226.194",
+   1
+  ],
+  [
+   "171.83.108.38",
+   1
+  ],
+  [
+   "180.157.47.122",
+   1
+  ],
+  [
+   "180.212.167.131",
+   1
+  ],
+  [
+   "182.121.229.134",
+   1
+  ],
+  [
+   "196.190.69.149",
+   1
+  ],
+  [
+   "203.101.186.53",
+   1
+  ],
+  [
+   "210.208.110.147",
+   1
+  ],
+  [
+   "211.158.184.252",
+   1
+  ],
+  [
+   "218.24.16.24",
+   1
+  ],
+  [
+   "222.141.106.224",
+   1
+  ]
+ ],
+ "top_credentials": [
+  [
+   "root/",
+   25882
+  ],
+  [
+   "root/admin",
+   3365
+  ],
+  [
+   "root/12345",
+   2841
+  ],
+  [
+   "root/Zte521",
+   1280
+  ],
+  [
+   "admin/admin",
+   934
+  ],
+  [
+   "admin/1234",
+   885
+  ],
+  [
+   "service/service",
+   724
+  ],
+  [
+   "root/hi3518",
+   717
+  ],
+  [
+   "root/root",
+   683
+  ],
+  [
+   "root/xmhdipc",
+   629
+  ],
+  [
+   "admin/CTLSupport12",
+   475
+  ],
+  [
+   "8ehomeasb/8ehomeasb",
+   378
+  ],
+  [
+   "admin/h@32LuyD",
+   371
+  ],
+  [
+   "root/Fireitup",
+   366
+  ],
+  [
+   "admin/888888",
+   361
+  ],
+  [
+   "root/system",
+   358
+  ],
+  [
+   "admin/123456",
+   355
+  ],
+  [
+   "admin/gpon@Vnt00",
+   355
+  ],
+  [
+   "keomeo/keomeo",
+   355
+  ],
+  [
+   "admin/12345678",
+   352
+  ],
+  [
+   "root/54321",
+   350
+  ],
+  [
+   "admin/epicrouter",
+   342
+  ],
+  [
+   "root/gpon",
+   327
+  ],
+  [
+   "admin/pass",
+   325
+  ],
+  [
+   "root/888888",
+   325
+  ]
+ ],
+ "totals": {
+  "distinct_c2_hosts": 28,
+  "distinct_credentials": 114,
+  "distinct_payload_urls": 35,
+  "events": 81,
+  "new_sources": 1,
+  "shared_c2_hosts": 0,
+  "sources": 5
+ },
+ "window": {
+  "days": 1,
+  "first_day": "2026-12-21",
+  "last_day": "2026-12-21",
+  "week": "2026-W52"
+ }
+}

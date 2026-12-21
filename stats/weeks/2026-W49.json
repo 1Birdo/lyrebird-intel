@@ -74,7 +74,7 @@
   ],
   [
    "ZTE CPE",
-   30
+   29
   ],
   [
    "DrayTek router",
@@ -86,7 +86,7 @@
   ],
   [
    "IoT OEM default account",
-   15
+   16
   ],
   [
    "firmware backdoor account",
@@ -97,12 +97,12 @@
    14
   ],
   [
-   "SMC Networks CPE",
+   "consumer router admin",
    4
   ],
   [
-   "consumer router admin",
-   4
+   "SMC Networks CPE",
+   3
   ],
   [
    "Apache HTTP Server (CGI)",
@@ -156,6 +156,10 @@
   ],
   [
    "112.250.137.138",
+   2
+  ],
+  [
+   "115.54.191.67",
    2
   ],
   [
@@ -217,16 +221,12 @@
   [
    "196.189.132.118",
    2
-  ],
-  [
-   "219.157.235.251",
-   2
   ]
  ],
  "top_credentials": [
   [
    "root/7ujMko0admin",
-   23479
+   23475
   ],
   [
    "root/root",
@@ -234,23 +234,23 @@
   ],
   [
    "guest/123456",
-   11424
+   11426
   ],
   [
    "0/0",
-   4941
+   4974
   ],
   [
    "root/Zte521",
-   4939
+   4946
   ],
   [
    "admin/admin",
-   4647
+   4653
   ],
   [
    "ubnt/ubnt",
-   4571
+   4583
   ],
   [
    "support/support123",
@@ -258,19 +258,19 @@
   ],
   [
    "admin/1111",
-   3666
+   3684
   ],
   [
    "root/hi3518",
-   3358
+   3370
+  ],
+  [
+   "cht/chtsgpon",
+   2856
   ],
   [
    "8ehomeasb/8ehomeasb",
    2848
-  ],
-  [
-   "cht/chtsgpon",
-   2839
   ],
   [
    "Administrator/admin",
@@ -282,11 +282,11 @@
   ],
   [
    "root/2011vesta",
-   2364
+   2377
   ],
   [
    "root/",
-   2095
+   2097
   ],
   [
    "root/xc3511",
@@ -294,7 +294,7 @@
   ],
   [
    "root/admin",
-   1857
+   1849
   ],
   [
    "test1/test1",
@@ -302,7 +302,7 @@
   ],
   [
    "root/123456",
-   1431
+   1439
   ],
   [
    "root/1234567890",
@@ -314,24 +314,24 @@
   ],
   [
    "admin/1234",
-   1311
+   1313
   ],
   [
    "root/12345678",
-   1268
+   1278
   ],
   [
    "admin/aquario",
-   1257
+   1270
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 164,
-  "distinct_credentials": 738,
-  "distinct_payload_urls": 230,
+  "distinct_c2_hosts": 165,
+  "distinct_credentials": 741,
+  "distinct_payload_urls": 233,
   "events": 1341186,
   "new_sources": 557,
-  "shared_c2_hosts": 33,
+  "shared_c2_hosts": 35,
   "sources": 557
  },
  "window": {
