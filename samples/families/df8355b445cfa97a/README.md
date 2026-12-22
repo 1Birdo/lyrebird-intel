@@ -8,8 +8,8 @@
 | Members | 1 hash(es), 1 archive(s) |
 | Type | PHP source (likely webshell) |
 | First seen | 2026-12-09 22:26:21 UTC |
-| Last seen | 2026-12-09 22:26:22 UTC |
-| Delivering addresses | 1 |
+| Last seen | 2026-12-21 13:23:30 UTC |
+| Delivering addresses | 2 |
 | Delivery | http POST body |
 | VirusTotal | not looked up |
 | ATT&CK | T1105, T1190, T1595 |
@@ -22,7 +22,7 @@
 
 | sha256 | size | arch | first seen | last seen | archive | VirusTotal |
 |---|---|---|---|---|---|---|
-| `ee637c722293880ee8fe966f8470af4c6df61bc3b026a8cc78b58b3c75e7add3` | 33 B | — | 2026-12-09 22:26:21 | 2026-12-09 22:26:22 | published | — |
+| `ee637c722293880ee8fe966f8470af4c6df61bc3b026a8cc78b58b3c75e7add3` | 33 B | — | 2026-12-09 22:26:21 | 2026-12-21 13:23:30 | published | — |
 
 Hashes of each member: md5 and sha1 are in [`INDEX.csv`](../../INDEX.csv).
 
@@ -36,11 +36,14 @@ Attacker input, verbatim: hostile by definition, never to be run. URLs are defan
 
 These fired for the sessions that delivered the file, not for the file itself.
 
+- Admin Panel / phpMyAdmin Probe
 - Dropped Webshell Filename Probe
 - PHPUnit eval-stdin.php RCE
+- Path Traversal / Local File Inclusion
 - SQL Injection
 - Secret/Config File Probe
 - Spring Boot Actuator Exposure Probe
+- WordPress Login / XML-RPC Probe
 
 ---
 

@@ -57,8 +57,8 @@
   "connected": 3100,
   "delivered_sample": 118,
   "fetched_payload": 135,
-  "ran_commands": 1134,
-  "returned": 1870,
+  "ran_commands": 1137,
+  "returned": 1880,
   "tried_creds": 613
  },
  "samples": [
@@ -168,14 +168,14 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   110
-  ],
-  [
-   "DrayTek router",
-   63
+   111
   ],
   [
    "Huawei HG gateway",
+   64
+  ],
+  [
+   "DrayTek router",
    63
   ],
   [
@@ -184,11 +184,11 @@
   ],
   [
    "IoT OEM default account",
-   48
+   49
   ],
   [
    "firmware backdoor account",
-   44
+   45
   ],
   [
    "ISP-branded DSL gateway",
@@ -196,7 +196,7 @@
   ],
   [
    "SMC Networks CPE",
-   23
+   24
   ],
   [
    "WordPress",
@@ -265,6 +265,10 @@
    7
   ],
   [
+   "182.116.94.13",
+   7
+  ],
+  [
    "100.20.0.109",
    6
   ],
@@ -273,7 +277,7 @@
    6
   ],
   [
-   "182.116.94.13",
+   "105.225.46.69",
    5
   ],
   [
@@ -282,6 +286,10 @@
   ],
   [
    "100.10.7.223",
+   4
+  ],
+  [
+   "105.186.187.145",
    4
   ],
   [
@@ -315,20 +323,12 @@
   [
    "112.240.173.168",
    3
-  ],
-  [
-   "113.235.15.208",
-   3
-  ],
-  [
-   "115.49.208.130",
-   3
   ]
  ],
  "top_credentials": [
   [
    "root/",
-   60826
+   60889
   ],
   [
    "administrator/",
@@ -336,104 +336,104 @@
   ],
   [
    "guest/123456",
-   36411
+   36806
   ],
   [
    "root/Zte521",
-   35794
+   36289
   ],
   [
    "admin/admin",
-   15717
+   15819
   ],
   [
    "admin/1234",
-   15197
+   15244
   ],
   [
    "telnet/telnet",
-   14817
+   14852
   ],
   [
    "root/admin",
-   14271
+   14298
   ],
   [
    "root/root",
-   12634
+   13127
   ],
   [
    "admin/gpon@Vnt00",
-   11282
+   11557
   ],
   [
    "admin/123456789",
-   10458
+   10479
   ],
   [
    "root/hi3518",
-   9889
-  ],
-  [
-   "ubnt/ubnt",
-   9784
-  ],
-  [
-   "root/xmhdipc",
-   9354
-  ],
-  [
-   "support/support",
-   9021
-  ],
-  [
-   "root/e2008jl",
-   8795
-  ],
-  [
-   "root/xc3511",
-   8774
+   10011
   ],
   [
    "root/Pon521",
-   7750
+   10000
+  ],
+  [
+   "ubnt/ubnt",
+   9822
+  ],
+  [
+   "root/xmhdipc",
+   9398
+  ],
+  [
+   "support/support",
+   9121
+  ],
+  [
+   "root/xc3511",
+   9099
+  ],
+  [
+   "root/e2008jl",
+   8863
   ],
   [
    "admin/qwerty",
-   7666
+   7956
   ],
   [
    "guest/guest",
-   7453
-  ],
-  [
-   "super/super",
-   6966
-  ],
-  [
-   "admin/888888",
-   6882
-  ],
-  [
-   "admin1/password",
-   6440
+   7792
   ],
   [
    "root/12345",
-   6413
+   7288
+  ],
+  [
+   "super/super",
+   6972
+  ],
+  [
+   "admin/888888",
+   6909
+  ],
+  [
+   "admin1/password",
+   6433
   ],
   [
    "admin/123456",
-   6263
+   6276
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 332,
-  "distinct_credentials": 2141,
-  "distinct_payload_urls": 498,
+  "distinct_c2_hosts": 342,
+  "distinct_credentials": 2216,
+  "distinct_payload_urls": 514,
   "events": 8012803,
   "new_sources": 2597,
-  "shared_c2_hosts": 74,
+  "shared_c2_hosts": 77,
   "sources": 3100
  },
  "window": {
