@@ -5,12 +5,12 @@
 | | |
 |---|---|
 | Family key | `a2dd65d2771886382d92236cd9d79758d926a062cc9182f8e97b074ecd7df665` |
-| Members | 1 hash(es), 1 archive(s) |
+| Members | 2 hash(es), 1 archive(s) |
 | Type | ELF 32-bit executable (Linux/Unix) |
 | Architecture | arm, 32-bit, little-endian |
-| First seen | 2026-11-17 09:36:33 UTC |
-| Last seen | 2026-12-09 12:55:46 UTC |
-| Delivering addresses | 1 |
+| First seen | 2026-11-17 09:36:03 UTC |
+| Last seen | 2026-12-22 09:08:08 UTC |
+| Delivering addresses | 2 |
 | Delivery | shell redirect |
 | VirusTotal | not looked up |
 | ATT&CK | T1046, T1105 |
@@ -23,7 +23,8 @@
 
 | sha256 | size | arch | first seen | last seen | archive | VirusTotal |
 |---|---|---|---|---|---|---|
-| `981c28fcd7d23759770eb64c177d48ee5dc43967478a998402f338138bb5e60c` | 64 B | arm | 2026-11-17 09:36:33 | 2026-12-09 12:55:46 | published | — |
+| `c72a8a6ba6a772226b10cd95ac34a4bf0eb39db1742eff66a9c273ced8fd4754` | 64 B | arm | 2026-11-17 09:36:03 | 2026-12-22 08:59:27 | variant of `981c28fcd7d23759…` | — |
+| `981c28fcd7d23759770eb64c177d48ee5dc43967478a998402f338138bb5e60c` | 64 B | arm | 2026-11-17 09:36:33 | 2026-12-22 09:08:08 | published | — |
 
 Hashes of each member: md5 and sha1 are in [`INDEX.csv`](../../INDEX.csv).
 
@@ -31,6 +32,7 @@ Hashes of each member: md5 and sha1 are in [`INDEX.csv`](../../INDEX.csv).
 
 Attacker input, verbatim: hostile by definition, never to be run. URLs are defanged here and intact in the CSV.
 
+- `c72a8a6ba6a77222…` shell redirect over telnet to `/tmp/.d`
 - `981c28fcd7d23759…` shell redirect over telnet to `/tmp/.d`
 
 ## Detections on the delivering sessions
