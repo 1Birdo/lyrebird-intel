@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | Family key | `8fe96b7912660da33e70cac5dd72838031b3db7464e43c482b57200e7e8a6fc6` |
-| Members | 7 hash(es), 1 archive(s) |
+| Members | 8 hash(es), 1 archive(s) |
 | Type | ASCII text, unidentified |
 | First seen | 2026-12-14 11:32:57 UTC |
-| Last seen | 2026-12-18 11:22:11 UTC |
-| Delivering addresses | 7 |
+| Last seen | 2026-12-22 05:10:08 UTC |
+| Delivering addresses | 8 |
 | Delivery | redis SET |
 | VirusTotal | not looked up |
 | ATT&CK | T1053, T1190 |
@@ -29,6 +29,7 @@
 | `7d4a124ed2a98dbc8c614b4fed5e5ec5d918dbc34d83fa11cd3482aa4e2c60bd` | 1,008 B | — | 2026-12-18 02:54:05 | 2026-12-18 02:54:05 | variant of `c124b9215eb1a47d…` | — |
 | `c124b9215eb1a47de6174521c99c834ccf284de75210d995bde9a35a118c8bc7` | 1,016 B | — | 2026-12-18 06:31:30 | 2026-12-18 06:31:30 | published | — |
 | `b863c61acafb88080a6a16d7650ec3da0b2418caf35f33925a5fb6dcd6456887` | 985 B | — | 2026-12-18 11:22:11 | 2026-12-18 11:22:11 | variant of `c124b9215eb1a47d…` | — |
+| `d9d6b7eba89bdd2f500b3b9d529a38a471ddaaa41798877f9ac6757e900103e2` | 1,002 B | — | 2026-12-22 05:10:08 | 2026-12-22 05:10:08 | variant of `c124b9215eb1a47d…` | — |
 
 Hashes of each member: md5 and sha1 are in [`INDEX.csv`](../../INDEX.csv).
 
@@ -43,6 +44,7 @@ Attacker input, verbatim: hostile by definition, never to be run. URLs are defan
 - `7d4a124ed2a98dbc…` redis SET over redis
 - `c124b9215eb1a47d…` redis SET over redis
 - `b863c61acafb8808…` redis SET over redis
+- `d9d6b7eba89bdd2f…` redis SET over redis
 
 ## Detections on the delivering sessions
 
