@@ -61,8 +61,8 @@
   "connected": 2464,
   "delivered_sample": 91,
   "fetched_payload": 127,
-  "ran_commands": 948,
-  "returned": 1477,
+  "ran_commands": 949,
+  "returned": 1482,
   "tried_creds": 634
  },
  "samples": [
@@ -163,19 +163,19 @@
   ],
   [
    "IoT OEM default account",
-   43
+   42
   ],
   [
    "ISP-branded DSL gateway",
-   37
+   38
   ],
   [
    "firmware backdoor account",
-   36
+   34
   ],
   [
    "SMC Networks CPE",
-   19
+   20
   ],
   [
    "Apache Tomcat / Struts",
@@ -319,27 +319,27 @@
   ],
   [
    "root/",
-   32947
+   32952
   ],
   [
    "root/Zte521",
-   28278
+   28341
   ],
   [
    "888888/888888",
-   18590
+   18593
   ],
   [
    "admin/admin",
-   14868
+   14949
   ],
   [
    "root/anko",
-   13155
+   13189
   ],
   [
    "admin/qwerty",
-   12571
+   12573
   ],
   [
    "root/12341234",
@@ -347,23 +347,23 @@
   ],
   [
    "root/admin",
-   12059
+   12066
   ],
   [
    "root/root",
-   11747
+   11845
   ],
   [
    "root/kopp",
-   10136
+   10138
   ],
   [
    "guest/guest",
-   10078
+   10086
   ],
   [
    "admin1/password",
-   9363
+   9352
   ],
   [
    "root/xc3511",
@@ -371,15 +371,15 @@
   ],
   [
    "root/54321",
-   8128
+   8130
   ],
   [
    "root/zyad1234",
-   7895
+   7904
   ],
   [
    "guest/123456",
-   7189
+   7274
   ],
   [
    "admin/GeNeXiS@19",
@@ -387,11 +387,11 @@
   ],
   [
    "admin/1234",
-   6458
+   6527
   ],
   [
    "admin/password",
-   6391
+   6392
   ],
   [
    "8ehomeasb/8ehomeasb",
@@ -399,28 +399,28 @@
   ],
   [
    "CUAdmin/CUAdmin",
-   5356
+   5357
   ],
   [
    "root/xmhdipc",
-   5300
+   5296
   ],
   [
    "TMAR#DLKT20060205/DLKT20060205",
-   5182
+   5250
   ],
   [
    "root/hi3518",
-   5022
+   5023
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 285,
-  "distinct_credentials": 1658,
-  "distinct_payload_urls": 424,
+  "distinct_credentials": 1662,
+  "distinct_payload_urls": 425,
   "events": 5922058,
   "new_sources": 2464,
-  "shared_c2_hosts": 80,
+  "shared_c2_hosts": 81,
   "sources": 2464
  },
  "window": {

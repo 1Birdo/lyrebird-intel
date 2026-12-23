@@ -58,7 +58,7 @@
   "delivered_sample": 118,
   "fetched_payload": 134,
   "ran_commands": 1131,
-  "returned": 1871,
+  "returned": 1873,
   "tried_creds": 606
  },
  "samples": [
@@ -173,12 +173,12 @@
    110
   ],
   [
-   "Huawei HG gateway",
-   66
+   "DrayTek router",
+   65
   ],
   [
-   "DrayTek router",
-   64
+   "Huawei HG gateway",
+   65
   ],
   [
    "ZTE CPE",
@@ -190,11 +190,11 @@
   ],
   [
    "firmware backdoor account",
-   46
+   45
   ],
   [
    "ISP-branded DSL gateway",
-   36
+   35
   ],
   [
    "SMC Networks CPE",
@@ -330,7 +330,7 @@
  "top_credentials": [
   [
    "root/",
-   62310
+   62348
   ],
   [
    "administrator/",
@@ -338,31 +338,31 @@
   ],
   [
    "root/Zte521",
-   36505
+   36570
   ],
   [
    "guest/123456",
-   36045
+   36132
   ],
   [
    "root/admin",
-   17456
+   17465
   ],
   [
    "admin/admin",
-   15449
+   15541
   ],
   [
    "telnet/telnet",
-   14812
+   14824
   ],
   [
    "root/root",
-   12551
+   12687
   ],
   [
    "admin/1234",
-   11995
+   12005
   ],
   [
    "admin/gpon@Vnt00",
@@ -370,72 +370,72 @@
   ],
   [
    "root/Pon521",
-   11096
+   11163
   ],
   [
    "admin/123456789",
-   10456
-  ],
-  [
-   "root/xmhdipc",
-   10006
+   10464
   ],
   [
    "ubnt/ubnt",
-   9993
+   10011
+  ],
+  [
+   "root/xmhdipc",
+   10005
   ],
   [
    "support/support",
-   9610
+   9661
   ],
   [
    "root/e2008jl",
-   9290
+   9308
   ],
   [
    "root/xc3511",
-   9220
+   9242
   ],
   [
    "admin/qwerty",
-   8282
+   8381
   ],
   [
    "guest/guest",
-   8030
+   8060
   ],
   [
    "root/12345",
-   7311
+   7326
   ],
   [
    "super/super",
-   7139
+   7148
   ],
   [
    "admin/888888",
-   7091
+   7092
   ],
   [
    "admin1/password",
-   6522
+   6516
   ],
   [
    "888888/888888",
-   6131
+   6133
   ],
   [
    "8ehomeasb/8ehomeasb",
-   6040
+   6045
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 344,
-  "distinct_credentials": 2206,
-  "distinct_payload_urls": 519,
+  "distinct_c2_hosts": 347,
+  "distinct_credentials": 2204,
+  "distinct_payload_urls": 523,
   "events": 8012803,
   "new_sources": 2681,
-  "shared_c2_hosts": 79,
+  "shared_c2_hosts": 80,
   "sources": 3100
  },
  "window": {
