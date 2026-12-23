@@ -12,7 +12,7 @@
 | Delivering addresses | 1 |
 | Delivery | http request body |
 | VirusTotal | not looked up |
-| ATT&CK | T1105 |
+| ATT&CK | T1105, T1210 |
 
 ## Archive
 
@@ -31,6 +31,12 @@ Hashes of each member: md5 and sha1 are in [`INDEX.csv`](../../INDEX.csv).
 Attacker input, verbatim: hostile by definition, never to be run. URLs are defanged here and intact in the CSV.
 
 - `5d0cf1a6aa74e699…` http request body over http
+
+## Detections on the delivering sessions
+
+These fired for the sessions that delivered the file, not for the file itself.
+
+- Legacy SMB1 Dialect Negotiation
 
 ---
 
