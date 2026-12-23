@@ -57,9 +57,9 @@
   "connected": 3100,
   "delivered_sample": 118,
   "fetched_payload": 134,
-  "ran_commands": 1134,
-  "returned": 1880,
-  "tried_creds": 611
+  "ran_commands": 1138,
+  "returned": 1888,
+  "tried_creds": 612
  },
  "samples": [
   "0129f53a867f412246c7ed1bc48981cbcdaeb6e0d2e7ff18fd814853b8dc1b0a",
@@ -185,15 +185,15 @@
   ],
   [
    "IoT OEM default account",
-   46
+   47
   ],
   [
    "firmware backdoor account",
-   45
+   47
   ],
   [
    "ISP-branded DSL gateway",
-   38
+   36
   ],
   [
    "SMC Networks CPE",
@@ -262,6 +262,10 @@
    8
   ],
   [
+   "61.53.102.78",
+   8
+  ],
+  [
    "123.12.229.113",
    7
   ],
@@ -275,10 +279,6 @@
   ],
   [
    "182.116.94.13",
-   7
-  ],
-  [
-   "61.53.102.78",
    7
   ],
   [
@@ -329,109 +329,109 @@
  "top_credentials": [
   [
    "root/",
-   61954
+   62822
   ],
   [
    "administrator/",
    54812
   ],
   [
-   "guest/123456",
-   36695
-  ],
-  [
    "root/Zte521",
-   36351
+   37134
   ],
   [
-   "admin/admin",
-   16030
+   "guest/123456",
+   36691
   ],
   [
    "root/admin",
-   16023
+   17471
+  ],
+  [
+   "admin/admin",
+   16369
   ],
   [
    "admin/1234",
-   15943
+   16355
   ],
   [
    "telnet/telnet",
-   14850
+   14865
   ],
   [
    "root/root",
-   13362
+   13716
   ],
   [
    "admin/gpon@Vnt00",
-   11628
-  ],
-  [
-   "admin/123456789",
-   10483
-  ],
-  [
-   "ubnt/ubnt",
-   10319
+   11793
   ],
   [
    "root/Pon521",
-   10222
+   11019
+  ],
+  [
+   "admin/123456789",
+   10492
   ],
   [
    "root/hi3518",
-   9813
+   10131
   ],
   [
    "root/xmhdipc",
-   9794
+   9980
+  ],
+  [
+   "ubnt/ubnt",
+   9969
   ],
   [
    "support/support",
-   9448
-  ],
-  [
-   "root/xc3511",
-   9157
+   9597
   ],
   [
    "root/e2008jl",
-   9123
+   9278
+  ],
+  [
+   "root/xc3511",
+   9179
   ],
   [
    "guest/guest",
-   7792
+   8378
   ],
   [
    "admin/qwerty",
-   7651
+   8225
   ],
   [
    "root/12345",
-   7357
+   7405
   ],
   [
    "super/super",
-   7025
+   7170
   ],
   [
    "admin/888888",
-   6530
+   7096
   ],
   [
    "admin1/password",
-   6500
+   6537
   ],
   [
-   "8ehomeasb/8ehomeasb",
-   5931
+   "888888/888888",
+   6161
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 343,
-  "distinct_credentials": 2197,
-  "distinct_payload_urls": 519,
+  "distinct_c2_hosts": 347,
+  "distinct_credentials": 2222,
+  "distinct_payload_urls": 524,
   "events": 8012803,
   "new_sources": 2631,
   "shared_c2_hosts": 80,
