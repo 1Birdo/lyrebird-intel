@@ -8,9 +8,9 @@
 | Members | 1 hash(es), 1 archive(s) |
 | Type | ELF 64-bit executable (Linux/Unix) |
 | Architecture | x86_64, 64-bit, little-endian, static |
-| First seen | 2026-12-08 19:54:25 UTC |
+| First seen | 2026-12-09 09:44:27 UTC |
 | Last seen | 2026-12-18 21:24:40 UTC |
-| Delivering addresses | 13 |
+| Delivering addresses | 7 |
 | Delivery | shell redirect |
 | VirusTotal | not looked up |
 | ATT&CK | T1046, T1053, T1105 |
@@ -23,7 +23,7 @@
 
 | sha256 | size | arch | first seen | last seen | archive | VirusTotal |
 |---|---|---|---|---|---|---|
-| `d515b78dcc76a0345a7d56b68e147baa62cd25c8a08413c3d3d9d9f33f643e25` | 1,048,576 B | x86_64 | 2026-12-08 19:54:25 | 2026-12-18 21:24:40 | published | — |
+| `d515b78dcc76a0345a7d56b68e147baa62cd25c8a08413c3d3d9d9f33f643e25` | 1,048,576 B | x86_64 | 2026-12-09 09:44:27 | 2026-12-18 21:24:40 | published | — |
 
 Hashes of each member: md5 and sha1 are in [`INDEX.csv`](../../INDEX.csv).
 

@@ -10,7 +10,7 @@
 | Architecture | x86, 32-bit, little-endian, static |
 | First seen | 2026-09-24 09:33:17 UTC |
 | Last seen | 2026-12-23 13:30:40 UTC |
-| Delivering addresses | 13 |
+| Delivering addresses | 12 |
 | Delivery | shell redirect |
 | VirusTotal | 0/75 engines |
 | ATT&CK | T1105 |

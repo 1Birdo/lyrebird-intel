@@ -2,34 +2,30 @@
  "cves": [
   {
    "cve": "CVE-2017-0144",
-   "sources": 283
+   "sources": 219
   },
   {
    "cve": "CVE-2021-35394",
-   "sources": 157
+   "sources": 147
   },
   {
    "cve": "CVE-2016-20016",
-   "sources": 9
+   "sources": 6
   },
   {
    "cve": "CVE-2022-0543",
-   "sources": 8
-  },
-  {
-   "cve": "CVE-2016-6277",
-   "sources": 4
-  },
-  {
-   "cve": "CVE-2017-17215",
-   "sources": 3
-  },
-  {
-   "cve": "CVE-2014-8361",
-   "sources": 2
+   "sources": 6
   },
   {
    "cve": "CVE-2015-2051",
+   "sources": 2
+  },
+  {
+   "cve": "CVE-2016-6277",
+   "sources": 2
+  },
+  {
+   "cve": "CVE-2017-17215",
    "sources": 2
   },
   {
@@ -37,15 +33,7 @@
    "sources": 1
   },
   {
-   "cve": "CVE-2017-9841",
-   "sources": 1
-  },
-  {
-   "cve": "CVE-2018-10561",
-   "sources": 1
-  },
-  {
-   "cve": "CVE-2018-10562",
+   "cve": "CVE-2014-8361",
    "sources": 1
   },
   {
@@ -58,12 +46,12 @@
   }
  ],
  "funnel": {
-  "connected": 2464,
-  "delivered_sample": 91,
-  "fetched_payload": 127,
-  "ran_commands": 950,
-  "returned": 1485,
-  "tried_creds": 634
+  "connected": 1976,
+  "delivered_sample": 69,
+  "fetched_payload": 108,
+  "ran_commands": 760,
+  "returned": 1197,
+  "tried_creds": 501
  },
  "samples": [
   "03020da191e12bf57efdf02b0b4e59f2c2ce47342768057b424149bdb7ba654d",
@@ -77,7 +65,6 @@
   "381b0255fab72feb258eec5b0efb22554e739d1018a2ee8f01039a81793e0532",
   "3938bbc8f295620a4af18c31749f61545fdb70a03d0f7748d2275b8b5326fefc",
   "43f1b0ecf4b735fb75652377b0fb063b3f1575ae6dcb04148cd6e64c12a522c0",
-  "44ea69f92c6cfd540aae61378d5214929075c171bc7915c81dccd3fd1b8b18cf",
   "486d9affb60dbb0063b03d8e23a6ccf6364ce203dc3a9f56f20e750eb41ecade",
   "4ececd3dbb1d445788f3b859da9a5e61ee183413fdb005ffd4d38270f4282252",
   "5afb99208f59928fbe28423ad461d92d2daeee8a624c0db84c2f69a4bb144a71",
@@ -98,19 +85,15 @@
   "8cb3e7ca7d29207906f3868ad099a1a2d74b67be4072e666d1e566cb126f92cf",
   "9406f31208858d702f9e44c4efa9807fc923a535f17185e3ffae3977bf797104",
   "981c28fcd7d23759770eb64c177d48ee5dc43967478a998402f338138bb5e60c",
-  "984a644ec3b56d32b0404777e1eb73390c4b0742a6a0e183f07861056b6746de",
   "98c1444d3e839e95d28008b7444de893e30ca3420040b8d8857f901541bb9485",
   "9b05082d1d5b6048d73a5f3c699fd219b170fff0c4c2a04ef17c50fa1af28c48",
-  "9bef67fec72c5ebadfe2dc3017b91216985d2870757ac602300f3311d2fb4634",
   "9da4d0ffc06c32419c7ff25957d490ae6a95d628c4789bf9dc40da83fa01baed",
   "a491bde0b5aff9ae04e18eee968bca3aa21fba1a438d1b1635f27d33f7340b6d",
-  "a4be482baf718d602dae6c39c7a558fc9ce48ca2278bc9000d2311183965fbd7",
   "a5465edd7d25ec455cfc82ce90cd3970420e4b4e273e516b7baf98110043489e",
   "a674ae2c3e74945f047be0884ef0ab4ff52a530746bfed9b0637a0eaf603cada",
   "a9cb4cdd450ec23fd5c230914c333b0ecdc2ae2bfadefc58109d1ebbe2618efc",
   "a9fac398a8bc220f1ae88cbf80c130cbb279e51ee9378b7c5326dcc7008b5f5a",
   "b28ba2fa2db4bd3dd1743568144e92b229b6dde9ab23e82086ac9d79ae2d2235",
-  "b4087ae1500e42879399775d050e9ce0fbfbb633247b891a5fa5c880ebc416f1",
   "bc23ee7926d48e32b366c2168a339c7748fc893db2fd355c93afa6fce12d4e32",
   "bc36e729c6463e7120677c0d59b9d793401b320520201043048577d4d94cee28",
   "beaed1fe5a4c3a6089cc4a4a02e87ebcfd7b0ffe4338cbf1302e9184ba82f1c5",
@@ -121,7 +104,6 @@
   "cf3fc5b171e382583973e07f6e5d944bd9f7439163db4ff32c23ceb7f742d340",
   "d02e7ac1071880dbc325fb30ac9284e6d6ea88ef6965f7f1d7fcfd969598c0c9",
   "d44a31fd775f06f1de1fdb3e384df4e31cc3d69ccf45134411d428b5c1cb48e7",
-  "d4d7fbd24aeb0ca9217419f2160648b4e7229f5fa32a556e739e2051bafec1b2",
   "d515b78dcc76a0345a7d56b68e147baa62cd25c8a08413c3d3d9d9f33f643e25",
   "d844abcf0aeac0ca9bf79e8a504ea97f22d9c2e4c010e2da6a46a4c2743c5bb9",
   "d9e25aa475f866684551bd0d041210551bd2927249b3bc58e2247e66cb7393c2",
@@ -129,64 +111,58 @@
   "e323be79602a7bffe34aaef1b2ab024a82029dca131d58698b9f8beb3834cf1e",
   "e34396228024a94990d5a41ed7ab0f8e60972b7186fecf594eede40b7b4ff1f5",
   "e374a7ad447d2cf791ecae122894a51ba723901ea132e7fa16cd47c44e4a1769",
-  "e853a52b2ac44cfeb377566b6b0082b194f23594c81b1d1b99ae64d03cde55a4",
   "ea66986c22b11851d150829053c4b9d8d62c55a8c68d3d2aaff3b45526527579",
   "ec03a56a3cbe5954b542d7d576d72cea809a69e3e002c41ab14086efcf8e71ca",
-  "ee637c722293880ee8fe966f8470af4c6df61bc3b026a8cc78b58b3c75e7add3",
   "f0b875641de3f0d1a13de02dfe2f8701843d43e5994236ca01f0afa153e68724",
   "f74a8b06db4f8f48f4a19ea5c01bade2a0dfb9290c4ed04a3f1a3eaa298a843d"
  ],
  "targets": [
   [
    "embedded web server (boa/goform)",
-   163
+   153
   ],
   [
    "DVR / IP camera (OEM default)",
-   108
+   92
   ],
   [
    "GPON/ONT fibre terminal",
-   101
+   86
   ],
   [
    "DrayTek router",
-   69
+   59
   ],
   [
    "ZTE CPE",
-   63
+   54
   ],
   [
    "Huawei HG gateway",
-   53
+   49
   ],
   [
    "IoT OEM default account",
-   40
-  ],
-  [
-   "ISP-branded DSL gateway",
-   38
-  ],
-  [
-   "firmware backdoor account",
    36
   ],
   [
+   "ISP-branded DSL gateway",
+   34
+  ],
+  [
+   "firmware backdoor account",
+   34
+  ],
+  [
    "SMC Networks CPE",
-   19
-  ],
-  [
-   "Apache Tomcat / Struts",
-   4
-  ],
-  [
-   "WordPress",
-   4
+   13
   ],
   [
    "Hikvision camera",
+   2
+  ],
+  [
+   "WordPress",
    2
   ],
   [
@@ -195,6 +171,10 @@
   ],
   [
    "Apache HTTP Server (CGI)",
+   1
+  ],
+  [
+   "Apache Tomcat / Struts",
    1
   ],
   [
@@ -211,10 +191,6 @@
   ]
  ],
  "top_c2_hosts": [
-  [
-   "91.240.165.44",
-   12
-  ],
   [
    "103.203.210.102",
    8
@@ -240,18 +216,6 @@
    8
   ],
   [
-   "123.12.229.113",
-   7
-  ],
-  [
-   "123.4.158.25",
-   7
-  ],
-  [
-   "180.212.167.131",
-   7
-  ],
-  [
    "182.116.94.13",
    7
   ],
@@ -260,16 +224,8 @@
    6
   ],
   [
-   "113.239.246.139",
+   "91.240.165.44",
    6
-  ],
-  [
-   "123.129.135.252",
-   5
-  ],
-  [
-   "174.105.154.212",
-   5
   ],
   [
    "100.10.7.223",
@@ -288,7 +244,7 @@
    4
   ],
   [
-   "65.99.181.12",
+   "174.105.154.212",
    4
   ],
   [
@@ -308,124 +264,148 @@
    3
   ],
   [
-   "120.28.195.245",
+   "140.255.227.0",
+   3
+  ],
+  [
+   "180.157.11.49",
+   3
+  ],
+  [
+   "182.127.85.160",
+   3
+  ],
+  [
+   "196.189.132.118",
+   3
+  ],
+  [
+   "210.208.110.172",
+   3
+  ],
+  [
+   "27.14.215.22",
+   3
+  ],
+  [
+   "65.99.181.12",
    3
   ]
  ],
  "top_credentials": [
   [
    "administrator/",
-   42066
+   35859
   ],
   [
    "root/",
-   32971
+   32159
   ],
   [
    "root/Zte521",
-   28445
+   24965
   ],
   [
    "888888/888888",
-   18601
-  ],
-  [
-   "admin/admin",
-   15162
+   18499
   ],
   [
    "root/anko",
-   13350
+   13262
   ],
   [
-   "admin/qwerty",
-   12581
-  ],
-  [
-   "root/root",
-   12351
+   "admin/admin",
+   12706
   ],
   [
    "root/12341234",
-   12074
+   11838
   ],
   [
    "root/admin",
-   12061
+   10879
   ],
   [
-   "root/kopp",
-   10132
+   "root/root",
+   10552
   ],
   [
    "guest/guest",
-   10098
+   9542
   ],
   [
    "admin1/password",
-   9366
+   8890
   ],
   [
    "root/xc3511",
-   8883
+   8536
   ],
   [
    "root/54321",
-   8137
+   8083
   ],
   [
    "root/zyad1234",
-   7933
-  ],
-  [
-   "guest/123456",
-   7780
+   7865
   ],
   [
    "admin/GeNeXiS@19",
-   6765
-  ],
-  [
-   "admin/1234",
-   6672
+   6746
   ],
   [
    "admin/password",
-   6472
+   6415
+  ],
+  [
+   "guest/123456",
+   6289
+  ],
+  [
+   "admin/1234",
+   6229
   ],
   [
    "8ehomeasb/8ehomeasb",
-   5665
-  ],
-  [
-   "TMAR#DLKT20060205/DLKT20060205",
-   5445
+   5521
   ],
   [
    "CUAdmin/CUAdmin",
-   5358
+   5269
+  ],
+  [
+   "TMAR#DLKT20060205/DLKT20060205",
+   5150
   ],
   [
    "root/xmhdipc",
-   5300
+   5089
   ],
   [
    "root/hi3518",
-   5038
+   4484
+  ],
+  [
+   "admin/1111",
+   4373
+  ],
+  [
+   "root/TeleCom_1234",
+   3917
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 287,
-  "distinct_credentials": 1675,
-  "distinct_payload_urls": 428,
-  "events": 5922058,
-  "new_sources": 2464,
-  "shared_c2_hosts": 81,
-  "sources": 2464
+  "distinct_c2_hosts": 250,
+  "distinct_credentials": 1480,
+  "distinct_payload_urls": 380,
+  "events": 4889553,
+  "new_sources": 1976,
+  "shared_c2_hosts": 66,
+  "sources": 1976
  },
  "window": {
-  "days": 5,
-  "first_day": "2026-12-09",
+  "days": 4,
+  "first_day": "2026-12-10",
   "last_day": "2026-12-13",
   "week": "2026-W50"
  }
