@@ -57,9 +57,9 @@
   "connected": 3100,
   "delivered_sample": 120,
   "fetched_payload": 134,
-  "ran_commands": 1130,
-  "returned": 1874,
-  "tried_creds": 607
+  "ran_commands": 1131,
+  "returned": 1878,
+  "tried_creds": 608
  },
  "samples": [
   "0129f53a867f412246c7ed1bc48981cbcdaeb6e0d2e7ff18fd814853b8dc1b0a",
@@ -169,15 +169,15 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   110
+   111
   ],
   [
    "Huawei HG gateway",
-   64
+   65
   ],
   [
    "DrayTek router",
-   63
+   64
   ],
   [
    "ZTE CPE",
@@ -185,19 +185,19 @@
   ],
   [
    "IoT OEM default account",
-   46
+   45
   ],
   [
    "firmware backdoor account",
-   41
+   42
   ],
   [
    "ISP-branded DSL gateway",
-   36
+   37
   ],
   [
    "SMC Networks CPE",
-   23
+   24
   ],
   [
    "WordPress",
@@ -329,7 +329,7 @@
  "top_credentials": [
   [
    "root/",
-   62374
+   62676
   ],
   [
    "administrator/",
@@ -337,100 +337,100 @@
   ],
   [
    "root/Zte521",
-   35381
+   36149
   ],
   [
    "guest/123456",
-   35169
+   35166
   ],
   [
    "root/admin",
-   18282
+   18712
   ],
   [
    "telnet/telnet",
-   14846
+   14820
   ],
   [
    "admin/admin",
-   14192
+   14315
   ],
   [
    "root/root",
-   12203
+   12318
   ],
   [
    "admin/1234",
-   12202
+   12296
   ],
   [
    "admin/gpon@Vnt00",
-   11955
+   12006
   ],
   [
    "root/Pon521",
-   11437
+   11483
   ],
   [
    "admin/123456789",
-   10449
+   10447
   ],
   [
    "ubnt/ubnt",
-   10128
+   10112
   ],
   [
    "root/xmhdipc",
-   10000
+   10051
   ],
   [
    "support/support",
-   9629
+   9675
   ],
   [
    "root/e2008jl",
-   9350
+   9351
   ],
   [
    "root/xc3511",
-   9307
+   9317
   ],
   [
    "admin/qwerty",
-   8687
+   8756
   ],
   [
    "guest/guest",
-   7684
+   7018
   ],
   [
    "root/12345",
-   6807
-  ],
-  [
-   "admin/123456",
-   6608
+   6814
   ],
   [
    "super/super",
-   6552
+   6562
   ],
   [
    "admin1/password",
-   6526
+   6516
   ],
   [
    "admin/888888",
-   6507
+   6508
+  ],
+  [
+   "root/hi3518",
+   6257
   ],
   [
    "8ehomeasb/8ehomeasb",
-   6160
+   6215
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 339,
-  "distinct_credentials": 2222,
+  "distinct_credentials": 2226,
   "distinct_payload_urls": 512,
   "events": 8012803,
   "new_sources": 2724,
