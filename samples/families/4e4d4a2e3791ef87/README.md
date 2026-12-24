@@ -8,8 +8,8 @@
 | Members | 1 hash(es), 1 archive(s) |
 | Type | unknown binary |
 | First seen | 2026-12-18 11:15:45 UTC |
-| Last seen | 2026-12-18 11:15:45 UTC |
-| Delivering addresses | 1 |
+| Last seen | 2026-12-23 15:29:23 UTC |
+| Delivering addresses | 2 |
 | Delivery | http GET body |
 | VirusTotal | not looked up |
 | ATT&CK | T1105 |
@@ -22,7 +22,7 @@
 
 | sha256 | size | arch | first seen | last seen | archive | VirusTotal |
 |---|---|---|---|---|---|---|
-| `8d43407158818d7f3e03cc0a6ae6d789e9e393467ba847a998214eb4e292b989` | 453 B | — | 2026-12-18 11:15:45 | 2026-12-18 11:15:45 | published | — |
+| `8d43407158818d7f3e03cc0a6ae6d789e9e393467ba847a998214eb4e292b989` | 453 B | — | 2026-12-18 11:15:45 | 2026-12-23 15:29:23 | published | — |
 
 Hashes of each member: md5 and sha1 are in [`INDEX.csv`](../../INDEX.csv).
 

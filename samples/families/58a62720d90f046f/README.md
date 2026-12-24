@@ -12,7 +12,7 @@
 | Delivering addresses | 1 |
 | Delivery | adb push |
 | VirusTotal | not looked up |
-| ATT&CK | T1046, T1105 |
+| ATT&CK | T1046, T1053, T1059, T1105, T1190, T1595 |
 
 ## Archive
 
@@ -36,8 +36,14 @@ Attacker input, verbatim: hostile by definition, never to be run. URLs are defan
 
 These fired for the sessions that delivered the file, not for the file itself.
 
+- AVTECH IP Camera CloudSetup.cgi Command Execution
 - Download-and-Execute Payload Chain
 - Host Reconnaissance Commands
+- IoT/CPE Firmware Endpoint Probe
+- JAWS Webserver / MVPower DVR Unauthenticated Shell
+- Netgear DGN CGI Command Injection
+- OS Command Injection
+- Persistence Mechanism
 
 ---
 
