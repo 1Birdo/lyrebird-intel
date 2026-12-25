@@ -10,7 +10,7 @@
 | Interpreter | bash |
 | First seen | 2026-11-25 22:44:16 UTC |
 | Last seen | 2026-12-18 21:24:27 UTC |
-| Delivering addresses | 9 |
+| Delivering addresses | 8 |
 | Delivery | shell redirect |
 | VirusTotal | 0/76 engines |
 | ATT&CK | T1046, T1053, T1105 |

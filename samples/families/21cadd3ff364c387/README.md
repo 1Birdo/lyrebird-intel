@@ -8,8 +8,8 @@
 | Members | 1 hash(es), 1 archive(s) |
 | Type | ELF 64-bit executable (Linux/Unix) |
 | Architecture | x86_64, 64-bit, little-endian, static |
-| First seen | 2026-09-24 09:33:15 UTC |
-| Last seen | 2026-12-23 13:30:33 UTC |
+| First seen | 2026-09-23 22:35:08 UTC |
+| Last seen | 2026-12-25 04:01:37 UTC |
 | Delivering addresses | 12 |
 | Delivery | shell redirect |
 | VirusTotal | 0/74 engines |
@@ -23,7 +23,7 @@
 
 | sha256 | size | arch | first seen | last seen | archive | VirusTotal |
 |---|---|---|---|---|---|---|
-| `e374a7ad447d2cf791ecae122894a51ba723901ea132e7fa16cd47c44e4a1769` | 512 B | x86_64 | 2026-09-24 09:33:15 | 2026-12-23 13:30:33 | published | 0/74 |
+| `e374a7ad447d2cf791ecae122894a51ba723901ea132e7fa16cd47c44e4a1769` | 512 B | x86_64 | 2026-09-23 22:35:08 | 2026-12-25 04:01:37 | published | 0/74 |
 
 Hashes of each member: md5 and sha1 are in [`INDEX.csv`](../../INDEX.csv).
 
@@ -31,7 +31,7 @@ Hashes of each member: md5 and sha1 are in [`INDEX.csv`](../../INDEX.csv).
 
 Attacker input, verbatim: hostile by definition, never to be run. URLs are defanged here and intact in the CSV.
 
-- `e374a7ad447d2cf7…` shell redirect over ssh to `/bin/8tpxzv49f0mbrja0x5sd49po7i`
+- `e374a7ad447d2cf7…` shell redirect over ssh to `/bin/tg1l3ewokrtrf71tv754v580uw`
   - command: `LC_ALL=C rm -f /bin/cpjg7018rl5o7t9hp8wul8pmtg`
 
 ---

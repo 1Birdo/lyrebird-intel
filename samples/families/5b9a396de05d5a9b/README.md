@@ -9,7 +9,7 @@
 | Type | ELF 32-bit executable (Linux/Unix) |
 | Architecture | arm, 32-bit, little-endian, static |
 | First seen | 2026-12-03 10:53:40 UTC |
-| Last seen | 2026-12-23 03:27:37 UTC |
+| Last seen | 2026-12-25 04:10:39 UTC |
 | Delivering addresses | 8 |
 | Delivery | shell redirect |
 | VirusTotal | not looked up |
@@ -23,7 +23,7 @@
 
 | sha256 | size | arch | first seen | last seen | archive | VirusTotal |
 |---|---|---|---|---|---|---|
-| `381b0255fab72feb258eec5b0efb22554e739d1018a2ee8f01039a81793e0532` | 1,048,576 B | arm | 2026-12-03 10:53:40 | 2026-12-23 03:27:37 | published | — |
+| `381b0255fab72feb258eec5b0efb22554e739d1018a2ee8f01039a81793e0532` | 1,048,576 B | arm | 2026-12-03 10:53:40 | 2026-12-25 04:10:39 | published | — |
 
 Hashes of each member: md5 and sha1 are in [`INDEX.csv`](../../INDEX.csv).
 
@@ -33,12 +33,6 @@ Attacker input, verbatim: hostile by definition, never to be run. URLs are defan
 
 - `381b0255fab72feb…` shell redirect over ssh to `/sbin/apcid`
   - command: `scp -t /sbin/apcid`
-
-## Detections on the delivering sessions
-
-These fired for the sessions that delivered the file, not for the file itself.
-
-- Download-and-Execute Payload Chain
 
 ---
 
