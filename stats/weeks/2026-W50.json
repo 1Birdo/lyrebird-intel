@@ -49,8 +49,8 @@
   "connected": 1448,
   "delivered_sample": 54,
   "fetched_payload": 95,
-  "ran_commands": 565,
-  "returned": 917,
+  "ran_commands": 566,
+  "returned": 919,
   "tried_creds": 330
  },
  "samples": [
@@ -106,7 +106,7 @@
   ],
   [
    "DVR / IP camera (OEM default)",
-   79
+   80
   ],
   [
    "GPON/ONT fibre terminal",
@@ -126,7 +126,7 @@
   ],
   [
    "IoT OEM default account",
-   33
+   32
   ],
   [
    "ISP-branded DSL gateway",
@@ -278,35 +278,35 @@
   ],
   [
    "root/",
-   31893
+   31894
   ],
   [
    "root/Zte521",
-   18255
+   18299
   ],
   [
    "888888/888888",
-   17740
+   17738
   ],
   [
    "root/anko",
-   13418
+   13481
   ],
   [
    "root/12341234",
-   11760
+   11755
   ],
   [
    "admin/admin",
-   10688
+   10696
   ],
   [
    "root/admin",
-   10664
+   10682
   ],
   [
    "root/root",
-   10171
+   10368
   ],
   [
    "guest/guest",
@@ -314,11 +314,11 @@
   ],
   [
    "admin1/password",
-   8895
+   8888
   ],
   [
    "root/54321",
-   8021
+   8020
   ],
   [
    "root/xc3511",
@@ -326,27 +326,27 @@
   ],
   [
    "root/zyad1234",
-   7819
+   7818
   ],
   [
    "guest/123456",
-   6690
+   6884
   ],
   [
    "admin/password",
-   6015
+   6016
   ],
   [
    "CUAdmin/CUAdmin",
-   5191
+   5188
   ],
   [
    "root/xmhdipc",
-   5078
+   5084
   ],
   [
    "TMAR#DLKT20060205/DLKT20060205",
-   4896
+   4900
   ],
   [
    "8ehomeasb/8ehomeasb",
@@ -358,7 +358,7 @@
   ],
   [
    "admin/1111",
-   4190
+   4189
   ],
   [
    "root/TeleCom_1234",
@@ -366,16 +366,16 @@
   ],
   [
    "cunmgadmin/cunmgadmin",
-   3709
+   3713
   ],
   [
    "root/system",
-   3632
+   3709
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 231,
-  "distinct_credentials": 1118,
+  "distinct_credentials": 1123,
   "distinct_payload_urls": 350,
   "events": 4082464,
   "new_sources": 1448,

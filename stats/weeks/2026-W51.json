@@ -57,8 +57,8 @@
   "connected": 3100,
   "delivered_sample": 119,
   "fetched_payload": 133,
-  "ran_commands": 1125,
-  "returned": 1876,
+  "ran_commands": 1127,
+  "returned": 1879,
   "tried_creds": 609
  },
  "samples": [
@@ -163,7 +163,7 @@
   ],
   [
    "DVR / IP camera (OEM default)",
-   114
+   115
   ],
   [
    "GPON/ONT fibre terminal",
@@ -183,7 +183,7 @@
   ],
   [
    "IoT OEM default account",
-   46
+   48
   ],
   [
    "firmware backdoor account",
@@ -323,7 +323,7 @@
  "top_credentials": [
   [
    "root/",
-   62869
+   62877
   ],
   [
    "administrator/",
@@ -331,31 +331,31 @@
   ],
   [
    "guest/123456",
-   35570
+   35763
   ],
   [
    "root/Zte521",
-   33564
+   33607
   ],
   [
    "root/admin",
-   19138
+   19158
   ],
   [
    "telnet/telnet",
-   14814
+   14803
   ],
   [
    "admin/admin",
-   14111
+   14121
   ],
   [
    "root/root",
-   12815
+   13022
   ],
   [
    "admin/gpon@Vnt00",
-   12036
+   12025
   ],
   [
    "root/Pon521",
@@ -363,27 +363,27 @@
   ],
   [
    "admin/1234",
-   10705
+   10702
   ],
   [
    "admin/123456789",
    10449
   ],
   [
-   "root/xmhdipc",
-   10125
-  ],
-  [
    "ubnt/ubnt",
    10112
   ],
   [
+   "root/xmhdipc",
+   10098
+  ],
+  [
    "support/support",
-   9735
+   9780
   ],
   [
    "root/e2008jl",
-   9331
+   9334
   ],
   [
    "root/xc3511",
@@ -391,23 +391,23 @@
   ],
   [
    "admin/qwerty",
-   8889
+   8888
   ],
   [
    "guest/guest",
-   7061
+   7066
   ],
   [
    "root/12345",
    6805
   ],
   [
-   "admin1/password",
-   6533
+   "super/super",
+   6534
   ],
   [
-   "super/super",
-   6533
+   "admin1/password",
+   6529
   ],
   [
    "admin/888888",
@@ -419,13 +419,13 @@
   ],
   [
    "admin/123456",
-   5912
+   5918
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 333,
-  "distinct_credentials": 2239,
-  "distinct_payload_urls": 503,
+  "distinct_c2_hosts": 335,
+  "distinct_credentials": 2254,
+  "distinct_payload_urls": 505,
   "events": 8012803,
   "new_sources": 2781,
   "shared_c2_hosts": 66,
