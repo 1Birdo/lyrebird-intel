@@ -55,11 +55,11 @@
  ],
  "funnel": {
   "connected": 3100,
-  "delivered_sample": 118,
+  "delivered_sample": 119,
   "fetched_payload": 133,
-  "ran_commands": 1124,
-  "returned": 1870,
-  "tried_creds": 608
+  "ran_commands": 1125,
+  "returned": 1876,
+  "tried_creds": 609
  },
  "samples": [
   "0129f53a867f412246c7ed1bc48981cbcdaeb6e0d2e7ff18fd814853b8dc1b0a",
@@ -163,7 +163,7 @@
   ],
   [
    "DVR / IP camera (OEM default)",
-   115
+   114
   ],
   [
    "GPON/ONT fibre terminal",
@@ -183,7 +183,7 @@
   ],
   [
    "IoT OEM default account",
-   48
+   46
   ],
   [
    "firmware backdoor account",
@@ -191,7 +191,7 @@
   ],
   [
    "ISP-branded DSL gateway",
-   36
+   34
   ],
   [
    "SMC Networks CPE",
@@ -323,7 +323,7 @@
  "top_credentials": [
   [
    "root/",
-   62861
+   62869
   ],
   [
    "administrator/",
@@ -331,27 +331,27 @@
   ],
   [
    "guest/123456",
-   35358
+   35570
   ],
   [
    "root/Zte521",
-   33524
+   33564
   ],
   [
    "root/admin",
-   19151
+   19138
   ],
   [
    "telnet/telnet",
-   14813
+   14814
   ],
   [
    "admin/admin",
-   14132
+   14111
   ],
   [
    "root/root",
-   12616
+   12815
   ],
   [
    "admin/gpon@Vnt00",
@@ -359,11 +359,11 @@
   ],
   [
    "root/Pon521",
-   11527
+   11528
   ],
   [
    "admin/1234",
-   10699
+   10705
   ],
   [
    "admin/123456789",
@@ -371,47 +371,47 @@
   ],
   [
    "root/xmhdipc",
-   10109
+   10125
   ],
   [
    "ubnt/ubnt",
-   10106
+   10112
   ],
   [
    "support/support",
-   9718
+   9735
   ],
   [
    "root/e2008jl",
-   9329
+   9331
   ],
   [
    "root/xc3511",
-   9288
+   9301
   ],
   [
    "admin/qwerty",
-   8847
+   8889
   ],
   [
    "guest/guest",
-   7035
+   7061
   ],
   [
    "root/12345",
-   6772
-  ],
-  [
-   "super/super",
-   6539
+   6805
   ],
   [
    "admin1/password",
-   6529
+   6533
+  ],
+  [
+   "super/super",
+   6533
   ],
   [
    "admin/888888",
-   6499
+   6479
   ],
   [
    "8ehomeasb/8ehomeasb",
@@ -419,13 +419,13 @@
   ],
   [
    "admin/123456",
-   5911
+   5912
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 332,
-  "distinct_credentials": 2231,
-  "distinct_payload_urls": 501,
+  "distinct_c2_hosts": 333,
+  "distinct_credentials": 2239,
+  "distinct_payload_urls": 503,
   "events": 8012803,
   "new_sources": 2781,
   "shared_c2_hosts": 66,

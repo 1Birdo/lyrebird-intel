@@ -9,7 +9,7 @@
 | Type | ELF 32-bit executable (Linux/Unix) |
 | Architecture | mips, 32-bit, little-endian |
 | First seen | 2026-12-03 10:36:45 UTC |
-| Last seen | 2026-12-22 09:03:59 UTC |
+| Last seen | 2026-12-25 12:05:15 UTC |
 | Delivering addresses | 1 |
 | Delivery | shell redirect |
 | VirusTotal | not looked up |
@@ -23,7 +23,7 @@
 
 | sha256 | size | arch | first seen | last seen | archive | VirusTotal |
 |---|---|---|---|---|---|---|
-| `6586d8f06a628474496487dc337b3babe54b6209275cc390a9d3b46921a53210` | 64 B | mips | 2026-12-03 10:36:45 | 2026-12-22 09:03:59 | published | — |
+| `6586d8f06a628474496487dc337b3babe54b6209275cc390a9d3b46921a53210` | 64 B | mips | 2026-12-03 10:36:45 | 2026-12-25 12:05:15 | published | — |
 
 Hashes of each member: md5 and sha1 are in [`INDEX.csv`](../../INDEX.csv).
 

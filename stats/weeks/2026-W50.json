@@ -50,7 +50,7 @@
   "delivered_sample": 54,
   "fetched_payload": 95,
   "ran_commands": 565,
-  "returned": 914,
+  "returned": 917,
   "tried_creds": 330
  },
  "samples": [
@@ -110,7 +110,7 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   73
+   74
   ],
   [
    "DrayTek router",
@@ -126,7 +126,7 @@
   ],
   [
    "IoT OEM default account",
-   32
+   33
   ],
   [
    "ISP-branded DSL gateway",
@@ -138,7 +138,7 @@
   ],
   [
    "SMC Networks CPE",
-   12
+   11
   ],
   [
    "Apache HTTP Server (CGI)",
@@ -278,75 +278,75 @@
   ],
   [
    "root/",
-   31890
+   31893
   ],
   [
    "root/Zte521",
-   18217
+   18255
   ],
   [
    "888888/888888",
-   17748
+   17740
   ],
   [
    "root/anko",
-   13341
+   13418
   ],
   [
    "root/12341234",
-   11761
+   11760
   ],
   [
    "admin/admin",
-   10710
+   10688
   ],
   [
    "root/admin",
-   10668
+   10664
   ],
   [
    "root/root",
-   9978
+   10171
   ],
   [
    "guest/guest",
-   9416
+   9419
   ],
   [
    "admin1/password",
-   8891
+   8895
   ],
   [
    "root/54321",
-   8020
+   8021
   ],
   [
    "root/xc3511",
-   7998
+   8000
   ],
   [
    "root/zyad1234",
-   7818
+   7819
   ],
   [
    "guest/123456",
-   6479
+   6690
   ],
   [
    "admin/password",
-   6016
+   6015
   ],
   [
    "CUAdmin/CUAdmin",
-   5288
+   5191
   ],
   [
    "root/xmhdipc",
-   5086
+   5078
   ],
   [
    "TMAR#DLKT20060205/DLKT20060205",
-   4898
+   4896
   ],
   [
    "8ehomeasb/8ehomeasb",
@@ -358,7 +358,7 @@
   ],
   [
    "admin/1111",
-   4189
+   4190
   ],
   [
    "root/TeleCom_1234",
@@ -370,12 +370,12 @@
   ],
   [
    "root/system",
-   3571
+   3632
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 231,
-  "distinct_credentials": 1117,
+  "distinct_credentials": 1118,
   "distinct_payload_urls": 350,
   "events": 4082464,
   "new_sources": 1448,

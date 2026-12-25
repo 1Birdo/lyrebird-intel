@@ -8,7 +8,7 @@
 | Members | 1 hash(es), 1 archive(s) |
 | Type | unknown binary |
 | First seen | 2026-12-24 02:37:47 UTC |
-| Last seen | 2026-12-24 10:28:31 UTC |
+| Last seen | 2026-12-25 08:07:04 UTC |
 | Delivering addresses | 1 |
 | Delivery | adb push |
 | VirusTotal | not looked up |
@@ -22,7 +22,7 @@
 
 | sha256 | size | arch | first seen | last seen | archive | VirusTotal |
 |---|---|---|---|---|---|---|
-| `82b65514028d5a91a603bb0566f180ee5f816f4b4ebd786e6054f4021e8062c0` | 27 B | — | 2026-12-24 02:37:47 | 2026-12-24 10:28:31 | published | — |
+| `82b65514028d5a91a603bb0566f180ee5f816f4b4ebd786e6054f4021e8062c0` | 27 B | — | 2026-12-24 02:37:47 | 2026-12-25 08:07:04 | published | — |
 
 Hashes of each member: md5 and sha1 are in [`INDEX.csv`](../../INDEX.csv).
 
