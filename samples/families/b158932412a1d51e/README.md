@@ -7,9 +7,9 @@
 | Family key | `b158932412a1d51e2252f57d4cd77d7b6f8779ce2f1d070dbd6dd7ff191b774b` |
 | Members | 17 hash(es), 1 archive(s) |
 | Type | unknown binary |
-| First seen | 2026-12-10 11:53:49 UTC |
-| Last seen | 2026-12-25 12:29:24 UTC |
-| Delivering addresses | 102 |
+| First seen | 2026-12-11 00:39:32 UTC |
+| Last seen | 2026-12-25 22:46:49 UTC |
+| Delivering addresses | 105 |
 | Delivery | http PRI body |
 | VirusTotal | not looked up |
 | ATT&CK | T1105, T1595 |
@@ -22,7 +22,7 @@
 
 | sha256 | size | arch | first seen | last seen | archive | VirusTotal |
 |---|---|---|---|---|---|---|
-| `a9fac398a8bc220f1ae88cbf80c130cbb279e51ee9378b7c5326dcc7008b5f5a` | 39 B | — | 2026-12-10 11:53:49 | 2026-12-25 12:29:24 | variant of `19b33ecbcc8d4c2d…` | unknown to VirusTotal |
+| `a9fac398a8bc220f1ae88cbf80c130cbb279e51ee9378b7c5326dcc7008b5f5a` | 39 B | — | 2026-12-11 00:39:32 | 2026-12-25 22:46:49 | variant of `19b33ecbcc8d4c2d…` | unknown to VirusTotal |
 | `8cb3e7ca7d29207906f3868ad099a1a2d74b67be4072e666d1e566cb126f92cf` | 52 B | — | 2026-12-11 02:51:27 | 2026-12-11 02:51:27 | variant of `19b33ecbcc8d4c2d…` | — |
 | `05d006d46449ad8cf4bdf483a954380eaee14b988a1e9095b936f63d4a01c63d` | 140 B | — | 2026-12-12 10:36:37 | 2026-12-12 10:36:37 | variant of `19b33ecbcc8d4c2d…` | unknown to VirusTotal |
 | `9da4d0ffc06c32419c7ff25957d490ae6a95d628c4789bf9dc40da83fa01baed` | 142 B | — | 2026-12-13 08:09:10 | 2026-12-13 08:09:10 | variant of `19b33ecbcc8d4c2d…` | — |

@@ -55,10 +55,10 @@
  ],
  "funnel": {
   "connected": 3100,
-  "delivered_sample": 119,
+  "delivered_sample": 120,
   "fetched_payload": 133,
-  "ran_commands": 1127,
-  "returned": 1879,
+  "ran_commands": 1128,
+  "returned": 1882,
   "tried_creds": 609
  },
  "samples": [
@@ -171,11 +171,11 @@
   ],
   [
    "DrayTek router",
-   63
+   64
   ],
   [
    "Huawei HG gateway",
-   63
+   62
   ],
   [
    "ZTE CPE",
@@ -195,7 +195,7 @@
   ],
   [
    "SMC Networks CPE",
-   22
+   21
   ],
   [
    "WordPress",
@@ -323,7 +323,7 @@
  "top_credentials": [
   [
    "root/",
-   62877
+   62887
   ],
   [
    "administrator/",
@@ -331,39 +331,39 @@
   ],
   [
    "guest/123456",
-   35763
+   36011
   ],
   [
    "root/Zte521",
-   33607
+   33659
   ],
   [
    "root/admin",
-   19158
+   19156
   ],
   [
    "telnet/telnet",
-   14803
+   14822
   ],
   [
    "admin/admin",
-   14121
+   14129
   ],
   [
    "root/root",
-   13022
+   13279
   ],
   [
    "admin/gpon@Vnt00",
-   12025
+   12036
   ],
   [
    "root/Pon521",
-   11528
+   11552
   ],
   [
    "admin/1234",
-   10702
+   10704
   ],
   [
    "admin/123456789",
@@ -371,15 +371,15 @@
   ],
   [
    "ubnt/ubnt",
-   10112
+   10114
   ],
   [
    "root/xmhdipc",
-   10098
+   10109
   ],
   [
    "support/support",
-   9780
+   9823
   ],
   [
    "root/e2008jl",
@@ -387,7 +387,7 @@
   ],
   [
    "root/xc3511",
-   9301
+   9304
   ],
   [
    "admin/qwerty",
@@ -395,7 +395,7 @@
   ],
   [
    "guest/guest",
-   7066
+   7076
   ],
   [
    "root/12345",
@@ -403,15 +403,15 @@
   ],
   [
    "super/super",
-   6534
+   6535
   ],
   [
    "admin1/password",
-   6529
+   6516
   ],
   [
    "admin/888888",
-   6479
+   6501
   ],
   [
    "8ehomeasb/8ehomeasb",
@@ -419,13 +419,13 @@
   ],
   [
    "admin/123456",
-   5918
+   5911
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 335,
-  "distinct_credentials": 2254,
-  "distinct_payload_urls": 505,
+  "distinct_c2_hosts": 336,
+  "distinct_credentials": 2267,
+  "distinct_payload_urls": 507,
   "events": 8012803,
   "new_sources": 2781,
   "shared_c2_hosts": 66,

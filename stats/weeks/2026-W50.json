@@ -50,7 +50,7 @@
   "delivered_sample": 54,
   "fetched_payload": 95,
   "ran_commands": 566,
-  "returned": 919,
+  "returned": 922,
   "tried_creds": 330
  },
  "samples": [
@@ -106,11 +106,11 @@
   ],
   [
    "DVR / IP camera (OEM default)",
-   80
+   79
   ],
   [
    "GPON/ONT fibre terminal",
-   74
+   73
   ],
   [
    "DrayTek router",
@@ -122,23 +122,23 @@
   ],
   [
    "Huawei HG gateway",
-   42
+   41
   ],
   [
    "IoT OEM default account",
    32
   ],
   [
+   "firmware backdoor account",
+   28
+  ],
+  [
    "ISP-branded DSL gateway",
    27
   ],
   [
-   "firmware backdoor account",
-   27
-  ],
-  [
    "SMC Networks CPE",
-   11
+   12
   ],
   [
    "Apache HTTP Server (CGI)",
@@ -278,19 +278,19 @@
   ],
   [
    "root/",
-   31894
+   31895
   ],
   [
    "root/Zte521",
-   18299
+   18349
   ],
   [
    "888888/888888",
-   17738
+   17740
   ],
   [
    "root/anko",
-   13481
+   13572
   ],
   [
    "root/12341234",
@@ -298,23 +298,23 @@
   ],
   [
    "admin/admin",
-   10696
+   10702
   ],
   [
    "root/admin",
-   10682
+   10669
   ],
   [
    "root/root",
-   10368
+   10613
   ],
   [
    "guest/guest",
-   9419
+   9420
   ],
   [
    "admin1/password",
-   8888
+   8878
   ],
   [
    "root/54321",
@@ -326,11 +326,11 @@
   ],
   [
    "root/zyad1234",
-   7818
+   7822
   ],
   [
    "guest/123456",
-   6884
+   7132
   ],
   [
    "admin/password",
@@ -338,15 +338,15 @@
   ],
   [
    "CUAdmin/CUAdmin",
-   5188
+   5191
   ],
   [
    "root/xmhdipc",
-   5084
+   5082
   ],
   [
    "TMAR#DLKT20060205/DLKT20060205",
-   4900
+   4901
   ],
   [
    "8ehomeasb/8ehomeasb",
@@ -365,18 +365,18 @@
    3907
   ],
   [
-   "cunmgadmin/cunmgadmin",
-   3713
+   "root/system",
+   3772
   ],
   [
-   "root/system",
+   "cunmgadmin/cunmgadmin",
    3709
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 231,
-  "distinct_credentials": 1123,
-  "distinct_payload_urls": 350,
+  "distinct_c2_hosts": 232,
+  "distinct_credentials": 1127,
+  "distinct_payload_urls": 352,
   "events": 4082464,
   "new_sources": 1448,
   "shared_c2_hosts": 59,
