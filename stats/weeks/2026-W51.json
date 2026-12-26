@@ -21,11 +21,11 @@
    "sources": 5
   },
   {
-   "cve": "CVE-2017-17215",
-   "sources": 4
+   "cve": "CVE-2016-20016",
+   "sources": 3
   },
   {
-   "cve": "CVE-2016-20016",
+   "cve": "CVE-2017-17215",
    "sources": 3
   },
   {
@@ -55,10 +55,10 @@
  ],
  "funnel": {
   "connected": 3100,
-  "delivered_sample": 120,
-  "fetched_payload": 133,
-  "ran_commands": 1128,
-  "returned": 1882,
+  "delivered_sample": 117,
+  "fetched_payload": 132,
+  "ran_commands": 1124,
+  "returned": 1862,
   "tried_creds": 609
  },
  "samples": [
@@ -163,15 +163,15 @@
   ],
   [
    "DVR / IP camera (OEM default)",
-   115
+   114
   ],
   [
    "GPON/ONT fibre terminal",
-   109
+   107
   ],
   [
    "DrayTek router",
-   64
+   63
   ],
   [
    "Huawei HG gateway",
@@ -183,19 +183,19 @@
   ],
   [
    "IoT OEM default account",
-   48
+   49
   ],
   [
    "firmware backdoor account",
-   42
+   39
   ],
   [
    "ISP-branded DSL gateway",
-   34
+   35
   ],
   [
    "SMC Networks CPE",
-   21
+   22
   ],
   [
    "WordPress",
@@ -323,7 +323,7 @@
  "top_credentials": [
   [
    "root/",
-   62887
+   62480
   ],
   [
    "administrator/",
@@ -331,104 +331,104 @@
   ],
   [
    "guest/123456",
-   36011
+   35033
   ],
   [
    "root/Zte521",
-   33659
+   33276
   ],
   [
    "root/admin",
-   19156
+   18887
   ],
   [
    "telnet/telnet",
-   14822
+   14723
   ],
   [
    "admin/admin",
-   14129
+   12859
   ],
   [
    "root/root",
-   13279
+   12164
   ],
   [
    "admin/gpon@Vnt00",
-   12036
+   12034
   ],
   [
    "root/Pon521",
-   11552
+   11531
   ],
   [
    "admin/1234",
-   10704
+   10519
   ],
   [
    "admin/123456789",
-   10449
-  ],
-  [
-   "ubnt/ubnt",
-   10114
+   10447
   ],
   [
    "root/xmhdipc",
-   10109
+   10126
+  ],
+  [
+   "ubnt/ubnt",
+   10054
   ],
   [
    "support/support",
-   9823
+   9645
   ],
   [
    "root/e2008jl",
-   9334
-  ],
-  [
-   "root/xc3511",
-   9304
+   9277
   ],
   [
    "admin/qwerty",
-   8888
+   8878
+  ],
+  [
+   "root/xc3511",
+   8769
   ],
   [
    "guest/guest",
-   7076
+   6767
   ],
   [
    "root/12345",
-   6805
-  ],
-  [
-   "super/super",
-   6535
-  ],
-  [
-   "admin1/password",
-   6516
+   6728
   ],
   [
    "admin/888888",
-   6501
+   6520
+  ],
+  [
+   "super/super",
+   6508
+  ],
+  [
+   "admin1/password",
+   6344
   ],
   [
    "8ehomeasb/8ehomeasb",
-   6272
+   6113
   ],
   [
    "admin/123456",
-   5911
+   5803
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 336,
-  "distinct_credentials": 2267,
-  "distinct_payload_urls": 507,
+  "distinct_c2_hosts": 332,
+  "distinct_credentials": 2237,
+  "distinct_payload_urls": 500,
   "events": 8012803,
-  "new_sources": 2781,
-  "shared_c2_hosts": 66,
+  "new_sources": 2857,
+  "shared_c2_hosts": 63,
   "sources": 3100
  },
  "window": {

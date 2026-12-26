@@ -10,7 +10,7 @@
 | Architecture | x86_64, 64-bit, little-endian, static |
 | First seen | 2026-12-09 09:44:27 UTC |
 | Last seen | 2026-12-18 21:24:40 UTC |
-| Delivering addresses | 6 |
+| Delivering addresses | 5 |
 | Delivery | shell redirect |
 | VirusTotal | not looked up |
 | ATT&CK | T1046, T1053, T1105 |

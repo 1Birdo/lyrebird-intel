@@ -10,7 +10,7 @@
 | Architecture | x86, 32-bit, little-endian, static |
 | First seen | 2026-09-23 22:35:11 UTC |
 | Last seen | 2026-12-25 04:01:38 UTC |
-| Delivering addresses | 12 |
+| Delivering addresses | 10 |
 | Delivery | shell redirect |
 | VirusTotal | 0/75 engines |
 | ATT&CK | T1105 |
@@ -32,7 +32,7 @@ Hashes of each member: md5 and sha1 are in [`INDEX.csv`](../../INDEX.csv).
 Attacker input, verbatim: hostile by definition, never to be run. URLs are defanged here and intact in the CSV.
 
 - `f74a8b06db4f8f48…` shell redirect over ssh to `/bin/tg1l3ewokrtrf71tv754v580uw`
-  - command: `LC_ALL=C rm -f /bin/cpjg7018rl5o7t9hp8wul8pmtg`
+  - command: `LC_ALL=C rm -f /bin/utzdamr5dl61kr8yzrnzrm27pr`
 
 ---
 

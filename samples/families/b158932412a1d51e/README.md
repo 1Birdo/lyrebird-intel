@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | Family key | `b158932412a1d51e2252f57d4cd77d7b6f8779ce2f1d070dbd6dd7ff191b774b` |
-| Members | 17 hash(es), 1 archive(s) |
+| Members | 16 hash(es), 1 archive(s) |
 | Type | unknown binary |
-| First seen | 2026-12-11 00:39:32 UTC |
+| First seen | 2026-12-11 15:11:46 UTC |
 | Last seen | 2026-12-25 22:46:49 UTC |
-| Delivering addresses | 105 |
+| Delivering addresses | 99 |
 | Delivery | http PRI body |
 | VirusTotal | not looked up |
 | ATT&CK | T1105, T1595 |
@@ -22,8 +22,7 @@
 
 | sha256 | size | arch | first seen | last seen | archive | VirusTotal |
 |---|---|---|---|---|---|---|
-| `a9fac398a8bc220f1ae88cbf80c130cbb279e51ee9378b7c5326dcc7008b5f5a` | 39 B | — | 2026-12-11 00:39:32 | 2026-12-25 22:46:49 | variant of `19b33ecbcc8d4c2d…` | unknown to VirusTotal |
-| `8cb3e7ca7d29207906f3868ad099a1a2d74b67be4072e666d1e566cb126f92cf` | 52 B | — | 2026-12-11 02:51:27 | 2026-12-11 02:51:27 | variant of `19b33ecbcc8d4c2d…` | — |
+| `a9fac398a8bc220f1ae88cbf80c130cbb279e51ee9378b7c5326dcc7008b5f5a` | 39 B | — | 2026-12-11 15:11:46 | 2026-12-25 22:46:49 | variant of `19b33ecbcc8d4c2d…` | unknown to VirusTotal |
 | `05d006d46449ad8cf4bdf483a954380eaee14b988a1e9095b936f63d4a01c63d` | 140 B | — | 2026-12-12 10:36:37 | 2026-12-12 10:36:37 | variant of `19b33ecbcc8d4c2d…` | unknown to VirusTotal |
 | `9da4d0ffc06c32419c7ff25957d490ae6a95d628c4789bf9dc40da83fa01baed` | 142 B | — | 2026-12-13 08:09:10 | 2026-12-13 08:09:10 | variant of `19b33ecbcc8d4c2d…` | — |
 | `6deebde48165ec4f0d28569df0a077ac5644b8f23f690352ab6615f1b3becbf8` | 182 B | — | 2026-12-14 00:09:49 | 2026-12-14 00:09:49 | variant of `19b33ecbcc8d4c2d…` | — |
@@ -47,7 +46,6 @@ Hashes of each member: md5 and sha1 are in [`INDEX.csv`](../../INDEX.csv).
 Attacker input, verbatim: hostile by definition, never to be run. URLs are defanged here and intact in the CSV.
 
 - `a9fac398a8bc220f…` http PRI body over http to `*`
-- `8cb3e7ca7d292079…` http PRI body over http to `*`
 - `05d006d46449ad8c…` http PRI body over http to `*`
 - `9da4d0ffc06c3241…` http PRI body over http to `*`
 - `6deebde48165ec4f…` http PRI body over http to `*`
@@ -56,7 +54,8 @@ Attacker input, verbatim: hostile by definition, never to be run. URLs are defan
 - `f90845b2fdc2f806…` http PRI body over http to `*`
 - `d2758b50ab9181d7…` http PRI body over http to `*`
 - `5afb99208f59928f…` http PRI body over http to `*`
-- … and 7 more in INDEX.csv
+- `a42afdb8fe3770d0…` http PRI body over http to `*`
+- … and 6 more in INDEX.csv
 
 ## Detections on the delivering sessions
 
