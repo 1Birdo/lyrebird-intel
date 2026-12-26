@@ -55,11 +55,11 @@
  ],
  "funnel": {
   "connected": 3100,
-  "delivered_sample": 117,
+  "delivered_sample": 118,
   "fetched_payload": 132,
-  "ran_commands": 1124,
-  "returned": 1862,
-  "tried_creds": 609
+  "ran_commands": 1126,
+  "returned": 1870,
+  "tried_creds": 611
  },
  "samples": [
   "0129f53a867f412246c7ed1bc48981cbcdaeb6e0d2e7ff18fd814853b8dc1b0a",
@@ -100,6 +100,7 @@
   "6a844deacadccb61a4a9da3ee1d047c9fe059c3f415f0f8ae299da5310f59470",
   "6d1fe6ab3cd04ca5d1ab790339ee2b6577553bc042af3b7587ece0c195267c9b",
   "6deebde48165ec4f0d28569df0a077ac5644b8f23f690352ab6615f1b3becbf8",
+  "7a277a31a2addd19f45075a1a5afb877bb7c7adbcbc8c858b995bb7899951383",
   "7b84b9fadd35fff0b37e699952d7dcc830efd810cf7b39d4dcff1b6a21fcc5f3",
   "7b915f96d672a265ef0ec0a8f8ab971815611142152d26d959fb7f546b46e4bf",
   "7d4a124ed2a98dbc8c614b4fed5e5ec5d918dbc34d83fa11cd3482aa4e2c60bd",
@@ -179,23 +180,23 @@
   ],
   [
    "ZTE CPE",
-   58
+   57
   ],
   [
    "IoT OEM default account",
-   49
+   47
   ],
   [
    "firmware backdoor account",
-   39
+   40
   ],
   [
    "ISP-branded DSL gateway",
-   35
+   34
   ],
   [
    "SMC Networks CPE",
-   22
+   21
   ],
   [
    "WordPress",
@@ -323,7 +324,7 @@
  "top_credentials": [
   [
    "root/",
-   62480
+   62491
   ],
   [
    "administrator/",
@@ -331,79 +332,79 @@
   ],
   [
    "guest/123456",
-   35033
+   35031
   ],
   [
    "root/Zte521",
-   33276
+   33317
   ],
   [
    "root/admin",
-   18887
+   18911
   ],
   [
    "telnet/telnet",
-   14723
+   14720
   ],
   [
    "admin/admin",
-   12859
+   12915
   ],
   [
    "root/root",
-   12164
+   12178
   ],
   [
    "admin/gpon@Vnt00",
-   12034
+   12023
   ],
   [
    "root/Pon521",
-   11531
+   11532
   ],
   [
    "admin/1234",
-   10519
+   10527
   ],
   [
    "admin/123456789",
-   10447
+   10441
   ],
   [
    "root/xmhdipc",
-   10126
+   10083
   ],
   [
    "ubnt/ubnt",
-   10054
+   10055
   ],
   [
    "support/support",
-   9645
+   9687
   ],
   [
    "root/e2008jl",
-   9277
+   9280
   ],
   [
    "admin/qwerty",
-   8878
+   8886
   ],
   [
    "root/xc3511",
-   8769
+   8771
   ],
   [
    "guest/guest",
-   6767
+   6772
   ],
   [
    "root/12345",
-   6728
+   6733
   ],
   [
    "admin/888888",
-   6520
+   6518
   ],
   [
    "super/super",
@@ -411,7 +412,7 @@
   ],
   [
    "admin1/password",
-   6344
+   6350
   ],
   [
    "8ehomeasb/8ehomeasb",
@@ -419,13 +420,13 @@
   ],
   [
    "admin/123456",
-   5803
+   5815
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 332,
-  "distinct_credentials": 2237,
-  "distinct_payload_urls": 500,
+  "distinct_c2_hosts": 333,
+  "distinct_credentials": 2244,
+  "distinct_payload_urls": 502,
   "events": 8012803,
   "new_sources": 2857,
   "shared_c2_hosts": 63,

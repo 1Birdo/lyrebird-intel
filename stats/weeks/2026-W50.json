@@ -39,10 +39,10 @@
  ],
  "funnel": {
   "connected": 1013,
-  "delivered_sample": 35,
+  "delivered_sample": 36,
   "fetched_payload": 75,
   "ran_commands": 384,
-  "returned": 648,
+  "returned": 650,
   "tried_creds": 240
  },
  "samples": [
@@ -111,7 +111,7 @@
   ],
   [
    "IoT OEM default account",
-   32
+   30
   ],
   [
    "firmware backdoor account",
@@ -123,7 +123,7 @@
   ],
   [
    "SMC Networks CPE",
-   11
+   10
   ],
   [
    "Apache HTTP Server (CGI)",
@@ -259,7 +259,7 @@
  "top_credentials": [
   [
    "root/",
-   30780
+   30785
   ],
   [
    "administrator/",
@@ -267,51 +267,51 @@
   ],
   [
    "root/Zte521",
-   16434
+   16473
   ],
   [
    "guest/guest",
-   9085
+   9081
   ],
   [
    "admin/admin",
-   8955
+   9004
   ],
   [
    "root/root",
-   8932
+   8934
   ],
   [
    "root/54321",
-   7945
+   7943
   ],
   [
    "root/zyad1234",
-   7771
+   7783
   ],
   [
    "root/xc3511",
-   7344
+   7345
   ],
   [
    "root/admin",
-   6438
+   6446
   ],
   [
    "guest/123456",
-   6128
+   6126
   ],
   [
    "root/xmhdipc",
-   5046
+   5028
   ],
   [
    "8ehomeasb/8ehomeasb",
-   4425
+   4427
   ],
   [
    "admin/1234",
-   3926
+   3935
   ],
   [
    "admin/1111",
@@ -319,7 +319,7 @@
   ],
   [
    "root/TeleCom_1234",
-   3756
+   3760
   ],
   [
    "cunmgadmin/cunmgadmin",
@@ -331,23 +331,23 @@
   ],
   [
    "root/666666",
-   3096
+   3097
   ],
   [
    "support/support123",
-   3041
+   3044
   ],
   [
    "admin1/password",
-   2998
+   3004
   ],
   [
    "support/support",
-   2694
+   2696
   ],
   [
    "root/anko",
-   2580
+   2588
   ],
   [
    "ftp_test/ftp_test",
@@ -355,12 +355,12 @@
   ],
   [
    "root/hi3518",
-   2461
+   2465
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 215,
-  "distinct_credentials": 900,
+  "distinct_credentials": 905,
   "distinct_payload_urls": 329,
   "events": 2292823,
   "new_sources": 1013,
