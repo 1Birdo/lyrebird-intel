@@ -59,16 +59,16 @@ Two reasons an entry lands here, and this sensor cannot always tell them apart: 
 
 | cve | | addresses | age | description |
 |---|---|---|---|---|
-| `CVE-2017-0144` |  | 45 | 9y |  |
-| `CVE-2022-0543` |  | 8 | 4y |  |
-| `CVE-2017-17215` |  | 4 | 9y |  |
-| `CVE-2016-20016` |  | 1 | 10y |  |
-| `CVE-2016-20017` |  | 1 | 10y |  |
-| `CVE-2016-6277` |  | 1 | 10y |  |
-| `CVE-2017-9841` |  | 1 | 9y |  |
+| `CVE-2017-0144` | **KEV** | 45 | 9y | SMB1 EternalBlue / MS17-010 probe |
+| `CVE-2022-0543` | **KEV** | 8 | 4y | Redis unauthenticated RCE kill chain |
+| `CVE-2017-17215` |  | 4 | 9y | Huawei HG532 UPnP DeviceUpgrade command injection |
+| `CVE-2016-20016` |  | 1 | 10y | JAWS Webserver / MVPower DVR unauthenticated shell |
+| `CVE-2016-20017` | **KEV** | 1 | 10y | D-Link DSL-2750B login.cgi command injection |
+| `CVE-2016-6277` | **KEV** | 1 | 10y | Netgear R7000 cgi-bin command injection |
+| `CVE-2017-9841` | **KEV** | 1 | 9y | PHPUnit eval-stdin.php RCE |
 | `CVE-2018-10561` | **KEV** | 1 | 8y | Dasan GPON authentication bypass |
-| `CVE-2018-10562` |  | 1 | 8y |  |
-| `CVE-2021-35394` |  | 1 | 5y |  |
+| `CVE-2018-10562` | **KEV** | 1 | 8y | Dasan GPON diag_Form command injection |
+| `CVE-2021-35394` | **KEV** | 1 | 5y | Realtek SDK miniigd UPnP RCE |
 
 The median attempted vulnerability, weighted by how many addresses tried it, is 9 years old.
 
@@ -117,4 +117,4 @@ Inferred from the credentials and request paths chosen, which only make sense ag
 
 Indicators, samples and per-address write-ups: https://github.com/1Birdo/lyrebird-intel
 
-*Generated 2026-12-28 19:45 UTC.*
+*Generated 2026-12-28 22:14 UTC.*
