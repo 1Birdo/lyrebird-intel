@@ -1,0 +1,394 @@
+{
+ "cves": [
+  {
+   "cve": "CVE-2021-41773",
+   "sources": 7
+  },
+  {
+   "cve": "CVE-2017-9841",
+   "sources": 6
+  },
+  {
+   "cve": "CVE-2012-1823",
+   "sources": 5
+  },
+  {
+   "cve": "CVE-2018-20062",
+   "sources": 4
+  },
+  {
+   "cve": "CVE-2015-2051",
+   "sources": 3
+  },
+  {
+   "cve": "CVE-2014-8361",
+   "sources": 2
+  },
+  {
+   "cve": "CVE-2017-17215",
+   "sources": 2
+  },
+  {
+   "cve": "CVE-2016-6277",
+   "sources": 1
+  },
+  {
+   "cve": "CVE-2018-10561",
+   "sources": 1
+  },
+  {
+   "cve": "CVE-2018-10562",
+   "sources": 1
+  },
+  {
+   "cve": "CVE-2022-0543",
+   "sources": 1
+  }
+ ],
+ "funnel": {
+  "connected": 1962,
+  "delivered_sample": 100,
+  "fetched_payload": 183,
+  "ran_commands": 714,
+  "returned": 1116,
+  "tried_creds": 706
+ },
+ "samples": [
+  "00191bd7f825efdad8517fc426ad9fb3a7db18bc305a08285f516ebe6d811ae9",
+  "021b737b3e5ae81c30111587c2b109a20205b33a2c13220491a402e892e4c062",
+  "0a8abd5751bfac39b2a42b4bb4e64f2c1f8b1de784bf656a701f5689f1a5d2c8",
+  "12edefda136640606e304f5e22eb7779b7d5576bd7ded350b5e2c2f66bb984c6",
+  "180975de9c76759efb2e77992c44ac40b5534852ba63eb365dc6f520dc693b7d",
+  "2a2c3fec2bab0b2c8d716e184740faec6af526ec6d4f2d909d00dfcaf205e503",
+  "2b901a472f87a14b153d836e8a611d29bd8d475a7d162fb6adfb0abf987f72f1",
+  "37302e86fb20394354731dec8fb0c67a2b1714acce952be888cca052befbb368",
+  "3777ea8f92b3bc5af807bf7ebf26010dd361e23d521fcc88db2b19240f4cc9e3",
+  "37f56fd97af1e3bb0fc9dababd806ea9d2dc6ac9a625dc165bba911716e6ff9f",
+  "39fb1ae987e5b03e4e0c6e98fdb53f1257735acf23808833c7017830731ddde0",
+  "3bba83cbf0b630d014c5b23081fac0f27fea8c6b5aeb470acfa36db606313672",
+  "41d5d05ebc7d59fd1566c045e855d1e504a309ee83f6c001c53abe2c1aeb3ea1",
+  "4267eea5e739cd169090994608e0a97be16847be0a23e53d2282c33550f5a031",
+  "4c09956231aef80c4b49ca9cda029843641f0c453820d02ad1bef0f810d1a192",
+  "4eb19048d5442ede28d747f07496d5401462f36938963093b38b949187e4cb98",
+  "55a6247650a59791da551c3054caa28bbb8bdbe7ae4a62d11a2142acd7748e8a",
+  "62a4b82cadbf1da27c616c27dfa81a668439b36bd691e8f967104b24a7653996",
+  "662a4c450a73dd45622856fb0f44cbbeab101a326b89aedbd07ec41c08a5f73b",
+  "6786e4724fae275be1baa3ab4bcbc0f5c34bb6e1c5f16879876700f48c1454f9",
+  "67d2bce68f95955606349755fc89dc0693335f5feb34753c60ebd71258c63022",
+  "6d1fe6ab3cd04ca5d1ab790339ee2b6577553bc042af3b7587ece0c195267c9b",
+  "6e0d6c8d02bbb95ae463754fba319c7bd7c9fcfc2433c90974e851b2c224df8c",
+  "73a80d9f0b26a8ae1785972a4febee9df8bb95969aa256bc817a1665d5aef6d4",
+  "7c003fcb8152be894923225d630e7103a4f7d592ef59b9c7bcca19070380bbca",
+  "80c2c0d532e1557ed2a57d7557d47a07c0846729595ddb3fefa79ee2cf9140a2",
+  "8472e2bb1b967f8517256bc9cc54c77e9514be80341c9e6209126ad33639e91c",
+  "87fcc79d8550401d9e5e3ac728cef495444e064e19035aafd809bab12097d821",
+  "94fba137352296f09ce746c7a2ce040f3f4d300d49b8cfddf3b00360a2f3b09b",
+  "9da378872ca49fa300d2fd9573072bc7d81bb3dd3a0893a1c758a1b109a5e870",
+  "a573af0b81dcaca9953ebb137633828c82d6eb9e5884ea2e8c9398638368f172",
+  "a7aaea314591d7774926bf15ba1028b52710dd55567db3f64ea710b546cc8db3",
+  "a84517ac01ee61f1f980508f4a66b0c8bc12c05d7c8190fef2033c23232628c3",
+  "a92c33568de0e5cd0d1fc8e9a11cd263a844a041a7c6af0e74702090c6f63287",
+  "a9fac398a8bc220f1ae88cbf80c130cbb279e51ee9378b7c5326dcc7008b5f5a",
+  "aacc662ba8c7754fca55f783ec530ecc5cb0d39045627727913cff9ce9666255",
+  "af77b643964afd794460d28ab8a11b0ec8790cd5463abfde126613a4f3bccd32",
+  "bbcb1063b9730907b2c47910eeff1b7c8d0c02e272c77444c1a91e3532672cfa",
+  "bc36e729c6463e7120677c0d59b9d793401b320520201043048577d4d94cee28",
+  "bd0dca600485b83deb6a4d248f3bed0d453dc7920b947dfe0ad35308cf73569c",
+  "c1f252ac1e2eb74611c0bcb7568ee37967688e1d3b9a8cb15f06259e377ee329",
+  "c48da982aabb6f9617b9f57dd2f27e671ede64b326594b730b3105fb6bf3ecf2",
+  "ce165a647a5a7e83bd63b00fbf1f2be6d50d02affdc20c12cb6e5614e5246d4e",
+  "d2626125426703c6efb15572cedb3d1fef3a78cd8a133b1562bedd64be03e3de",
+  "dbb1e585efe9bb66f33b50181946f7f0fefcd7fce76c52c3fe84684ba915c78c",
+  "e374a7ad447d2cf791ecae122894a51ba723901ea132e7fa16cd47c44e4a1769",
+  "ed7e5a6a6d5435842166e8153501d120616aa851069677b3202a95f9158b8f90",
+  "f3abe9aa18137a8002706fd584b24b4c0d95cbc4f6ad25915bdd7a5ec184e002",
+  "f70398b06589c320a1794a603abdb394890fe04166da190380c7b0b003148a28",
+  "f74a8b06db4f8f48f4a19ea5c01bade2a0dfb9290c4ed04a3f1a3eaa298a843d",
+  "f7a54dccd317d4c7908ec453fb26df4db518e520b507dd3a69b2dc2d145bd588"
+ ],
+ "targets": [
+  [
+   "ZTE CPE",
+   142
+  ],
+  [
+   "DVR / IP camera (OEM default)",
+   99
+  ],
+  [
+   "GPON/ONT fibre terminal",
+   99
+  ],
+  [
+   "Huawei HG gateway",
+   71
+  ],
+  [
+   "DrayTek router",
+   60
+  ],
+  [
+   "firmware backdoor account",
+   46
+  ],
+  [
+   "ISP-branded DSL gateway",
+   39
+  ],
+  [
+   "IoT OEM default account",
+   36
+  ],
+  [
+   "SMC Networks CPE",
+   30
+  ],
+  [
+   "Apache HTTP Server (CGI)",
+   7
+  ],
+  [
+   "embedded web server (boa/goform)",
+   5
+  ],
+  [
+   "PHP-CGI",
+   4
+  ],
+  [
+   "WordPress",
+   4
+  ],
+  [
+   "Hikvision / ONVIF camera",
+   3
+  ],
+  [
+   "Java middleware",
+   3
+  ],
+  [
+   "consumer router admin",
+   3
+  ]
+ ],
+ "top_c2_hosts": [
+  [
+   "115.50.202.112",
+   16
+  ],
+  [
+   "115.57.215.207",
+   16
+  ],
+  [
+   "175.150.139.66",
+   16
+  ],
+  [
+   "182.127.109.49",
+   16
+  ],
+  [
+   "219.157.169.159",
+   16
+  ],
+  [
+   "221.14.13.102",
+   16
+  ],
+  [
+   "222.141.120.46",
+   16
+  ],
+  [
+   "27.215.213.36",
+   16
+  ],
+  [
+   "27.215.49.38",
+   16
+  ],
+  [
+   "42.234.162.27",
+   16
+  ],
+  [
+   "61.54.240.99",
+   16
+  ],
+  [
+   "95.155.243.196",
+   16
+  ],
+  [
+   "202.166.165.60",
+   14
+  ],
+  [
+   "196.189.101.82",
+   13
+  ],
+  [
+   "112.198.195.68",
+   12
+  ],
+  [
+   "115.48.24.224",
+   10
+  ],
+  [
+   "219.157.237.251",
+   9
+  ],
+  [
+   "182.119.93.212",
+   8
+  ],
+  [
+   "203.99.56.134",
+   8
+  ],
+  [
+   "196.190.0.118",
+   7
+  ],
+  [
+   "219.156.62.20",
+   7
+  ],
+  [
+   "27.106.150.104",
+   6
+  ],
+  [
+   "220.115.58.37",
+   5
+  ],
+  [
+   "87.68.238.101",
+   4
+  ],
+  [
+   "203.99.56.128",
+   3
+  ]
+ ],
+ "top_credentials": [
+  [
+   "rapport/r@p8p0r+",
+   76906
+  ],
+  [
+   "admin/v2mprt",
+   49380
+  ],
+  [
+   "admin/admin",
+   43040
+  ],
+  [
+   "administrator/",
+   42562
+  ],
+  [
+   "root/root",
+   31735
+  ],
+  [
+   "root/Zte521",
+   25964
+  ],
+  [
+   "CUAdmin/CUAdmin",
+   18769
+  ],
+  [
+   "admin/meinsm",
+   18659
+  ],
+  [
+   "root/xc3511",
+   18235
+  ],
+  [
+   "root/1234",
+   16222
+  ],
+  [
+   "admin/pass",
+   14444
+  ],
+  [
+   "root/888888",
+   13755
+  ],
+  [
+   "root/xmhdipc",
+   13668
+  ],
+  [
+   "root/hi3518",
+   13419
+  ],
+  [
+   "telnetadmin/telnetadmin",
+   12823
+  ],
+  [
+   "root/klv1234",
+   9891
+  ],
+  [
+   "super/PhrQjGzk",
+   8633
+  ],
+  [
+   "root/",
+   8575
+  ],
+  [
+   "support/support",
+   8499
+  ],
+  [
+   "admin/1111111",
+   8045
+  ],
+  [
+   "root/klv123",
+   7826
+  ],
+  [
+   "admin/plumeria0077",
+   7701
+  ],
+  [
+   "root/e2008jl",
+   7378
+  ],
+  [
+   "administrator/1234",
+   7085
+  ],
+  [
+   "Administrator/admin",
+   6651
+  ]
+ ],
+ "totals": {
+  "distinct_c2_hosts": 247,
+  "distinct_credentials": 2454,
+  "distinct_payload_urls": 366,
+  "events": 5215779,
+  "new_sources": 1759,
+  "shared_c2_hosts": 80,
+  "sources": 1962
+ },
+ "window": {
+  "days": 6,
+  "first_day": "2026-09-07",
+  "last_day": "2026-09-13",
+  "week": "2026-W37"
+ }
+}

@@ -1,0 +1,311 @@
+{
+ "cves": [
+  {
+   "cve": "CVE-2017-0144",
+   "sources": 71
+  },
+  {
+   "cve": "CVE-2014-8361",
+   "sources": 1
+  },
+  {
+   "cve": "CVE-2017-9841",
+   "sources": 1
+  },
+  {
+   "cve": "CVE-2022-0543",
+   "sources": 1
+  }
+ ],
+ "funnel": {
+  "connected": 592,
+  "delivered_sample": 20,
+  "fetched_payload": 64,
+  "ran_commands": 283,
+  "returned": 395,
+  "tried_creds": 158
+ },
+ "samples": [
+  "075368f947e7b5399efee4f002b99c8cdc704276e63b46adae9a46256ddf1eb8",
+  "0bcf12f06cb54585133b1869c2754331a6be583437b3cf01138c60dc28cf806d",
+  "53dbdaebe0ae6b5009a32ab854fc82c8bbe53f742c2d3a318315d1cddd4f6f9c",
+  "65bcef50c28da24c455cb6f35d3a6996e92e536650cc82a4fd153fecd9552e26",
+  "8cb3e7ca7d29207906f3868ad099a1a2d74b67be4072e666d1e566cb126f92cf",
+  "a9fac398a8bc220f1ae88cbf80c130cbb279e51ee9378b7c5326dcc7008b5f5a",
+  "bbfd459976e29b179e11f6698a082410b1bc74e4d188f841c9e767cab4680f5a",
+  "bc36e729c6463e7120677c0d59b9d793401b320520201043048577d4d94cee28",
+  "d515b78dcc76a0345a7d56b68e147baa62cd25c8a08413c3d3d9d9f33f643e25",
+  "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+  "e34396228024a94990d5a41ed7ab0f8e60972b7186fecf594eede40b7b4ff1f5",
+  "ef1f5de3f7a4116d6e52d3a363f6b22963931acf48f9d2f579e3a3e159cdd83d"
+ ],
+ "targets": [
+  [
+   "DVR / IP camera (OEM default)",
+   53
+  ],
+  [
+   "GPON/ONT fibre terminal",
+   47
+  ],
+  [
+   "ZTE CPE",
+   32
+  ],
+  [
+   "DrayTek router",
+   27
+  ],
+  [
+   "Huawei HG gateway",
+   21
+  ],
+  [
+   "IoT OEM default account",
+   20
+  ],
+  [
+   "ISP-branded DSL gateway",
+   18
+  ],
+  [
+   "SMC Networks CPE",
+   13
+  ],
+  [
+   "firmware backdoor account",
+   12
+  ],
+  [
+   "WordPress",
+   4
+  ],
+  [
+   "embedded web server (boa/goform)",
+   2
+  ],
+  [
+   "Apache Tomcat / Struts",
+   1
+  ]
+ ],
+ "top_c2_hosts": [
+  [
+   "175.146.228.158",
+   6
+  ],
+  [
+   "174.105.154.212",
+   5
+  ],
+  [
+   "123.8.81.51",
+   4
+  ],
+  [
+   "113.231.211.218",
+   3
+  ],
+  [
+   "123.4.197.36",
+   3
+  ],
+  [
+   "180.157.47.122",
+   3
+  ],
+  [
+   "182.114.250.131",
+   3
+  ],
+  [
+   "182.127.179.230",
+   3
+  ],
+  [
+   "196.189.35.172",
+   3
+  ],
+  [
+   "210.208.111.26",
+   3
+  ],
+  [
+   "27.219.116.130",
+   3
+  ],
+  [
+   "42.177.239.203",
+   3
+  ],
+  [
+   "102.33.34.87",
+   2
+  ],
+  [
+   "102.53.46.234",
+   2
+  ],
+  [
+   "103.191.118.187",
+   2
+  ],
+  [
+   "105.224.33.129",
+   2
+  ],
+  [
+   "106.40.242.39",
+   2
+  ],
+  [
+   "112.240.173.168",
+   2
+  ],
+  [
+   "112.250.137.138",
+   2
+  ],
+  [
+   "115.55.188.123",
+   2
+  ],
+  [
+   "115.56.114.40",
+   2
+  ],
+  [
+   "115.57.13.189",
+   2
+  ],
+  [
+   "115.62.146.197",
+   2
+  ],
+  [
+   "115.63.135.33",
+   2
+  ],
+  [
+   "115.63.201.225",
+   2
+  ]
+ ],
+ "top_credentials": [
+  [
+   "root/7ujMko0admin",
+   24647
+  ],
+  [
+   "root/root",
+   16534
+  ],
+  [
+   "admin/smcadmin",
+   13995
+  ],
+  [
+   "guest/123456",
+   11543
+  ],
+  [
+   "supervisor/supervisor",
+   9749
+  ],
+  [
+   "0/0",
+   8924
+  ],
+  [
+   "admin/admin",
+   8366
+  ],
+  [
+   "support/support123",
+   6739
+  ],
+  [
+   "root/Zte521",
+   6146
+  ],
+  [
+   "cht/chtsgpon",
+   4680
+  ],
+  [
+   "root/xc3511",
+   4298
+  ],
+  [
+   "support/support",
+   3670
+  ],
+  [
+   "root/hi3518",
+   2975
+  ],
+  [
+   "666666/666666",
+   2491
+  ],
+  [
+   "admin/123456789",
+   2025
+  ],
+  [
+   "ftp_test/ftp_test",
+   2001
+  ],
+  [
+   "guest/guest",
+   1840
+  ],
+  [
+   "root/123456",
+   1783
+  ],
+  [
+   "root/anko",
+   1754
+  ],
+  [
+   "cuadmin/cu@Hnunicom",
+   1548
+  ],
+  [
+   "admin/88888888",
+   1485
+  ],
+  [
+   "root/system",
+   1471
+  ],
+  [
+   "e8ehome/e8ehome",
+   1392
+  ],
+  [
+   "support/1234",
+   1356
+  ],
+  [
+   "root/888888",
+   1329
+  ]
+ ],
+ "totals": {
+  "distinct_c2_hosts": 182,
+  "distinct_credentials": 800,
+  "distinct_payload_urls": 261,
+  "events": 473674,
+  "new_sources": 592,
+  "shared_c2_hosts": 58,
+  "sources": 592
+ },
+ "window": {
+  "days": 1,
+  "first_day": "2026-11-29",
+  "last_day": "2026-11-29",
+  "week": "2026-W48"
+ }
+}

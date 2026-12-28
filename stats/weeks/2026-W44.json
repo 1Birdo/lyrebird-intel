@@ -1,0 +1,307 @@
+{
+ "cves": [
+  {
+   "cve": "CVE-2017-0144",
+   "sources": 52
+  },
+  {
+   "cve": "CVE-2022-0543",
+   "sources": 4
+  },
+  {
+   "cve": "CVE-2015-2051",
+   "sources": 1
+  },
+  {
+   "cve": "CVE-2016-6277",
+   "sources": 1
+  },
+  {
+   "cve": "CVE-2021-36260",
+   "sources": 1
+  }
+ ],
+ "funnel": {
+  "connected": 783,
+  "delivered_sample": 19,
+  "fetched_payload": 64,
+  "ran_commands": 425,
+  "returned": 577,
+  "tried_creds": 386
+ },
+ "samples": [
+  "414f45b734096a659ef2d462dd565a5b8717c3ba0d6a15336c4ade29524b8cd9",
+  "5ca03a2c948372ef006fbf973c489e709e6cf6fa2f2ac1c67d117e53bd62c6f1",
+  "a8076d3d28d21e02012b20eaf7dbf75409a6277134439025f282e368e3305abf",
+  "a9fac398a8bc220f1ae88cbf80c130cbb279e51ee9378b7c5326dcc7008b5f5a",
+  "aea441e434e8b68d816ef62948d69d5f62c247e7d3bb6daa345d65f40abde99e",
+  "bc36e729c6463e7120677c0d59b9d793401b320520201043048577d4d94cee28",
+  "c9dd4f69c514491f0d4213b66ce05be4283553408fc84d6b919e9b6378d14795",
+  "d515b78dcc76a0345a7d56b68e147baa62cd25c8a08413c3d3d9d9f33f643e25"
+ ],
+ "targets": [
+  [
+   "GPON/ONT fibre terminal",
+   54
+  ],
+  [
+   "DVR / IP camera (OEM default)",
+   52
+  ],
+  [
+   "ZTE CPE",
+   43
+  ],
+  [
+   "Huawei HG gateway",
+   40
+  ],
+  [
+   "DrayTek router",
+   37
+  ],
+  [
+   "ISP-branded DSL gateway",
+   28
+  ],
+  [
+   "IoT OEM default account",
+   25
+  ],
+  [
+   "firmware backdoor account",
+   25
+  ],
+  [
+   "SMC Networks CPE",
+   9
+  ],
+  [
+   "Hikvision / ONVIF camera",
+   2
+  ],
+  [
+   "consumer router admin",
+   2
+  ]
+ ],
+ "top_c2_hosts": [
+  [
+   "113.254.36.153",
+   3
+  ],
+  [
+   "58.98.230.152",
+   3
+  ],
+  [
+   "102.33.26.71",
+   2
+  ],
+  [
+   "103.172.186.178",
+   2
+  ],
+  [
+   "110.38.13.110",
+   2
+  ],
+  [
+   "113.228.150.27",
+   2
+  ],
+  [
+   "120.28.70.180",
+   2
+  ],
+  [
+   "120.28.74.67",
+   2
+  ],
+  [
+   "123.189.207.130",
+   2
+  ],
+  [
+   "174.105.154.212",
+   2
+  ],
+  [
+   "222.142.243.47",
+   2
+  ],
+  [
+   "27.215.121.33",
+   2
+  ],
+  [
+   "27.215.210.78",
+   2
+  ],
+  [
+   "31.56.209.73",
+   2
+  ],
+  [
+   "39.34.170.230",
+   2
+  ],
+  [
+   "46.236.65.19",
+   2
+  ],
+  [
+   "5.165.228.242",
+   2
+  ],
+  [
+   "61.52.116.33",
+   2
+  ],
+  [
+   "61.52.213.124",
+   2
+  ],
+  [
+   "65.99.181.12",
+   2
+  ],
+  [
+   "85.15.114.111",
+   2
+  ],
+  [
+   "91.240.165.44",
+   2
+  ],
+  [
+   "92.248.175.43",
+   2
+  ],
+  [
+   "1.10.211.69",
+   1
+  ],
+  [
+   "100.81.208.52",
+   1
+  ]
+ ],
+ "top_credentials": [
+  [
+   "guest/12345",
+   34523
+  ],
+  [
+   "administrator/",
+   13481
+  ],
+  [
+   "root/xc3511",
+   10765
+  ],
+  [
+   "root/vizxv",
+   9992
+  ],
+  [
+   "root/Zte521",
+   9268
+  ],
+  [
+   "root/admin",
+   8625
+  ],
+  [
+   "admin/1234",
+   8295
+  ],
+  [
+   "user/user",
+   7689
+  ],
+  [
+   "guest/123456",
+   7306
+  ],
+  [
+   "admin/epicrouter",
+   6233
+  ],
+  [
+   "draytek/1234",
+   6168
+  ],
+  [
+   "guest/guest",
+   4818
+  ],
+  [
+   "root/12345",
+   4552
+  ],
+  [
+   "root/123456",
+   4534
+  ],
+  [
+   "root/jvbzd",
+   4511
+  ],
+  [
+   "root/e2008jl",
+   3778
+  ],
+  [
+   "default/default",
+   3527
+  ],
+  [
+   "support/support",
+   3288
+  ],
+  [
+   "root/1234",
+   3267
+  ],
+  [
+   "yhtcAdmin/Cm1@YHfw",
+   3215
+  ],
+  [
+   "root/root",
+   3203
+  ],
+  [
+   "admin/admin",
+   3077
+  ],
+  [
+   "admin/GeNeXiS@19",
+   3017
+  ],
+  [
+   "admin/CenturyL1nk",
+   2920
+  ],
+  [
+   "root/",
+   2908
+  ]
+ ],
+ "totals": {
+  "distinct_c2_hosts": 164,
+  "distinct_credentials": 2453,
+  "distinct_payload_urls": 252,
+  "events": 1632137,
+  "new_sources": 783,
+  "shared_c2_hosts": 23,
+  "sources": 783
+ },
+ "window": {
+  "days": 1,
+  "first_day": "2026-11-01",
+  "last_day": "2026-11-01",
+  "week": "2026-W44"
+ }
+}

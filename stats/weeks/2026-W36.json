@@ -1,0 +1,340 @@
+{
+ "cves": [
+  {
+   "cve": "CVE-2017-9841",
+   "sources": 6
+  },
+  {
+   "cve": "CVE-2021-41773",
+   "sources": 6
+  },
+  {
+   "cve": "CVE-2012-1823",
+   "sources": 5
+  },
+  {
+   "cve": "CVE-2018-20062",
+   "sources": 4
+  },
+  {
+   "cve": "CVE-2015-2051",
+   "sources": 1
+  }
+ ],
+ "funnel": {
+  "connected": 1682,
+  "delivered_sample": 107,
+  "fetched_payload": 278,
+  "ran_commands": 1053,
+  "returned": 915,
+  "tried_creds": 1072
+ },
+ "samples": [
+  "016375769c3c8028456603a5e78a2305b4617304a001fcbdd2001330d135bef2",
+  "140fc71a1e94813f1ce6be8e6328dff3cdea403bfdd0b11a6b60f70ceba77773",
+  "1b82e9a4722c37a2a0d6ee9eeaad1458c815021650c8ae977ae46a2bcce22153",
+  "302f55e14d65190946220886bfb9e860f909857b6e9cfa9d91e7e214d293a6e0",
+  "39fb1ae987e5b03e4e0c6e98fdb53f1257735acf23808833c7017830731ddde0",
+  "4fdda7372d489c109f2a3b2951446eee03bf32d9be95234fb87cab124ae0e2b0",
+  "62a4b82cadbf1da27c616c27dfa81a668439b36bd691e8f967104b24a7653996",
+  "662a4c450a73dd45622856fb0f44cbbeab101a326b89aedbd07ec41c08a5f73b",
+  "67d2bce68f95955606349755fc89dc0693335f5feb34753c60ebd71258c63022",
+  "8472e2bb1b967f8517256bc9cc54c77e9514be80341c9e6209126ad33639e91c",
+  "a9fac398a8bc220f1ae88cbf80c130cbb279e51ee9378b7c5326dcc7008b5f5a",
+  "af77b643964afd794460d28ab8a11b0ec8790cd5463abfde126613a4f3bccd32",
+  "bc36e729c6463e7120677c0d59b9d793401b320520201043048577d4d94cee28",
+  "ce165a647a5a7e83bd63b00fbf1f2be6d50d02affdc20c12cb6e5614e5246d4e",
+  "e374a7ad447d2cf791ecae122894a51ba723901ea132e7fa16cd47c44e4a1769",
+  "f3abe9aa18137a8002706fd584b24b4c0d95cbc4f6ad25915bdd7a5ec184e002",
+  "f74a8b06db4f8f48f4a19ea5c01bade2a0dfb9290c4ed04a3f1a3eaa298a843d"
+ ],
+ "targets": [
+  [
+   "ZTE CPE",
+   136
+  ],
+  [
+   "DVR / IP camera (OEM default)",
+   72
+  ],
+  [
+   "GPON/ONT fibre terminal",
+   65
+  ],
+  [
+   "Huawei HG gateway",
+   53
+  ],
+  [
+   "DrayTek router",
+   39
+  ],
+  [
+   "ISP-branded DSL gateway",
+   27
+  ],
+  [
+   "SMC Networks CPE",
+   27
+  ],
+  [
+   "firmware backdoor account",
+   27
+  ],
+  [
+   "IoT OEM default account",
+   22
+  ],
+  [
+   "WordPress",
+   8
+  ],
+  [
+   "embedded web server (boa/goform)",
+   8
+  ],
+  [
+   "Apache HTTP Server (CGI)",
+   6
+  ],
+  [
+   "PHP-CGI",
+   5
+  ],
+  [
+   "Java middleware",
+   3
+  ],
+  [
+   "Hikvision / ONVIF camera",
+   2
+  ],
+  [
+   "Hikvision camera",
+   1
+  ],
+  [
+   "consumer router admin",
+   1
+  ]
+ ],
+ "top_c2_hosts": [
+  [
+   "154.70.152.216",
+   98
+  ],
+  [
+   "115.50.202.112",
+   16
+  ],
+  [
+   "115.57.215.207",
+   16
+  ],
+  [
+   "175.150.139.66",
+   16
+  ],
+  [
+   "182.127.109.49",
+   16
+  ],
+  [
+   "219.157.169.159",
+   16
+  ],
+  [
+   "221.14.13.102",
+   16
+  ],
+  [
+   "222.141.120.46",
+   16
+  ],
+  [
+   "27.215.213.36",
+   16
+  ],
+  [
+   "27.215.49.38",
+   16
+  ],
+  [
+   "42.234.162.27",
+   16
+  ],
+  [
+   "61.54.240.99",
+   16
+  ],
+  [
+   "95.155.243.196",
+   16
+  ],
+  [
+   "202.166.165.60",
+   14
+  ],
+  [
+   "196.189.101.82",
+   13
+  ],
+  [
+   "112.198.195.68",
+   12
+  ],
+  [
+   "115.48.24.224",
+   10
+  ],
+  [
+   "219.157.237.251",
+   9
+  ],
+  [
+   "203.99.56.134",
+   8
+  ],
+  [
+   "196.190.0.118",
+   7
+  ],
+  [
+   "219.156.62.20",
+   7
+  ],
+  [
+   "198.144.179.82",
+   4
+  ],
+  [
+   "203.99.56.128",
+   3
+  ],
+  [
+   "213.232.114.14",
+   3
+  ],
+  [
+   "87.68.238.101",
+   3
+  ]
+ ],
+ "top_credentials": [
+  [
+   "admin/admin",
+   34985
+  ],
+  [
+   "root/kopp",
+   17215
+  ],
+  [
+   "root/xc3511",
+   15622
+  ],
+  [
+   "admin/pass",
+   14266
+  ],
+  [
+   "root/Zte521",
+   14199
+  ],
+  [
+   "admin/88888888",
+   13163
+  ],
+  [
+   "admin/smcadmin",
+   10156
+  ],
+  [
+   "root/admin",
+   10013
+  ],
+  [
+   "root/klv1234",
+   7580
+  ],
+  [
+   "666666/666666",
+   6985
+  ],
+  [
+   "root/hi3518",
+   6394
+  ],
+  [
+   "root/Pon521",
+   6271
+  ],
+  [
+   "administrator/",
+   6218
+  ],
+  [
+   "Admin/Admin",
+   5750
+  ],
+  [
+   "CUAdmin/CUAdmin",
+   5625
+  ],
+  [
+   "telnetadmin/telnetadmin",
+   5587
+  ],
+  [
+   "root/root",
+   5509
+  ],
+  [
+   "root/1234",
+   5097
+  ],
+  [
+   "root/password",
+   4991
+  ],
+  [
+   "super/xJ4pCYeW",
+   4983
+  ],
+  [
+   "nmgcuadmin/nmgcuadmin",
+   4977
+  ],
+  [
+   "root/bluehorse",
+   4747
+  ],
+  [
+   "super/PhrQjGzk",
+   4733
+  ],
+  [
+   "admin/v2mprt",
+   4618
+  ],
+  [
+   "root/12341234",
+   4382
+  ]
+ ],
+ "totals": {
+  "distinct_c2_hosts": 149,
+  "distinct_credentials": 3075,
+  "distinct_payload_urls": 214,
+  "events": 4309540,
+  "new_sources": 1682,
+  "shared_c2_hosts": 47,
+  "sources": 1682
+ },
+ "window": {
+  "days": 4,
+  "first_day": "2026-09-03",
+  "last_day": "2026-09-06",
+  "week": "2026-W36"
+ }
+}
