@@ -54,7 +54,7 @@
   "delivered_sample": 105,
   "fetched_payload": 116,
   "ran_commands": 976,
-  "returned": 1597,
+  "returned": 1601,
   "tried_creds": 511
  },
  "samples": [
@@ -142,7 +142,7 @@
   ],
   [
    "DVR / IP camera (OEM default)",
-   103
+   102
   ],
   [
    "GPON/ONT fibre terminal",
@@ -154,19 +154,19 @@
   ],
   [
    "Huawei HG gateway",
-   55
+   56
   ],
   [
    "DrayTek router",
-   52
-  ],
-  [
-   "IoT OEM default account",
-   38
+   51
   ],
   [
    "firmware backdoor account",
    37
+  ],
+  [
+   "IoT OEM default account",
+   36
   ],
   [
    "ISP-branded DSL gateway",
@@ -174,7 +174,7 @@
   ],
   [
    "SMC Networks CPE",
-   19
+   20
   ],
   [
    "consumer router admin",
@@ -235,6 +235,10 @@
    5
   ],
   [
+   "100.10.5.53",
+   4
+  ],
+  [
    "105.186.187.145",
    4
   ],
@@ -283,10 +287,6 @@
    2
   ],
   [
-   "100.10.5.53",
-   2
-  ],
-  [
    "101.21.9.93",
    2
   ],
@@ -298,7 +298,7 @@
  "top_credentials": [
   [
    "root/",
-   59612
+   59636
   ],
   [
    "administrator/",
@@ -306,43 +306,43 @@
   ],
   [
    "guest/123456",
-   34458
+   34451
   ],
   [
    "root/Zte521",
-   30852
+   30898
   ],
   [
    "root/root",
-   16202
+   20950
   ],
   [
    "telnet/telnet",
-   13921
+   13907
   ],
   [
    "root/admin",
-   13662
+   13673
   ],
   [
    "admin/gpon@Vnt00",
-   11824
+   11841
   ],
   [
    "root/Pon521",
-   11493
+   11460
   ],
   [
    "admin/123456789",
-   10406
-  ],
-  [
-   "root/xmhdipc",
-   9880
+   10408
   ],
   [
    "admin/admin",
-   9859
+   9896
+  ],
+  [
+   "root/xmhdipc",
+   9896
   ],
   [
    "ubnt/ubnt",
@@ -350,39 +350,39 @@
   ],
   [
    "root/e2008jl",
-   8767
+   8774
   ],
   [
    "support/support",
-   8671
+   8719
   ],
   [
    "admin/qwerty",
-   8446
+   8449
   ],
   [
    "admin/1234",
-   8319
+   8321
   ],
   [
    "root/xc3511",
-   6685
+   6680
   ],
   [
    "ximo/",
-   6446
+   6450
   ],
   [
    "super/super",
-   6433
+   6432
   ],
   [
    "root/12345",
-   6276
+   6277
   ],
   [
    "guest/guest",
-   6028
+   6041
   ],
   [
    "admin/888888",
@@ -390,17 +390,17 @@
   ],
   [
    "admin/123456",
-   5532
+   5524
   ],
   [
    "root/ikwb",
-   5404
+   5406
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 271,
-  "distinct_credentials": 2016,
-  "distinct_payload_urls": 398,
+  "distinct_c2_hosts": 273,
+  "distinct_credentials": 2017,
+  "distinct_payload_urls": 401,
   "events": 7390064,
   "new_sources": 2613,
   "shared_c2_hosts": 55,
