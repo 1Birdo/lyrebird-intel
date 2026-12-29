@@ -7,9 +7,9 @@
 | Family key | `b158932412a1d51e2252f57d4cd77d7b6f8779ce2f1d070dbd6dd7ff191b774b` |
 | Members | 16 hash(es), 1 archive(s) |
 | Type | unknown binary |
-| First seen | 2026-12-14 00:09:49 UTC |
-| Last seen | 2026-12-28 19:25:37 UTC |
-| Delivering addresses | 110 |
+| First seen | 2026-12-15 05:13:52 UTC |
+| Last seen | 2026-12-29 05:31:29 UTC |
+| Delivering addresses | 107 |
 | Delivery | http PRI body |
 | VirusTotal | not looked up |
 | ATT&CK | T1105, T1595 |
@@ -22,8 +22,7 @@
 
 | sha256 | size | arch | first seen | last seen | archive | VirusTotal |
 |---|---|---|---|---|---|---|
-| `6deebde48165ec4f0d28569df0a077ac5644b8f23f690352ab6615f1b3becbf8` | 182 B | — | 2026-12-14 00:09:49 | 2026-12-14 00:09:49 | variant of `19b33ecbcc8d4c2d…` | — |
-| `a9fac398a8bc220f1ae88cbf80c130cbb279e51ee9378b7c5326dcc7008b5f5a` | 39 B | — | 2026-12-15 02:50:42 | 2026-12-28 19:25:37 | variant of `19b33ecbcc8d4c2d…` | unknown to VirusTotal |
+| `a9fac398a8bc220f1ae88cbf80c130cbb279e51ee9378b7c5326dcc7008b5f5a` | 39 B | — | 2026-12-15 05:13:52 | 2026-12-29 01:42:16 | variant of `19b33ecbcc8d4c2d…` | unknown to VirusTotal |
 | `19b33ecbcc8d4c2da2689c4796309107515d8e8d29cc1a5a3b3a2b46778e8746` | 206 B | — | 2026-12-15 08:04:57 | 2026-12-15 08:04:57 | published | — |
 | `edd69eb439858b98d6da6fe1204c411700a9e5b438a627896b60b845a38bccdd` | 182 B | — | 2026-12-16 10:33:24 | 2026-12-16 10:33:24 | variant of `19b33ecbcc8d4c2d…` | — |
 | `f90845b2fdc2f8066723352a3486ee9835775847a3d660abb3528ae387ce6299` | 134 B | — | 2026-12-17 10:36:20 | 2026-12-17 10:36:20 | variant of `19b33ecbcc8d4c2d…` | — |
@@ -38,6 +37,7 @@
 | `9338928ee063672875c024db916e42509064b4fdc62ed789ea4a433df911e107` | 172 B | — | 2026-12-25 02:46:36 | 2026-12-25 02:46:36 | variant of `19b33ecbcc8d4c2d…` | — |
 | `7a277a31a2addd19f45075a1a5afb877bb7c7adbcbc8c858b995bb7899951383` | 177 B | — | 2026-12-26 08:01:33 | 2026-12-26 08:01:33 | variant of `19b33ecbcc8d4c2d…` | — |
 | `d7d1905ed7071a0f1ee390eb25caccedc6d0223c540095406b5fb06079c6d166` | 189 B | — | 2026-12-28 10:46:15 | 2026-12-28 10:46:15 | variant of `19b33ecbcc8d4c2d…` | — |
+| `973b9903b9343ad4f6e2f5aac10e71136dc9457eaf56822d7beff7c3edc7aa5e` | 175 B | — | 2026-12-29 05:31:29 | 2026-12-29 05:31:29 | variant of `19b33ecbcc8d4c2d…` | — |
 
 Hashes of each member: md5 and sha1 are in [`INDEX.csv`](../../INDEX.csv).
 
@@ -45,7 +45,6 @@ Hashes of each member: md5 and sha1 are in [`INDEX.csv`](../../INDEX.csv).
 
 Attacker input, verbatim: hostile by definition, never to be run. URLs are defanged here and intact in the CSV.
 
-- `6deebde48165ec4f…` http PRI body over http to `*`
 - `a9fac398a8bc220f…` http PRI body over http to `*`
 - `19b33ecbcc8d4c2d…` http PRI body over http to `*`
 - `edd69eb439858b98…` http PRI body over http to `*`
@@ -55,6 +54,7 @@ Attacker input, verbatim: hostile by definition, never to be run. URLs are defan
 - `a42afdb8fe3770d0…` http PRI body over http to `*`
 - `3487cba9119711c9…` http PRI body over http to `*`
 - `f9a1842956e66818…` http PRI body over http to `*`
+- `0129f53a867f4122…` http PRI body over http to `*`
 - … and 6 more in INDEX.csv
 
 ## Detections on the delivering sessions

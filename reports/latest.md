@@ -6,24 +6,24 @@
 
 ## Summary
 
-685 addresses reached the sensor this week, 416 of them for the first time. 33% got as far as running a command. Event volume collapsed against last week (523,651 against 7,389,799). 1 vulnerability appeared that this sensor had not previously recorded: `CVE-2018-20062` — 1 of them in CISA's Known Exploited catalogue. 8 separate addresses fetched payloads from the same host, `103[.]203[.]210[.]102`. Shared delivery infrastructure across unrelated addresses is the difference between a campaign and a coincidence, though one sensor cannot tell whether that is one operator or several using the same loader.
+838 addresses reached the sensor this week, 538 of them for the first time. 32% got as far as running a command. Event volume collapsed against last week (926,699 against 7,389,799). 1 vulnerability appeared that this sensor had not previously recorded: `CVE-2018-20062` — 1 of them in CISA's Known Exploited catalogue. 8 separate addresses fetched payloads from the same host, `103[.]203[.]210[.]102`. Shared delivery infrastructure across unrelated addresses is the difference between a campaign and a coincidence, though one sensor cannot tell whether that is one operator or several using the same loader.
 
 ## Key figures
 
 | | this week | last week | | |
 |---|---|---|---|---|
-| source addresses | 685 | 3,566 | -2,881 | ▼ -81% |
-| first seen this week | 416 | 3,025 | -2,609 | ▼ -86% |
-| events | 523,651 | 7,389,799 | -6,866,148 | ▼ -93% |
-| distinct credential pairs | 969 | 1,936 | -967 | ▼ -50% |
-| payload hosts | 99 | 277 | -178 | ▼ -64% |
+| source addresses | 838 | 3,566 | -2,728 | ▼ -77% |
+| first seen this week | 538 | 3,074 | -2,536 | ▼ -82% |
+| events | 926,699 | 7,389,799 | -6,463,100 | ▼ -87% |
+| distinct credential pairs | 1,062 | 1,962 | -900 | ▼ -46% |
+| payload hosts | 103 | 273 | -170 | ▼ -62% |
 
 > Credential attempts, sessions and payload fetches are **lifetime totals for addresses active this week**, not totals for the week — a per-address rollup covers the whole retention window. They are reported below without a delta, because subtracting two of them would produce a number that is not about this week.
 
-- 170,089 credential attempts
-- 173,459 sessions
-- 152,028 payload fetch attempts
-- 35 distinct samples captured
+- 187,906 credential attempts
+- 197,441 sessions
+- 169,566 payload fetch attempts
+- 39 distinct samples captured
 
 ## How far they got
 
@@ -31,11 +31,11 @@ Counting only the addresses that found this sensor for the first time this week,
 
 | stage | addresses | share |
 |---|---|---|
-| connected | 416 | 100% |
-| tried credentials | 55 | 13% |
-| ran commands | 136 | 33% |
+| connected | 538 | 100% |
+| tried credentials | 65 | 12% |
+| ran commands | 174 | 32% |
 | fetched a payload | 3 | 1% |
-| delivered a sample | 21 | 5% |
+| delivered a sample | 28 | 5% |
 
 A previously unseen address found this machine every 2 minutes on average. It has never been linked, announced or indexed.
 
@@ -43,15 +43,15 @@ A previously unseen address found this machine every 2 minutes on average. It ha
 
 Comparing this week's top 25 of each against last week's. An entry can appear here by being genuinely new, or by rising into the top 25 from below it.
 
-**Payload hosts** — `151[.]244[.]234[.]24`, `196[.]251[.]69[.]43`, `217[.]80[.]41[.]249`, `61[.]52[.]157[.]176`, `1[.]10[.]255[.]111`, `100[.]10[.]1[.]173`, `100[.]10[.]2[.]253`, `101[.]21[.]9[.]93`
+**Payload hosts** — `105[.]225[.]34[.]242`, `151[.]244[.]234[.]24`, `196[.]251[.]69[.]43`, `217[.]80[.]41[.]249`, `61[.]52[.]157[.]176`, `1[.]10[.]255[.]111`, `100[.]10[.]1[.]173`, `101[.]21[.]9[.]93`
 
-**Credential pairs** — `root/anko`, `support/support123`, `ftp_test/ftp_test`, `root/system`, `test1/test1`, `super/xJ4pCYeW`, `0/0`, `root/password`
+**Credential pairs** — `ftp_test/ftp_test`, `root/anko`, `support/support123`, `super/xJ4pCYeW`, `root/system`, `test1/test1`, `0/0`, `root/adminpass`
 
 **Apparent targets** — none.
 
 ## Gone quiet
 
-In last week's top 25 payload hosts, and not in this week's: `102[.]53[.]46[.]234`, `105[.]184[.]25[.]206`, `112[.]249[.]195[.]135`, `119[.]187[.]216[.]31`, `120[.]4[.]242[.]230`, `125[.]44[.]48[.]38`, `182[.]123[.]193[.]51`, `210[.]208[.]106[.]68`.
+In last week's top 25 payload hosts, and not in this week's: `102[.]53[.]46[.]234`, `119[.]187[.]216[.]31`, `120[.]4[.]242[.]230`, `125[.]44[.]48[.]38`, `182[.]123[.]193[.]51`, `210[.]208[.]106[.]68`, `222[.]134[.]163[.]86`, `222[.]138[.]214[.]140`.
 
 Two reasons an entry lands here, and this sensor cannot always tell them apart: the host stopped, or it fell below the top 25. Absence is weak evidence either way — this is one sensor, and a host that stopped delivering here may simply have stopped delivering *here*.
 
@@ -59,51 +59,53 @@ Two reasons an entry lands here, and this sensor cannot always tell them apart: 
 
 | cve | | addresses | age | description |
 |---|---|---|---|---|
-| `CVE-2017-0144` | **KEV** | 56 | 9y | SMB1 EternalBlue / MS17-010 probe |
-| `CVE-2022-0543` | **KEV** | 14 | 4y | Redis unauthenticated RCE kill chain |
-| `CVE-2017-17215` |  | 5 | 9y | Huawei HG532 UPnP DeviceUpgrade command injection |
+| `CVE-2017-0144` | **KEV** | 68 | 9y | SMB1 EternalBlue / MS17-010 probe |
+| `CVE-2022-0543` | **KEV** | 18 | 4y | Redis unauthenticated RCE kill chain |
+| `CVE-2017-17215` |  | 8 | 9y | Huawei HG532 UPnP DeviceUpgrade command injection |
 | `CVE-2021-35394` | **KEV** | 3 | 5y | Realtek SDK miniigd UPnP RCE |
-| `CVE-2016-20016` |  | 1 | 10y | JAWS Webserver / MVPower DVR unauthenticated shell |
+| `CVE-2016-20016` |  | 2 | 10y | JAWS Webserver / MVPower DVR unauthenticated shell |
+| `CVE-2016-6277` | **KEV** | 2 | 10y | Netgear R7000 cgi-bin command injection |
+| `CVE-2018-10561` | **KEV** | 2 | 8y | Dasan GPON authentication bypass |
+| `CVE-2018-10562` | **KEV** | 2 | 8y | Dasan GPON diag_Form command injection |
+| `CVE-2014-8361` | **KEV** | 1 | 12y | Realtek SDK miniigd SOAP command injection |
+| `CVE-2015-2051` | **KEV** | 1 | 11y | D-Link HNAP1 SOAPAction command injection |
 | `CVE-2016-20017` | **KEV** | 1 | 10y | D-Link DSL-2750B login.cgi command injection |
-| `CVE-2016-6277` | **KEV** | 1 | 10y | Netgear R7000 cgi-bin command injection |
 | `CVE-2017-9841` | **KEV** | 1 | 9y | PHPUnit eval-stdin.php RCE |
-| `CVE-2018-10561` | **KEV** | 1 | 8y | Dasan GPON authentication bypass |
-| `CVE-2018-10562` | **KEV** | 1 | 8y | Dasan GPON diag_Form command injection |
 | `CVE-2018-20062` | **KEV** | 1 | 8y | ThinkPHP invokefunction RCE |
 
 The median attempted vulnerability, weighted by how many addresses tried it, is 9 years old.
 
 ## Credentials
 
-969 distinct pairs across 151,354 recorded attempts. The ten most common account for 59% of those — a small dictionary applied relentlessly.
+1,062 distinct pairs across 157,468 recorded attempts. The ten most common account for 59% of those — a small dictionary applied relentlessly.
 
 | username | password | attempts |
 |---|---|---|
-| `root` | `` | 24,260 |
-| `admin` | `admin` | 13,091 |
-| `root` | `Zte521` | 11,001 |
-| `root` | `root` | 9,448 |
-| `root` | `xc3511` | 6,979 |
-| `guest` | `123456` | 6,689 |
-| `ximo` | `` | 6,366 |
-| `root` | `xmhdipc` | 4,331 |
-| `root` | `admin` | 3,633 |
-| `8ehomeasb` | `8ehomeasb` | 3,394 |
-| `admin` | `1234` | 3,272 |
-| `root` | `anko` | 2,506 |
+| `root` | `` | 24,572 |
+| `admin` | `admin` | 12,957 |
+| `root` | `root` | 12,831 |
+| `root` | `Zte521` | 11,141 |
+| `root` | `xc3511` | 7,022 |
+| `ximo` | `` | 6,483 |
+| `guest` | `123456` | 5,615 |
+| `root` | `xmhdipc` | 4,313 |
+| `root` | `admin` | 3,729 |
+| `admin` | `1234` | 3,714 |
+| `8ehomeasb` | `8ehomeasb` | 3,524 |
+| `ftp_test` | `ftp_test` | 2,401 |
 
 Only pairs tried at least three times by two or more independent addresses are listed. A pair guessed by several unrelated bots is a botnet dictionary entry; a single sighting might be a real person's password typed at the wrong host.
 
 ## What they thought this was
 
 - DVR / IP camera (OEM default) — 38 addresses
-- GPON/ONT fibre terminal — 32 addresses
+- GPON/ONT fibre terminal — 33 addresses
 - ZTE CPE — 26 addresses
 - Huawei HG gateway — 18 addresses
-- IoT OEM default account — 17 addresses
-- DrayTek router — 14 addresses
+- IoT OEM default account — 16 addresses
+- DrayTek router — 15 addresses
 - ISP-branded DSL gateway — 11 addresses
-- SMC Networks CPE — 7 addresses
+- firmware backdoor account — 8 addresses
 
 Inferred from the credentials and request paths chosen, which only make sense against those device families. It describes what the attacker was hunting, not anything about this machine.
 
@@ -118,4 +120,4 @@ Inferred from the credentials and request paths chosen, which only make sense ag
 
 Indicators, samples and per-address write-ups: https://github.com/1Birdo/lyrebird-intel
 
-*Generated 2026-12-29 00:15 UTC.*
+*Generated 2026-12-29 06:08 UTC.*

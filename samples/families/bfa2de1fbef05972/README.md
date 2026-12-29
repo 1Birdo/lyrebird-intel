@@ -13,7 +13,7 @@
 | Delivering addresses | 1 |
 | Delivery | shell redirect |
 | VirusTotal | not looked up |
-| ATT&CK | T1053, T1105, T1496 |
+| ATT&CK | T1053, T1105 |
 
 ## Archive
 
@@ -38,7 +38,6 @@ Attacker input, verbatim: hostile by definition, never to be run. URLs are defan
 
 These fired for the sessions that delivered the file, not for the file itself.
 
-- Cryptominer Deployment
 - Download-and-Execute Payload Chain
 - Persistence Mechanism
 

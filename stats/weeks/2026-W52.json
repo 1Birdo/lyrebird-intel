@@ -73,8 +73,8 @@
   "connected": 3566,
   "delivered_sample": 117,
   "fetched_payload": 128,
-  "ran_commands": 1124,
-  "returned": 1920,
+  "ran_commands": 1119,
+  "returned": 1911,
   "tried_creds": 493
  },
  "samples": [
@@ -103,7 +103,6 @@
   "6a844deacadccb61a4a9da3ee1d047c9fe059c3f415f0f8ae299da5310f59470",
   "6b3de3c6598cfe89a92184380f4cfcd789c33459932b372658d94e3ee37ef6d4",
   "6d1fe6ab3cd04ca5d1ab790339ee2b6577553bc042af3b7587ece0c195267c9b",
-  "6deebde48165ec4f0d28569df0a077ac5644b8f23f690352ab6615f1b3becbf8",
   "7a277a31a2addd19f45075a1a5afb877bb7c7adbcbc8c858b995bb7899951383",
   "7b84b9fadd35fff0b37e699952d7dcc830efd810cf7b39d4dcff1b6a21fcc5f3",
   "7c28319972e9aa06539ad5ace29949b37deda8a0168f3f3ea8c9af8f30679bd4",
@@ -116,6 +115,7 @@
   "8d43407158818d7f3e03cc0a6ae6d789e9e393467ba847a998214eb4e292b989",
   "9338928ee063672875c024db916e42509064b4fdc62ed789ea4a433df911e107",
   "93a7a797792d489178a106449255cd5ef37da067582d9171475a8cd651b43626",
+  "973b9903b9343ad4f6e2f5aac10e71136dc9457eaf56822d7beff7c3edc7aa5e",
   "981c28fcd7d23759770eb64c177d48ee5dc43967478a998402f338138bb5e60c",
   "9b6ddf88cfaaf52c9ea5d19213c6a210ee377e3d1ab6f0b7ca042a59f2dd9697",
   "9bef67fec72c5ebadfe2dc3017b91216985d2870757ac602300f3311d2fb4634",
@@ -158,11 +158,11 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   105
+   106
   ],
   [
    "ZTE CPE",
-   75
+   74
   ],
   [
    "DrayTek router",
@@ -170,11 +170,11 @@
   ],
   [
    "Huawei HG gateway",
-   63
+   64
   ],
   [
    "IoT OEM default account",
-   48
+   45
   ],
   [
    "embedded web server (boa/goform)",
@@ -186,11 +186,11 @@
   ],
   [
    "firmware backdoor account",
-   35
+   38
   ],
   [
    "SMC Networks CPE",
-   21
+   20
   ],
   [
    "WordPress",
@@ -244,6 +244,10 @@
   ],
   [
    "100.20.0.109",
+   6
+  ],
+  [
+   "115.63.145.201",
    6
   ],
   [
@@ -303,131 +307,127 @@
    2
   ],
   [
+   "100.10.2.253",
+   2
+  ],
+  [
+   "100.10.5.53",
+   2
+  ],
+  [
    "102.53.46.234",
-   2
-  ],
-  [
-   "105.184.25.206",
-   2
-  ],
-  [
-   "105.225.34.242",
-   2
-  ],
-  [
-   "112.249.195.135",
    2
   ]
  ],
  "top_credentials": [
   [
    "root/",
-   62158
+   62308
   ],
   [
    "root/Zte521",
-   37932
+   38065
   ],
   [
    "root/xc3511",
-   21085
-  ],
-  [
-   "root/admin",
-   14941
-  ],
-  [
-   "root/Pon521",
-   13904
+   21125
   ],
   [
    "root/root",
-   13175
+   16553
+  ],
+  [
+   "root/admin",
+   15033
+  ],
+  [
+   "root/Pon521",
+   13897
   ],
   [
    "admin/12345678",
-   12768
+   12862
   ],
   [
    "admin/gpon@Vnt00",
-   11760
+   11766
   ],
   [
    "admin/admin",
-   11711
+   11246
   ],
   [
    "admin/1234",
-   10545
+   10760
   ],
   [
    "admin/pass",
-   10069
+   10068
   ],
   [
    "admin/password",
-   8781
+   9204
   ],
   [
    "admin/888888",
-   8767
+   8768
   ],
   [
    "root/xmhdipc",
-   8193
-  ],
-  [
-   "admin/88888888",
-   7532
+   8164
   ],
   [
    "support/support",
-   7435
+   7475
+  ],
+  [
+   "admin/88888888",
+   7468
   ],
   [
    "root/12345",
-   7130
+   7126
   ],
   [
-   "guest/123456",
+   "ximo/",
    6939
   ],
   [
    "root/1234",
-   6845
-  ],
-  [
-   "ximo/",
-   6822
+   6882
   ],
   [
    "root/ikwb",
-   6660
+   6664
   ],
   [
    "admin/epicrouter",
-   6307
+   6165
   ],
   [
-   "CUAdmin/CUAdmin",
-   5261
+   "guest/123456",
+   5868
   ],
   [
    "8ehomeasb/8ehomeasb",
-   5229
+   5359
+  ],
+  [
+   "CUAdmin/CUAdmin",
+   5260
   ],
   [
    "root/dreambox",
-   4648
+   4644
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 277,
-  "distinct_credentials": 1936,
-  "distinct_payload_urls": 385,
+  "distinct_c2_hosts": 273,
+  "distinct_credentials": 1962,
+  "distinct_payload_urls": 383,
   "events": 7389799,
-  "new_sources": 3025,
-  "shared_c2_hosts": 58,
+  "new_sources": 3074,
+  "shared_c2_hosts": 59,
   "sources": 3566
  },
  "window": {

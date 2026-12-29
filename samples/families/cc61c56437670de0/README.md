@@ -12,7 +12,6 @@
 | Delivering addresses | 1 |
 | Delivery | redis EVAL |
 | VirusTotal | not looked up |
-| ATT&CK | T1053, T1190 |
 
 ## Archive
 
@@ -31,13 +30,6 @@ Hashes of each member: md5 and sha1 are in [`INDEX.csv`](../../INDEX.csv).
 Attacker input, verbatim: hostile by definition, never to be run. URLs are defanged here and intact in the CSV.
 
 - `ea66986c22b11851…` redis EVAL over redis
-
-## Detections on the delivering sessions
-
-These fired for the sessions that delivered the file, not for the file itself.
-
-- Redis Cron / authorized_keys Persistence
-- Redis Unauthenticated RCE Kill Chain
 
 ---
 
