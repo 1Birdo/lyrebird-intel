@@ -8,9 +8,9 @@
 | Members | 16 hash(es), 1 archive(s) |
 | Type | unknown binary |
 | First seen | 2026-12-14 00:09:49 UTC |
-| Last seen | 2026-12-28 11:51:44 UTC |
-| Delivering addresses | 109 |
-| Delivery | http PRI body, http request body |
+| Last seen | 2026-12-28 19:25:37 UTC |
+| Delivering addresses | 110 |
+| Delivery | http PRI body |
 | VirusTotal | not looked up |
 | ATT&CK | T1105, T1595 |
 
@@ -23,7 +23,7 @@
 | sha256 | size | arch | first seen | last seen | archive | VirusTotal |
 |---|---|---|---|---|---|---|
 | `6deebde48165ec4f0d28569df0a077ac5644b8f23f690352ab6615f1b3becbf8` | 182 B | — | 2026-12-14 00:09:49 | 2026-12-14 00:09:49 | variant of `19b33ecbcc8d4c2d…` | — |
-| `a9fac398a8bc220f1ae88cbf80c130cbb279e51ee9378b7c5326dcc7008b5f5a` | 39 B | — | 2026-12-15 02:50:42 | 2026-12-28 11:51:44 | variant of `19b33ecbcc8d4c2d…` | unknown to VirusTotal |
+| `a9fac398a8bc220f1ae88cbf80c130cbb279e51ee9378b7c5326dcc7008b5f5a` | 39 B | — | 2026-12-15 02:50:42 | 2026-12-28 19:25:37 | variant of `19b33ecbcc8d4c2d…` | unknown to VirusTotal |
 | `19b33ecbcc8d4c2da2689c4796309107515d8e8d29cc1a5a3b3a2b46778e8746` | 206 B | — | 2026-12-15 08:04:57 | 2026-12-15 08:04:57 | published | — |
 | `edd69eb439858b98d6da6fe1204c411700a9e5b438a627896b60b845a38bccdd` | 182 B | — | 2026-12-16 10:33:24 | 2026-12-16 10:33:24 | variant of `19b33ecbcc8d4c2d…` | — |
 | `f90845b2fdc2f8066723352a3486ee9835775847a3d660abb3528ae387ce6299` | 134 B | — | 2026-12-17 10:36:20 | 2026-12-17 10:36:20 | variant of `19b33ecbcc8d4c2d…` | — |
@@ -46,7 +46,7 @@ Hashes of each member: md5 and sha1 are in [`INDEX.csv`](../../INDEX.csv).
 Attacker input, verbatim: hostile by definition, never to be run. URLs are defanged here and intact in the CSV.
 
 - `6deebde48165ec4f…` http PRI body over http to `*`
-- `a9fac398a8bc220f…` http request body over http
+- `a9fac398a8bc220f…` http PRI body over http to `*`
 - `19b33ecbcc8d4c2d…` http PRI body over http to `*`
 - `edd69eb439858b98…` http PRI body over http to `*`
 - `f90845b2fdc2f806…` http PRI body over http to `*`

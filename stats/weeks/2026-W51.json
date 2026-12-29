@@ -53,9 +53,9 @@
   "connected": 3100,
   "delivered_sample": 118,
   "fetched_payload": 132,
-  "ran_commands": 1132,
-  "returned": 1869,
-  "tried_creds": 609
+  "ran_commands": 1134,
+  "returned": 1874,
+  "tried_creds": 610
  },
  "samples": [
   "0129f53a867f412246c7ed1bc48981cbcdaeb6e0d2e7ff18fd814853b8dc1b0a",
@@ -150,7 +150,7 @@
   ],
   [
    "DVR / IP camera (OEM default)",
-   114
+   115
   ],
   [
    "GPON/ONT fibre terminal",
@@ -166,11 +166,11 @@
   ],
   [
    "Huawei HG gateway",
-   58
+   57
   ],
   [
    "IoT OEM default account",
-   45
+   46
   ],
   [
    "firmware backdoor account",
@@ -306,7 +306,7 @@
  "top_credentials": [
   [
    "root/",
-   60914
+   60932
   ],
   [
    "administrator/",
@@ -314,19 +314,23 @@
   ],
   [
    "guest/123456",
-   35559
+   35546
   ],
   [
    "root/Zte521",
-   31871
+   31911
   ],
   [
    "root/admin",
-   15518
+   15522
   ],
   [
    "telnet/telnet",
-   14311
+   14314
+  ],
+  [
+   "root/root",
+   13201
   ],
   [
    "admin/gpon@Vnt00",
@@ -334,63 +338,59 @@
   ],
   [
    "root/Pon521",
-   11473
-  ],
-  [
-   "root/root",
-   11167
+   11506
   ],
   [
    "admin/admin",
-   11034
+   11054
   ],
   [
    "admin/123456789",
-   10444
+   10441
   ],
   [
    "root/xmhdipc",
-   9929
+   9928
   ],
   [
    "ubnt/ubnt",
-   9747
+   9749
   ],
   [
    "support/support",
-   9379
+   9389
   ],
   [
    "admin/1234",
-   8925
+   8930
   ],
   [
    "root/e2008jl",
-   8868
+   8870
   ],
   [
    "admin/qwerty",
-   8788
+   8799
   ],
   [
    "root/xc3511",
-   7042
+   7044
   ],
   [
    "ximo/",
-   6457
+   6456
   ],
   [
    "super/super",
-   6451
+   6443
   ],
   [
    "root/12345",
-   6380
+   6376
   ],
   [
    "guest/guest",
-   6287
+   6289
   ],
   [
    "admin/888888",
@@ -398,17 +398,17 @@
   ],
   [
    "admin/123456",
-   5628
+   5629
   ],
   [
    "root/ikwb",
-   5418
+   5420
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 299,
-  "distinct_credentials": 2224,
-  "distinct_payload_urls": 442,
+  "distinct_c2_hosts": 300,
+  "distinct_credentials": 2226,
+  "distinct_payload_urls": 443,
   "events": 8012803,
   "new_sources": 3100,
   "shared_c2_hosts": 58,

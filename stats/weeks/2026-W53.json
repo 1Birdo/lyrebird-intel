@@ -2,15 +2,19 @@
  "cves": [
   {
    "cve": "CVE-2017-0144",
-   "sources": 45
+   "sources": 56
   },
   {
    "cve": "CVE-2022-0543",
-   "sources": 8
+   "sources": 14
   },
   {
    "cve": "CVE-2017-17215",
-   "sources": 4
+   "sources": 5
+  },
+  {
+   "cve": "CVE-2021-35394",
+   "sources": 3
   },
   {
    "cve": "CVE-2016-20016",
@@ -37,17 +41,17 @@
    "sources": 1
   },
   {
-   "cve": "CVE-2021-35394",
+   "cve": "CVE-2018-20062",
    "sources": 1
   }
  ],
  "funnel": {
-  "connected": 522,
-  "delivered_sample": 28,
-  "fetched_payload": 32,
-  "ran_commands": 212,
-  "returned": 335,
-  "tried_creds": 135
+  "connected": 685,
+  "delivered_sample": 35,
+  "fetched_payload": 34,
+  "ran_commands": 259,
+  "returned": 426,
+  "tried_creds": 158
  },
  "samples": [
   "075368f947e7b5399efee4f002b99c8cdc704276e63b46adae9a46256ddf1eb8",
@@ -89,46 +93,50 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   36
+   38
   ],
   [
    "GPON/ONT fibre terminal",
-   31
+   32
   ],
   [
    "ZTE CPE",
-   25
+   26
   ],
   [
    "Huawei HG gateway",
-   16
+   18
   ],
   [
    "IoT OEM default account",
-   15
+   17
   ],
   [
    "DrayTek router",
-   11
+   14
   ],
   [
    "ISP-branded DSL gateway",
-   10
+   11
   ],
   [
    "SMC Networks CPE",
-   6
+   7
   ],
   [
    "firmware backdoor account",
-   5
+   6
+  ],
+  [
+   "embedded web server (boa/goform)",
+   3
   ],
   [
    "WordPress",
    2
   ],
   [
-   "embedded web server (boa/goform)",
+   "MikroTik RouterOS",
    1
   ]
  ],
@@ -174,6 +182,26 @@
    2
   ],
   [
+   "151.244.234.24",
+   2
+  ],
+  [
+   "196.251.69.43",
+   2
+  ],
+  [
+   "210.208.110.147",
+   2
+  ],
+  [
+   "217.80.41.249",
+   2
+  ],
+  [
+   "61.52.157.176",
+   2
+  ],
+  [
    "76.173.113.167",
    2
   ],
@@ -186,11 +214,19 @@
    1
   ],
   [
+   "100.10.2.253",
+   1
+  ],
+  [
    "101.21.9.93",
    1
   ],
   [
    "101.29.17.211",
+   1
+  ],
+  [
+   "101.53.233.147",
    1
   ],
   [
@@ -204,56 +240,28 @@
   [
    "110.81.122.4",
    1
-  ],
-  [
-   "113.238.192.217",
-   1
-  ],
-  [
-   "113.53.69.165",
-   1
-  ],
-  [
-   "115.55.8.131",
-   1
-  ],
-  [
-   "115.56.65.255",
-   1
-  ],
-  [
-   "116.248.80.104",
-   1
-  ],
-  [
-   "118.113.119.138",
-   1
-  ],
-  [
-   "119.183.43.9",
-   1
   ]
  ],
  "top_credentials": [
   [
    "root/",
-   24221
+   24260
   ],
   [
    "admin/admin",
-   13051
+   13091
   ],
   [
    "root/Zte521",
-   10819
+   11001
   ],
   [
    "root/root",
-   7394
+   9448
   ],
   [
    "root/xc3511",
-   6946
+   6979
   ],
   [
    "guest/123456",
@@ -261,31 +269,31 @@
   ],
   [
    "ximo/",
-   6364
+   6366
   ],
   [
    "root/xmhdipc",
-   4322
+   4331
   ],
   [
    "root/admin",
-   3574
+   3633
   ],
   [
    "8ehomeasb/8ehomeasb",
-   3361
+   3394
   ],
   [
    "admin/1234",
-   2949
+   3272
   ],
   [
    "root/anko",
-   2498
+   2506
   ],
   [
    "support/support123",
-   2460
+   2469
   ],
   [
    "ftp_test/ftp_test",
@@ -293,62 +301,62 @@
   ],
   [
    "root/system",
-   2352
+   2381
   ],
   [
    "test1/test1",
-   2225
+   2226
   ],
   [
    "support/support",
-   2142
+   2169
   ],
   [
    "super/xJ4pCYeW",
-   2058
+   2074
   ],
   [
    "0/0",
-   1917
+   1955
   ],
   [
    "root/password",
-   1739
+   1738
   ],
   [
    "root/adminpass",
-   1555
+   1583
   ],
   [
    "CUAdmin/CUAdmin",
-   1554
+   1574
   ],
   [
    "root/ikwb",
-   1447
+   1461
   ],
   [
    "e8telnet/e8telnet",
-   1257
+   1256
   ],
   [
    "root/12345678",
-   1104
+   1121
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 92,
-  "distinct_credentials": 903,
-  "distinct_payload_urls": 123,
-  "events": 445821,
-  "new_sources": 296,
-  "shared_c2_hosts": 11,
-  "sources": 522
+  "distinct_c2_hosts": 99,
+  "distinct_credentials": 969,
+  "distinct_payload_urls": 134,
+  "events": 523651,
+  "new_sources": 416,
+  "shared_c2_hosts": 16,
+  "sources": 685
  },
  "window": {
-  "days": 1,
+  "days": 2,
   "first_day": "2026-12-28",
-  "last_day": "2026-12-28",
+  "last_day": "2026-12-29",
   "week": "2026-W53"
  }
 }
