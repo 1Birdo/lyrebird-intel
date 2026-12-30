@@ -71,16 +71,15 @@
  ],
  "funnel": {
   "connected": 3566,
-  "delivered_sample": 120,
+  "delivered_sample": 118,
   "fetched_payload": 128,
-  "ran_commands": 1127,
-  "returned": 1937,
+  "ran_commands": 1119,
+  "returned": 1922,
   "tried_creds": 497
  },
  "samples": [
   "0129f53a867f412246c7ed1bc48981cbcdaeb6e0d2e7ff18fd814853b8dc1b0a",
   "031443f0c0d7c9aaf10b55ca2efdeb5b6d3790d6985bc0a3e23cb95c564df6a9",
-  "19b33ecbcc8d4c2da2689c4796309107515d8e8d29cc1a5a3b3a2b46778e8746",
   "1a7323b8d999216e3718d4e2fd6ff65720eebdd9cb3fa30f7877daf4a37b59fe",
   "22eee88823b349d87a75272478d7706aff4312ff9fe6cf8fad43cbf6c5f348e2",
   "23aabfcd9499c384366f5e88311125ed4894b6c7db237956773d5d5631a04ebe",
@@ -154,27 +153,27 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   116
+   115
   ],
   [
    "GPON/ONT fibre terminal",
-   106
+   104
   ],
   [
    "ZTE CPE",
-   76
+   75
   ],
   [
    "DrayTek router",
-   66
+   67
   ],
   [
    "Huawei HG gateway",
-   63
+   64
   ],
   [
    "IoT OEM default account",
-   44
+   45
   ],
   [
    "embedded web server (boa/goform)",
@@ -182,7 +181,7 @@
   ],
   [
    "firmware backdoor account",
-   41
+   39
   ],
   [
    "ISP-branded DSL gateway",
@@ -322,112 +321,112 @@
  "top_credentials": [
   [
    "root/",
-   62608
+   62576
   ],
   [
    "root/Zte521",
-   38237
+   36677
   ],
   [
    "root/root",
-   22291
+   22216
   ],
   [
    "root/xc3511",
-   21151
+   20858
   ],
   [
    "root/admin",
-   15191
+   15118
   ],
   [
    "root/Pon521",
-   14059
+   14016
   ],
   [
    "admin/12345678",
-   12976
-  ],
-  [
-   "admin/admin",
-   12331
-  ],
-  [
-   "admin/gpon@Vnt00",
-   11778
+   12934
   ],
   [
    "admin/1234",
-   11706
+   11885
+  ],
+  [
+   "admin/gpon@Vnt00",
+   11777
+  ],
+  [
+   "admin/admin",
+   11480
   ],
   [
    "admin/password",
-   10127
+   10102
   ],
   [
    "admin/pass",
-   10072
+   10062
   ],
   [
    "admin/888888",
-   8774
-  ],
-  [
-   "root/xmhdipc",
-   8180
+   8783
   ],
   [
    "support/support",
-   7592
+   7589
   ],
   [
    "admin/88888888",
-   7471
+   7420
   ],
   [
    "root/12345",
-   7132
-  ],
-  [
-   "root/1234",
-   7100
+   7112
   ],
   [
    "ximo/",
-   7040
+   7018
+  ],
+  [
+   "root/1234",
+   6965
   ],
   [
    "root/ikwb",
-   6674
+   6668
   ],
   [
    "guest/123456",
-   6296
+   6295
   ],
   [
    "admin/epicrouter",
-   6173
-  ],
-  [
-   "8ehomeasb/8ehomeasb",
-   5513
+   6156
   ],
   [
    "CUAdmin/CUAdmin",
-   5247
+   4877
   ],
   [
    "root/dreambox",
-   4643
+   4653
+  ],
+  [
+   "root/hi3518",
+   4465
+  ],
+  [
+   "root/1234horses",
+   4433
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 281,
-  "distinct_credentials": 1983,
-  "distinct_payload_urls": 394,
+  "distinct_c2_hosts": 277,
+  "distinct_credentials": 1971,
+  "distinct_payload_urls": 387,
   "events": 7389799,
-  "new_sources": 3074,
-  "shared_c2_hosts": 60,
+  "new_sources": 3139,
+  "shared_c2_hosts": 62,
   "sources": 3566
  },
  "window": {

@@ -12,7 +12,7 @@
 | Delivering addresses | 1 |
 | Delivery | redis SET |
 | VirusTotal | not looked up |
-| ATT&CK | T1053, T1190 |
+| ATT&CK | T1046, T1053, T1105, T1190 |
 
 ## Archive
 
@@ -36,6 +36,8 @@ Attacker input, verbatim: hostile by definition, never to be run. URLs are defan
 
 These fired for the sessions that delivered the file, not for the file itself.
 
+- Download-and-Execute Payload Chain
+- Host Reconnaissance Commands
 - Redis Cron / authorized_keys Persistence
 - Redis Unauthenticated RCE Kill Chain
 

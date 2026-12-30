@@ -12,7 +12,7 @@
 | Delivering addresses | 2 |
 | Delivery | adb push |
 | VirusTotal | not looked up |
-| ATT&CK | T1059, T1105 |
+| ATT&CK | T1105 |
 
 ## Archive
 
@@ -31,13 +31,6 @@ Hashes of each member: md5 and sha1 are in [`INDEX.csv`](../../INDEX.csv).
 Attacker input, verbatim: hostile by definition, never to be run. URLs are defanged here and intact in the CSV.
 
 - `83ddfa1fc2f03c60…` adb push over adb
-
-## Detections on the delivering sessions
-
-These fired for the sessions that delivered the file, not for the file itself.
-
-- Download-and-Execute Payload Chain
-- Mirai/IoT Botnet Busybox Probe
 
 ---
 
