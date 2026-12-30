@@ -54,7 +54,7 @@
   "delivered_sample": 82,
   "fetched_payload": 92,
   "ran_commands": 810,
-  "returned": 1325,
+  "returned": 1326,
   "tried_creds": 409
  },
  "samples": [
@@ -126,11 +126,11 @@
   ],
   [
    "Huawei HG gateway",
-   49
+   50
   ],
   [
    "ZTE CPE",
-   47
+   46
   ],
   [
    "DrayTek router",
@@ -141,11 +141,11 @@
    31
   ],
   [
-   "firmware backdoor account",
-   26
+   "ISP-branded DSL gateway",
+   24
   ],
   [
-   "ISP-branded DSL gateway",
+   "firmware backdoor account",
    24
   ],
   [
@@ -274,11 +274,11 @@
  "top_credentials": [
   [
    "root/",
-   59271
+   59282
   ],
   [
    "guest/123456",
-   34861
+   34871
   ],
   [
    "administrator/",
@@ -286,43 +286,43 @@
   ],
   [
    "root/Zte521",
-   25524
+   25582
   ],
   [
    "root/root",
-   21368
+   21390
   ],
   [
    "root/admin",
-   11974
+   11997
   ],
   [
    "admin/gpon@Vnt00",
-   11789
+   11778
   ],
   [
    "root/Pon521",
-   11398
+   11406
   ],
   [
    "admin/123456789",
-   10395
+   10382
   ],
   [
    "ubnt/ubnt",
-   9590
+   9593
   ],
   [
    "support/support",
-   8678
+   8707
   ],
   [
    "root/e2008jl",
-   8540
+   8548
   ],
   [
    "admin/admin",
-   7186
+   7198
   ],
   [
    "ximo/",
@@ -330,7 +330,7 @@
   ],
   [
    "super/super",
-   6340
+   6332
   ],
   [
    "root/12345",
@@ -338,7 +338,7 @@
   ],
   [
    "root/xc3511",
-   5988
+   5993
   ],
   [
    "admin/888888",
@@ -346,19 +346,19 @@
   ],
   [
    "root/ikwb",
-   5349
+   5356
   ],
   [
    "guest/guest",
-   5120
+   5140
   ],
   [
    "admin/adminpass",
-   4880
+   4901
   ],
   [
    "888888/888888",
-   4197
+   4204
   ],
   [
    "root/bluehorse",
@@ -366,16 +366,16 @@
   ],
   [
    "admin/1234",
-   4076
+   4078
   ],
   [
    "cunmgadmin/cunmgadmin",
-   3711
+   3703
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 233,
-  "distinct_credentials": 1868,
+  "distinct_credentials": 1849,
   "distinct_payload_urls": 337,
   "events": 6054161,
   "new_sources": 2114,
