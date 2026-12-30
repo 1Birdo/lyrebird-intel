@@ -71,11 +71,11 @@
  ],
  "funnel": {
   "connected": 3566,
-  "delivered_sample": 118,
+  "delivered_sample": 120,
   "fetched_payload": 128,
-  "ran_commands": 1122,
-  "returned": 1917,
-  "tried_creds": 495
+  "ran_commands": 1127,
+  "returned": 1937,
+  "tried_creds": 497
  },
  "samples": [
   "0129f53a867f412246c7ed1bc48981cbcdaeb6e0d2e7ff18fd814853b8dc1b0a",
@@ -154,7 +154,7 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   115
+   116
   ],
   [
    "GPON/ONT fibre terminal",
@@ -166,11 +166,11 @@
   ],
   [
    "DrayTek router",
-   65
+   66
   ],
   [
    "Huawei HG gateway",
-   65
+   63
   ],
   [
    "IoT OEM default account",
@@ -252,7 +252,7 @@
   ],
   [
    "100.10.5.53",
-   4
+   5
   ],
   [
    "105.186.187.145",
@@ -322,55 +322,55 @@
  "top_credentials": [
   [
    "root/",
-   62570
+   62608
   ],
   [
    "root/Zte521",
-   38156
+   38237
   ],
   [
    "root/root",
-   21516
+   22291
   ],
   [
    "root/xc3511",
-   21131
+   21151
   ],
   [
    "root/admin",
-   15162
+   15191
   ],
   [
    "root/Pon521",
-   14054
+   14059
   ],
   [
    "admin/12345678",
-   12970
+   12976
+  ],
+  [
+   "admin/admin",
+   12331
   ],
   [
    "admin/gpon@Vnt00",
    11778
   ],
   [
-   "admin/admin",
-   11686
+   "admin/1234",
+   11706
   ],
   [
-   "admin/1234",
-   11216
+   "admin/password",
+   10127
   ],
   [
    "admin/pass",
    10072
   ],
   [
-   "admin/password",
-   9583
-  ],
-  [
    "admin/888888",
-   8768
+   8774
   ],
   [
    "root/xmhdipc",
@@ -378,7 +378,7 @@
   ],
   [
    "support/support",
-   7518
+   7592
   ],
   [
    "admin/88888888",
@@ -386,45 +386,45 @@
   ],
   [
    "root/12345",
-   7129
-  ],
-  [
-   "ximo/",
-   7039
+   7132
   ],
   [
    "root/1234",
-   6965
+   7100
+  ],
+  [
+   "ximo/",
+   7040
   ],
   [
    "root/ikwb",
-   6669
-  ],
-  [
-   "admin/epicrouter",
-   6167
+   6674
   ],
   [
    "guest/123456",
-   5867
+   6296
+  ],
+  [
+   "admin/epicrouter",
+   6173
   ],
   [
    "8ehomeasb/8ehomeasb",
-   5468
+   5513
   ],
   [
    "CUAdmin/CUAdmin",
-   5263
+   5247
   ],
   [
    "root/dreambox",
-   4647
+   4643
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 276,
-  "distinct_credentials": 1971,
-  "distinct_payload_urls": 387,
+  "distinct_c2_hosts": 281,
+  "distinct_credentials": 1983,
+  "distinct_payload_urls": 394,
   "events": 7389799,
   "new_sources": 3074,
   "shared_c2_hosts": 60,
