@@ -51,11 +51,11 @@
  ],
  "funnel": {
   "connected": 2114,
-  "delivered_sample": 81,
+  "delivered_sample": 82,
   "fetched_payload": 92,
-  "ran_commands": 809,
-  "returned": 1324,
-  "tried_creds": 408
+  "ran_commands": 810,
+  "returned": 1325,
+  "tried_creds": 409
  },
  "samples": [
   "0129f53a867f412246c7ed1bc48981cbcdaeb6e0d2e7ff18fd814853b8dc1b0a",
@@ -126,7 +126,7 @@
   ],
   [
    "Huawei HG gateway",
-   50
+   49
   ],
   [
    "ZTE CPE",
@@ -142,11 +142,11 @@
   ],
   [
    "firmware backdoor account",
-   25
+   26
   ],
   [
    "ISP-branded DSL gateway",
-   23
+   24
   ],
   [
    "SMC Networks CPE",
@@ -274,7 +274,7 @@
  "top_credentials": [
   [
    "root/",
-   59262
+   59271
   ],
   [
    "guest/123456",
@@ -286,15 +286,15 @@
   ],
   [
    "root/Zte521",
-   25487
+   25524
   ],
   [
    "root/root",
-   21359
+   21368
   ],
   [
    "root/admin",
-   11988
+   11974
   ],
   [
    "admin/gpon@Vnt00",
@@ -302,19 +302,19 @@
   ],
   [
    "root/Pon521",
-   11399
+   11398
   ],
   [
    "admin/123456789",
-   10387
+   10395
   ],
   [
    "ubnt/ubnt",
-   9589
+   9590
   ],
   [
    "support/support",
-   8643
+   8678
   ],
   [
    "root/e2008jl",
@@ -322,7 +322,7 @@
   ],
   [
    "admin/admin",
-   7180
+   7186
   ],
   [
    "ximo/",
@@ -330,7 +330,7 @@
   ],
   [
    "super/super",
-   6338
+   6340
   ],
   [
    "root/12345",
@@ -338,7 +338,7 @@
   ],
   [
    "root/xc3511",
-   5987
+   5988
   ],
   [
    "admin/888888",
@@ -350,23 +350,23 @@
   ],
   [
    "guest/guest",
-   5119
+   5120
   ],
   [
    "admin/adminpass",
-   4893
+   4880
   ],
   [
    "888888/888888",
-   4193
+   4197
   ],
   [
    "root/bluehorse",
-   4159
+   4160
   ],
   [
    "admin/1234",
-   4077
+   4076
   ],
   [
    "cunmgadmin/cunmgadmin",
@@ -375,7 +375,7 @@
  ],
  "totals": {
   "distinct_c2_hosts": 233,
-  "distinct_credentials": 1872,
+  "distinct_credentials": 1868,
   "distinct_payload_urls": 337,
   "events": 6054161,
   "new_sources": 2114,
