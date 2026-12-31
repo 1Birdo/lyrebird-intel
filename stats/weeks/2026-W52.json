@@ -73,9 +73,9 @@
   "connected": 3566,
   "delivered_sample": 118,
   "fetched_payload": 128,
-  "ran_commands": 1124,
-  "returned": 1932,
-  "tried_creds": 498
+  "ran_commands": 1126,
+  "returned": 1939,
+  "tried_creds": 499
  },
  "samples": [
   "0129f53a867f412246c7ed1bc48981cbcdaeb6e0d2e7ff18fd814853b8dc1b0a",
@@ -161,7 +161,7 @@
   ],
   [
    "ZTE CPE",
-   77
+   75
   ],
   [
    "DrayTek router",
@@ -169,7 +169,7 @@
   ],
   [
    "Huawei HG gateway",
-   63
+   62
   ],
   [
    "IoT OEM default account",
@@ -181,15 +181,15 @@
   ],
   [
    "firmware backdoor account",
-   39
+   40
   ],
   [
    "ISP-branded DSL gateway",
-   37
+   35
   ],
   [
    "SMC Networks CPE",
-   23
+   24
   ],
   [
    "WordPress",
@@ -321,79 +321,79 @@
  "top_credentials": [
   [
    "root/",
-   62620
+   62787
   ],
   [
    "root/Zte521",
-   36191
+   36232
   ],
   [
    "root/root",
-   21777
+   22038
   ],
   [
    "root/xc3511",
-   20707
+   20706
   ],
   [
    "root/admin",
-   15058
+   15168
   ],
   [
    "root/Pon521",
-   14039
+   14083
   ],
   [
    "admin/12345678",
-   12737
+   13021
   ],
   [
    "admin/1234",
-   12616
+   12792
   ],
   [
    "admin/gpon@Vnt00",
-   11771
+   11770
   ],
   [
    "admin/admin",
-   10632
+   10796
   ],
   [
    "admin/password",
-   10176
+   10288
   ],
   [
    "admin/pass",
-   10055
+   10056
   ],
   [
    "admin/888888",
-   8791
+   8792
   ],
   [
    "support/support",
-   7766
+   7806
   ],
   [
    "CUAdmin/CUAdmin",
-   7417
+   7460
   ],
   [
    "admin/88888888",
-   7394
+   7396
   ],
   [
    "root/12345",
-   7179
+   7180
   ],
   [
    "ximo/",
-   7068
+   7105
   ],
   [
    "root/1234",
-   6853
+   6858
   ],
   [
    "root/ikwb",
@@ -401,29 +401,29 @@
   ],
   [
    "admin/epicrouter",
-   6063
+   6066
   ],
   [
    "guest/123456",
-   5778
+   5968
   ],
   [
    "root/dreambox",
-   4988
+   4749
   ],
   [
    "root/1234horses",
-   4517
+   4602
   ],
   [
    "root/hi3518",
-   4494
+   4570
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 270,
-  "distinct_credentials": 1952,
-  "distinct_payload_urls": 375,
+  "distinct_c2_hosts": 271,
+  "distinct_credentials": 1963,
+  "distinct_payload_urls": 377,
   "events": 7389799,
   "new_sources": 3188,
   "shared_c2_hosts": 61,

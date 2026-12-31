@@ -16,12 +16,12 @@ where it runs.
 
 | path | what |
 |---|---|
-| `iocs/source-ips.csv` | 6,296 attacking addresses with evidence summary |
-| `iocs/payload-urls.csv` | 702 URLs attackers tried to fetch malware from |
-| `iocs/sample-hashes.csv` | 287 delivered samples, hashed and grouped into variant families |
-| `credentials/attempted-credentials.csv` | 2,660 distinct username/password pairs |
+| `iocs/source-ips.csv` | 6,383 attacking addresses with evidence summary |
+| `iocs/payload-urls.csv` | 717 URLs attackers tried to fetch malware from |
+| `iocs/sample-hashes.csv` | 288 delivered samples, hashed and grouped into variant families |
+| `credentials/attempted-credentials.csv` | 2,703 distinct username/password pairs |
 | `samples/` | the captured binaries, zip-encrypted, one archive per variant family; `INDEX.csv` labels every hash and `README.md` documents it |
-| `incidents/` | 2,851 per-address write-ups of reported attacks |
+| `incidents/` | 2,892 per-address write-ups of reported attacks |
 
 ## Samples
 
@@ -67,4 +67,4 @@ Data is published for research and defensive use.
 
 ---
 
-*Generated 2026-12-31 06:09 UTC.*
+*Generated 2026-12-31 12:08 UTC.*

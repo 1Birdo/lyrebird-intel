@@ -49,9 +49,9 @@
   "connected": 1680,
   "delivered_sample": 67,
   "fetched_payload": 80,
-  "ran_commands": 633,
-  "returned": 1070,
-  "tried_creds": 327
+  "ran_commands": 634,
+  "returned": 1072,
+  "tried_creds": 330
  },
  "samples": [
   "0129f53a867f412246c7ed1bc48981cbcdaeb6e0d2e7ff18fd814853b8dc1b0a",
@@ -100,7 +100,7 @@
   ],
   [
    "DVR / IP camera (OEM default)",
-   69
+   68
   ],
   [
    "embedded web server (boa/goform)",
@@ -108,7 +108,7 @@
   ],
   [
    "ZTE CPE",
-   46
+   45
   ],
   [
    "Huawei HG gateway",
@@ -116,7 +116,7 @@
   ],
   [
    "DrayTek router",
-   33
+   34
   ],
   [
    "IoT OEM default account",
@@ -128,11 +128,11 @@
   ],
   [
    "ISP-branded DSL gateway",
-   21
+   22
   ],
   [
    "SMC Networks CPE",
-   16
+   17
   ],
   [
    "WordPress",
@@ -256,19 +256,19 @@
  "top_credentials": [
   [
    "root/",
-   57719
+   57727
   ],
   [
    "root/root",
-   20431
+   20614
   ],
   [
    "root/Zte521",
-   16690
+   16736
   ],
   [
    "root/admin",
-   11770
+   11761
   ],
   [
    "admin/gpon@Vnt00",
@@ -276,7 +276,7 @@
   ],
   [
    "root/Pon521",
-   11374
+   11360
   ],
   [
    "admin/123456789",
@@ -284,19 +284,19 @@
   ],
   [
    "support/support",
-   8723
+   8763
   ],
   [
    "ximo/",
-   6407
+   6398
   ],
   [
    "super/super",
-   6269
+   6271
   ],
   [
    "admin/admin",
-   5959
+   6028
   ],
   [
    "root/12345",
@@ -304,7 +304,7 @@
   ],
   [
    "guest/123456",
-   5440
+   5638
   ],
   [
    "root/ikwb",
@@ -312,19 +312,19 @@
   ],
   [
    "root/xc3511",
-   5261
+   5260
   ],
   [
    "admin/adminpass",
-   4829
+   4831
   ],
   [
    "guest/guest",
-   4206
+   4208
   ],
   [
    "888888/888888",
-   4151
+   4156
   ],
   [
    "root/bluehorse",
@@ -332,33 +332,33 @@
   ],
   [
    "admin/1234",
-   3703
-  ],
-  [
-   "root/e2008jl",
-   3479
+   3709
   ],
   [
    "root/system",
-   3452
+   3509
+  ],
+  [
+   "root/e2008jl",
+   3488
+  ],
+  [
+   "root/anko",
+   3279
   ],
   [
    "root/1234",
-   3221
+   3225
   ],
   [
    "root/hi3518",
    3219
-  ],
-  [
-   "root/anko",
-   3203
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 207,
-  "distinct_credentials": 1714,
-  "distinct_payload_urls": 290,
+  "distinct_c2_hosts": 208,
+  "distinct_credentials": 1722,
+  "distinct_payload_urls": 292,
   "events": 4463729,
   "new_sources": 1680,
   "shared_c2_hosts": 43,
