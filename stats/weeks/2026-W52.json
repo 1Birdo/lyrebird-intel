@@ -14,7 +14,7 @@
   },
   {
    "cve": "CVE-2022-0543",
-   "sources": 16
+   "sources": 17
   },
   {
    "cve": "CVE-2016-20016",
@@ -71,11 +71,11 @@
  ],
  "funnel": {
   "connected": 3566,
-  "delivered_sample": 118,
+  "delivered_sample": 119,
   "fetched_payload": 128,
-  "ran_commands": 1126,
-  "returned": 1939,
-  "tried_creds": 499
+  "ran_commands": 1130,
+  "returned": 1946,
+  "tried_creds": 500
  },
  "samples": [
   "0129f53a867f412246c7ed1bc48981cbcdaeb6e0d2e7ff18fd814853b8dc1b0a",
@@ -129,6 +129,7 @@
   "bd7a33f5a2d8c5d94c02a234279f959865eea7687f715fe76c791fca45ae2b1c",
   "bfdec15691a292e9dbbe482b0d5287522ed75f79f17bd09c47df1dfb1e4412b5",
   "c4283306a7b20aa6a32ba39c8246653aac5f4ff0fb536ec9471c35f277ee8b00",
+  "c4b47c8dad92beed7e7dcce96574b51c43d5687ba69067fe076ed6ee30cd1dc2",
   "c59922f107189d501e1efb5578dedf0d1cbd5538a6f4a50a4bb986327fb5e94f",
   "c72a8a6ba6a772226b10cd95ac34a4bf0eb39db1742eff66a9c273ced8fd4754",
   "c7ec2097970b5198fdcfaea3f81e7736e1136d95f0281c36c5055bf560493d25",
@@ -153,7 +154,7 @@
  "targets": [
   [
    "DVR / IP camera (OEM default)",
-   113
+   114
   ],
   [
    "GPON/ONT fibre terminal",
@@ -169,7 +170,7 @@
   ],
   [
    "Huawei HG gateway",
-   62
+   63
   ],
   [
    "IoT OEM default account",
@@ -181,15 +182,15 @@
   ],
   [
    "firmware backdoor account",
-   40
+   39
   ],
   [
    "ISP-branded DSL gateway",
-   35
+   36
   ],
   [
    "SMC Networks CPE",
-   24
+   23
   ],
   [
    "WordPress",
@@ -286,6 +287,10 @@
    3
   ],
   [
+   "210.208.116.107",
+   3
+  ],
+  [
    "222.134.163.86",
    3
   ],
@@ -312,24 +317,20 @@
   [
    "100.10.2.253",
    2
-  ],
-  [
-   "102.53.46.234",
-   2
   ]
  ],
  "top_credentials": [
   [
    "root/",
-   62787
+   63092
   ],
   [
    "root/Zte521",
-   36232
+   36285
   ],
   [
    "root/root",
-   22038
+   22500
   ],
   [
    "root/xc3511",
@@ -337,96 +338,96 @@
   ],
   [
    "root/admin",
-   15168
+   15428
   ],
   [
    "root/Pon521",
-   14083
-  ],
-  [
-   "admin/12345678",
-   13021
+   13801
   ],
   [
    "admin/1234",
-   12792
+   13083
+  ],
+  [
+   "admin/12345678",
+   12740
   ],
   [
    "admin/gpon@Vnt00",
-   11770
+   11786
   ],
   [
    "admin/admin",
-   10796
+   11146
   ],
   [
    "admin/password",
-   10288
+   10496
   ],
   [
    "admin/pass",
    10056
   ],
   [
+   "supervisor/zyad1234",
+   9134
+  ],
+  [
    "admin/888888",
-   8792
+   8756
   ],
   [
    "support/support",
-   7806
-  ],
-  [
-   "CUAdmin/CUAdmin",
-   7460
+   7888
   ],
   [
    "admin/88888888",
-   7396
+   7389
   ],
   [
    "root/12345",
+   7184
+  ],
+  [
+   "CUAdmin/CUAdmin",
    7180
   ],
   [
-   "ximo/",
-   7105
+   "root/1234",
+   6859
   ],
   [
-   "root/1234",
-   6858
+   "ximo/",
+   6807
   ],
   [
    "root/ikwb",
-   6698
-  ],
-  [
-   "admin/epicrouter",
-   6066
+   6703
   ],
   [
    "guest/123456",
-   5968
+   6287
   ],
   [
-   "root/dreambox",
-   4749
+   "admin/epicrouter",
+   6087
   ],
   [
    "root/1234horses",
-   4602
+   4818
   ],
   [
    "root/hi3518",
-   4570
+   4753
   ]
  ],
  "totals": {
-  "distinct_c2_hosts": 271,
-  "distinct_credentials": 1963,
-  "distinct_payload_urls": 377,
+  "distinct_c2_hosts": 275,
+  "distinct_credentials": 1975,
+  "distinct_payload_urls": 382,
   "events": 7389799,
   "new_sources": 3188,
-  "shared_c2_hosts": 61,
+  "shared_c2_hosts": 62,
   "sources": 3566
  },
  "window": {

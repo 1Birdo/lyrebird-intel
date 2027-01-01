@@ -8,9 +8,9 @@
 | Members | 15 hash(es), 1 archive(s) |
 | Type | unknown binary |
 | First seen | 2026-12-17 10:36:20 UTC |
-| Last seen | 2026-12-31 11:45:56 UTC |
-| Delivering addresses | 107 |
-| Delivery | http PRI body |
+| Last seen | 2026-12-31 19:45:26 UTC |
+| Delivering addresses | 109 |
+| Delivery | http PRI body, http request body |
 | VirusTotal | not looked up |
 | ATT&CK | T1105, T1595 |
 
@@ -23,7 +23,7 @@
 | sha256 | size | arch | first seen | last seen | archive | VirusTotal |
 |---|---|---|---|---|---|---|
 | `f90845b2fdc2f8066723352a3486ee9835775847a3d660abb3528ae387ce6299` | 134 B | — | 2026-12-17 10:36:20 | 2026-12-17 10:36:20 | variant of `d7d1905ed7071a0f…` | — |
-| `a9fac398a8bc220f1ae88cbf80c130cbb279e51ee9378b7c5326dcc7008b5f5a` | 39 B | — | 2026-12-17 16:46:31 | 2026-12-31 11:45:56 | variant of `d7d1905ed7071a0f…` | unknown to VirusTotal |
+| `a9fac398a8bc220f1ae88cbf80c130cbb279e51ee9378b7c5326dcc7008b5f5a` | 39 B | — | 2026-12-18 02:48:22 | 2026-12-31 19:45:26 | variant of `d7d1905ed7071a0f…` | unknown to VirusTotal |
 | `d2758b50ab9181d7efdf2e19f988bef5370f9577b4980d04e42d3590266be954` | 165 B | — | 2026-12-18 08:12:16 | 2026-12-18 08:12:16 | variant of `d7d1905ed7071a0f…` | — |
 | `5afb99208f59928fbe28423ad461d92d2daeee8a624c0db84c2f69a4bb144a71` | 182 B | — | 2026-12-19 05:24:18 | 2026-12-27 05:30:17 | variant of `d7d1905ed7071a0f…` | — |
 | `a42afdb8fe3770d094d1a8fa541d2a29a681f983def89e6459ffc4021234ca2c` | 139 B | — | 2026-12-20 00:08:18 | 2026-12-20 00:08:18 | variant of `d7d1905ed7071a0f…` | — |
@@ -45,7 +45,7 @@ Hashes of each member: md5 and sha1 are in [`INDEX.csv`](../../INDEX.csv).
 Attacker input, verbatim: hostile by definition, never to be run. URLs are defanged here and intact in the CSV.
 
 - `f90845b2fdc2f806…` http PRI body over http to `*`
-- `a9fac398a8bc220f…` http PRI body over http to `*`
+- `a9fac398a8bc220f…` http request body over http
 - `d2758b50ab9181d7…` http PRI body over http to `*`
 - `5afb99208f59928f…` http PRI body over http to `*`
 - `a42afdb8fe3770d0…` http PRI body over http to `*`
