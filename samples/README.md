@@ -2,7 +2,7 @@
 
 > **Warning: live malware.** These are live malware samples, captured inert. Each archive is a ZIP encrypted with the password `infected` — the convention for distributing malware, so nothing unpacks by accident and antivirus does not quarantine a clone. It is not secrecy. Handle only in an isolated analysis environment, and never execute anything here.
 
-127 hashes in 104 families; 104 archives. 1 archive(s) carry text with this sensor's own address rewritten to `[sensor]`; 0 hash(es) are listed without their bytes.
+129 hashes in 105 families; 105 archives. 1 archive(s) carry text with this sensor's own address rewritten to `[sensor]`; 0 hash(es) are listed without their bytes.
 
 ## Opening an archive
 
@@ -21,6 +21,7 @@ One archive per variant family: near-identical samples (the same dropper staged 
 |---|---|---|---|---|---|---|---|
 | [`b158932412a1d51e`](families/b158932412a1d51e/README.md) | 15 | unknown binary | — | 2026-12-18 | 2027-01-01 | not looked up | [`d7d1905ed7071a0f…`](d7d1905ed7071a0f1ee390eb25caccedc6d0223c540095406b5fb06079c6d166.zip) |
 | [`8fe96b7912660da3`](families/8fe96b7912660da3/README.md) | 8 | ASCII text, unidentified | — | 2026-12-18 | 2027-01-01 | not looked up | [`93a7a797792d4891…`](93a7a797792d489178a106449255cd5ef37da067582d9171475a8cd651b43626.zip) |
+| [`74f2a41191eb9f7b`](families/74f2a41191eb9f7b/README.md) | 2 | ASCII text, unidentified | — | 2027-01-01 | 2027-01-01 | not looked up | [`8bc5f517b9a63dde…`](8bc5f517b9a63dde64525cdedc109ac5b31df942f97ea5aa38c688259cd09abb.zip) |
 | [`a2dd65d277188638`](families/a2dd65d277188638/README.md) | 2 | ELF 32-bit executable (Linux/Unix) | arm | 2026-11-17 | 2026-12-26 | not looked up | [`981c28fcd7d23759…`](981c28fcd7d23759770eb64c177d48ee5dc43967478a998402f338138bb5e60c.zip) |
 | [`fe854a4ab083e1c3`](families/fe854a4ab083e1c3/README.md) | 2 | ASCII text, unidentified | — | 2026-12-29 | 2026-12-29 | not looked up | [`0d27a836a92c0503…`](0d27a836a92c0503b3abd7a0a885c2ae89b27caae99c0b23d68ee8cadb7734a0.zip) |
 | [`00918659cc639b94`](families/00918659cc639b94/README.md) | 1 | unknown binary | — | 2026-12-29 | 2026-12-29 | not looked up | [`df3f619804a92fdb…`](df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119.zip) |

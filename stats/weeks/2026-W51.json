@@ -50,7 +50,7 @@
   "delivered_sample": 55,
   "fetched_payload": 68,
   "ran_commands": 496,
-  "returned": 847,
+  "returned": 849,
   "tried_creds": 281
  },
  "samples": [
@@ -92,7 +92,7 @@
   ],
   [
    "GPON/ONT fibre terminal",
-   55
+   56
   ],
   [
    "embedded web server (boa/goform)",
@@ -100,23 +100,23 @@
   ],
   [
    "ZTE CPE",
-   40
+   41
   ],
   [
    "Huawei HG gateway",
-   33
+   32
   ],
   [
    "IoT OEM default account",
-   29
+   28
   ],
   [
    "DrayTek router",
-   26
+   25
   ],
   [
    "firmware backdoor account",
-   24
+   22
   ],
   [
    "ISP-branded DSL gateway",
@@ -217,6 +217,10 @@
    2
   ],
   [
+   "102.220.161.192",
+   2
+  ],
+  [
    "102.53.46.234",
    2
   ],
@@ -239,24 +243,20 @@
   [
    "115.55.236.197",
    2
-  ],
-  [
-   "115.56.185.159",
-   2
   ]
  ],
  "top_credentials": [
   [
    "root/",
-   57366
+   57372
   ],
   [
    "root/root",
-   19523
+   19533
   ],
   [
    "root/Zte521",
-   15265
+   15300
   ],
   [
    "admin/gpon@Vnt00",
@@ -264,15 +264,15 @@
   ],
   [
    "root/admin",
-   10706
+   10707
   ],
   [
    "root/Pon521",
-   9389
+   9396
   ],
   [
    "support/support",
-   8274
+   8316
   ],
   [
    "supervisor/zyad1234",
@@ -280,31 +280,35 @@
   ],
   [
    "ximo/",
-   6355
+   6381
   ],
   [
    "super/super",
-   6234
+   6230
+  ],
+  [
+   "0/0",
+   5943
+  ],
+  [
+   "root/12345",
+   5304
   ],
   [
    "root/ikwb",
    5289
   ],
   [
-   "root/12345",
-   5287
-  ],
-  [
    "guest/123456",
-   5274
+   5269
   ],
   [
    "admin/admin",
-   5109
+   5108
   ],
   [
    "admin/adminpass",
-   4804
+   4806
   ],
   [
    "root/xc3511",
@@ -312,48 +316,44 @@
   ],
   [
    "admin/1234",
-   3365
+   3367
   ],
   [
    "root/system",
-   3244
+   3281
   ],
   [
    "root/bluehorse",
-   3223
+   3224
   ],
   [
    "root/anko",
-   3124
+   3133
   ],
   [
    "root/1234",
-   3076
+   3072
   ],
   [
    "root/hi3518",
-   3003
+   3007
   ],
   [
    "root/12345678",
-   2930
+   2931
   ],
   [
    "CUAdmin/CUAdmin",
    2795
-  ],
-  [
-   "support/support123",
-   2754
   ]
  ],
  "totals": {
   "distinct_c2_hosts": 177,
-  "distinct_credentials": 1660,
-  "distinct_payload_urls": 246,
+  "distinct_credentials": 1662,
+  "distinct_payload_urls": 247,
   "events": 3701398,
   "new_sources": 1290,
-  "shared_c2_hosts": 41,
+  "shared_c2_hosts": 42,
   "sources": 1290
  },
  "window": {

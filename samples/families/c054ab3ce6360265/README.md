@@ -8,7 +8,7 @@
 | Members | 1 hash(es), 1 archive(s) |
 | Type | ASCII text, unidentified |
 | First seen | 2027-01-01 11:15:27 UTC |
-| Last seen | 2027-01-01 11:15:27 UTC |
+| Last seen | 2027-01-01 13:18:27 UTC |
 | Delivering addresses | 1 |
 | Delivery | redis LPUSH |
 | VirusTotal | not looked up |
@@ -22,7 +22,7 @@
 
 | sha256 | size | arch | first seen | last seen | archive | VirusTotal |
 |---|---|---|---|---|---|---|
-| `c0d32b5b38f9dad809de2105df8e2fdeef9df4357cfbe85e355f94197b05477a` | 108 B | — | 2027-01-01 11:15:27 | 2027-01-01 11:15:27 | published | — |
+| `c0d32b5b38f9dad809de2105df8e2fdeef9df4357cfbe85e355f94197b05477a` | 108 B | — | 2027-01-01 11:15:27 | 2027-01-01 13:18:27 | published | — |
 
 Hashes of each member: md5 and sha1 are in [`INDEX.csv`](../../INDEX.csv).
 
