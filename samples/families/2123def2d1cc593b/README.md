@@ -1,0 +1,43 @@
+# Sample family `2123def2d1cc593b`
+
+> **Warning: live malware.** These are live malware samples, captured inert. Each archive is a ZIP encrypted with the password `infected` — the convention for distributing malware, so nothing unpacks by accident and antivirus does not quarantine a clone. It is not secrecy. Handle only in an isolated analysis environment, and never execute anything here.
+
+| | |
+|---|---|
+| Family key | `2123def2d1cc593bf1473dd914ca1f8f5d09afa19bc2dc47db5225ea7f1c837d` |
+| Members | 1 hash(es), 1 archive(s) |
+| Type | ASCII text, unidentified |
+| First seen | 2027-01-01 08:01:43 UTC |
+| Last seen | 2027-01-01 08:01:43 UTC |
+| Delivering addresses | 1 |
+| Delivery | redis EVAL |
+| VirusTotal | not looked up |
+| ATT&CK | T1190 |
+
+## Archive
+
+- [`8fadfb2a996ff82977a5a3e231e4a187f879de25f008cb57c47c9b4577cbe7e3.zip`](../../8fadfb2a996ff82977a5a3e231e4a187f879de25f008cb57c47c9b4577cbe7e3.zip) -- ZIP, password `infected`.
+
+## Members
+
+| sha256 | size | arch | first seen | last seen | archive | VirusTotal |
+|---|---|---|---|---|---|---|
+| `8fadfb2a996ff82977a5a3e231e4a187f879de25f008cb57c47c9b4577cbe7e3` | 185 B | — | 2027-01-01 08:01:43 | 2027-01-01 08:01:43 | published | — |
+
+Hashes of each member: md5 and sha1 are in [`INDEX.csv`](../../INDEX.csv).
+
+## How it arrived
+
+Attacker input, verbatim: hostile by definition, never to be run. URLs are defanged here and intact in the CSV.
+
+- `8fadfb2a996ff829…` redis EVAL over redis
+
+## Detections on the delivering sessions
+
+These fired for the sessions that delivered the file, not for the file itself.
+
+- Redis Unauthenticated RCE Kill Chain
+
+---
+
+Part of the [samples index](../../README.md). Captured by a Lyrebird honeypot; services are emulated and nothing here was ever run.
